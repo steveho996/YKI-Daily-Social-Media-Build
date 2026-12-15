@@ -1,0 +1,31 @@
+{
+  "name": "yki-video",
+  "version": "1.0.0",
+  "description": "Tạo video Shorts học YKI tự động: chủ đề → Claude soạn bài → giọng đọc → Remotion render MP4",
+  "scripts": {
+    "make": "tsx scripts/make-video.ts",
+    "studio": "remotion studio src/index.ts",
+    "typecheck": "tsc"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.21.0",
+    "@remotion/bundler": "^4.0.550",
+    "@remotion/cli": "^4.0.550",
+    "@remotion/media-parser": "^4.0.550",
+    "@remotion/renderer": "^4.0.550",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "remotion": "^4.0.550",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "tsx": "^4.23.16",
+    "typescript": "^7.0.2"
+  },
+  "private": true
+}

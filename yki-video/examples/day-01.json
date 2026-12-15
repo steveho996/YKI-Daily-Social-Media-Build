@@ -1,0 +1,23 @@
+{
+  "day": 1,
+  "topic_fi": "Esittäytyminen",
+  "topic_vi": "Giới thiệu bản thân",
+  "level": "keskitaso",
+  "exam_part": "puhuminen",
+  "hook_vi": "4 câu giới thiệu bản thân giúp bạn tự tin phần nói YKI",
+  "items": [
+    { "fi": "Olen kotoisin", "vi": "Tôi đến từ", "example_fi": "Olen kotoisin Vietnamista.", "example_vi": "Tôi đến từ Việt Nam." },
+    { "fi": "Asun nyt", "vi": "Hiện tôi sống ở", "example_fi": "Asun nyt Tampereella.", "example_vi": "Hiện tôi sống ở Tampere." },
+    { "fi": "Työskentelen", "vi": "Tôi làm (nghề)", "example_fi": "Työskentelen sairaanhoitajana.", "example_vi": "Tôi làm y tá." },
+    { "fi": "Vapaa-ajallani", "vi": "Lúc rảnh rỗi", "example_fi": "Vapaa-ajallani luen ja ulkoilen.", "example_vi": "Lúc rảnh tôi đọc sách và đi dạo." }
+  ],
+  "tip_vi": "Phần nói YKI hay hỏi về bản thân. Chuẩn bị sẵn 4–5 câu, nhưng nói tự nhiên, đừng đọc thuộc lòng.",
+  "quiz": {
+    "question_vi": "Điền từ đúng vào chỗ trống",
+    "sentence_fi": "Olen kotoisin ___.",
+    "options": ["Vietnam", "Vietnamissa", "Vietnamista"],
+    "answer_index": 2,
+    "explanation_vi": "kotoisin + đuôi -sta/-stä: đến từ đâu."
+  },
+  "cta_vi": "Theo dõi để học YKI mỗi ngày!"
+}
