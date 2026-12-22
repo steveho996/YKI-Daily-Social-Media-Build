@@ -13,4 +13,5 @@ r() { # svg w h out
 r yki-logo-avatar.svg 800 800 yki-logo-avatar-800.png
 r yki-logo-mark.svg 720 470 yki-logo-mark-720.png
 r yki-logo-horizontal.svg 2000 560 yki-logo-horizontal-2000.png
+r yki-facebook-cover.svg 1640 720 yki-facebook-cover-1640x720.png
 rm -f _tmp.html

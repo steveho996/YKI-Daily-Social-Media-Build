@@ -68,6 +68,7 @@ File trong `00_Brand/assets/logo/` (nguồn: `build_logo.py`, xuất PNG: `rende
 - `yki-logo-avatar` (800×800, nền xanh) → ảnh đại diện YouTube / TikTok / Facebook
 - `yki-logo-mark` (nền trong suốt) → watermark góc trên phải, opacity 70%
 - `yki-logo-horizontal` → banner, end card, thumbnail
+- `yki-facebook-cover` (1640×720) → ảnh bìa trang Facebook; logo nằm trong vùng an toàn giữa 1280×624
 - Không đổi màu, không kéo giãn, không xoay thêm.
 
 ### Font
@@ -152,3 +153,4 @@ Tham khảo mẫu: `02_Production/exports/YKI-002_MST_minulla-on-kylma_v6.mp4`. 
 - 2026-12-18 — **v1.1** áp dụng 9 đề xuất QA sau pilot YKI-001–003: P1 hook ≤ 4s; P2 recap 3–8s; P3 độ rộng phụ đề 58–64px; P4 ngoại lệ burn-in hook/CTA; P5 ẩn watermark ở end card; P6 nhạc nền không bắt buộc; P7 limiter + kiểm tra nghe bắt buộc; P8 mục tiêu 35–50s, VO 85–95 từ, lời hứa đổi thành "one short lesson a day"; P9 safe zone khi chuyển động. Thêm quy tắc emoji & màu vàng.
 - 2026-12-19 — **v1.2**: chốt file font (Montserrat ExtraBold, Inter Display Bold); thêm mục "Minh họa hoạt hình" (P12 + ngoại lệ nhắc lại) sau khi chủ kênh duyệt phong cách YKI-002 v6.
 - 2026-12-21 — **v1.3**: P13 khoảng cách minh họa đo trên hình vẽ thật (20–40px; chấp nhận ≤ 60px, hook ≤ 100px), căn sát mép trên từ YKI-004; P14 bổ sung bộ ký hiệu cố định (người học, kỳ thi, âm thanh, nhà ở, trái tim, mảnh ghép).
+- 2026-12-23 — Thêm ảnh bìa Facebook (yki-facebook-cover).

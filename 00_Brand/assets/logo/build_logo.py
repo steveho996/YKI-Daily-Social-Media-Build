@@ -70,7 +70,19 @@ horizontal = svg(2000, 560, f"""
 <rect x="806" y="430" width="300" height="18" rx="9" fill="{YELLOW}"/>
 """)
 
+# 4) Facebook page cover, 1640x720 (2x of 820x360). Desktop trims top/bottom to ~624px,
+#    mobile trims the sides to ~1280px, so the lockup stays inside the centre 1280x624.
+fb_cover = svg(1640, 720, f"""
+<rect width="1640" height="720" fill="{BG}"/>
+<g transform="translate(820 360) scale(0.66) translate(-890 -240)">
+<g transform="translate(-150 -230)">{mark(BG)}</g>
+<text class="t" x="800" y="235" font-size="150" fill="{BLUE}">FINNISH</text>
+<text class="t" x="800" y="395" font-size="150" fill="{INK}">EXAM PREP</text>
+<rect x="806" y="430" width="300" height="18" rx="9" fill="{YELLOW}"/>
+</g>
+""")
+
 for name, data in [("yki-logo-avatar.svg", avatar), ("yki-logo-mark.svg", mark_only),
-                   ("yki-logo-horizontal.svg", horizontal)]:
+                   ("yki-logo-horizontal.svg", horizontal), ("yki-facebook-cover.svg", fb_cover)]:
     (HERE / name).write_text(data, encoding="utf-8")
     print("wrote", name)
