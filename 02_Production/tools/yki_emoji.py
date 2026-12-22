@@ -11,6 +11,7 @@ from PIL import Image, ImageDraw, ImageFont
 
 STRIKES = (109, 136, 128, 160)                 # bitmap sizes used by Noto Color Emoji builds
 SEGOE_BOX = (0.125, -0.913, 1.249, 0.211)      # glyph box in em, from (x, baseline)
+BITMAP_CX = 0.587                              # glyph centre in em: keeps edge-to-edge art inside the engine's run width
 CANDIDATES = (os.environ.get("YKI_EMOJI_FONT"), "C:/Windows/Fonts/seguiemj.ttf",
               "/usr/share/fonts/truetype/noto/NotoColorEmoji.ttf", "/usr/share/fonts/noto/NotoColorEmoji.ttf",
               "/usr/share/fonts/google-noto-emoji/NotoColorEmoji.ttf")
@@ -67,5 +68,5 @@ def draw(d, img, x, baseline, ch, em, get_font):
     x0, y0, x1, y1 = SEGOE_BOX
     k = (x1 - x0) * em / max(g.size)
     g = g.resize((max(1, round(g.width * k)), max(1, round(g.height * k))), Image.LANCZOS)
-    cx, cy = x + (x0 + x1) / 2 * em, baseline + (y0 + y1) / 2 * em
+    cx, cy = x + BITMAP_CX * em, baseline + (y0 + y1) / 2 * em
     img.alpha_composite(g, (max(0, round(cx - g.width / 2)), max(0, round(cy - g.height / 2))))
