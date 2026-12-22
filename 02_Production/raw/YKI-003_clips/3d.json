@@ -1,0 +1,49 @@
+{
+ "meta": {
+  "text": "Kodissani on olohuone, makuuhuone, keittiö ja pieni parveke.",
+  "voice": "fi-FI-NooraNeural",
+  "rate": "-15%"
+ },
+ "words": [
+  {
+   "text": "Kodissani",
+   "s": 0.108833,
+   "d": 0.58825
+  },
+  {
+   "text": "on",
+   "s": 0.755875,
+   "d": 0.132333
+  },
+  {
+   "text": "olohuone",
+   "s": 0.976458,
+   "d": 0.705875
+  },
+  {
+   "text": "makuuhuone",
+   "s": 1.844125,
+   "d": 0.882333
+  },
+  {
+   "text": "keittiö",
+   "s": 2.976458,
+   "d": 0.632333
+  },
+  {
+   "text": "ja",
+   "s": 3.682333,
+   "d": 0.176458
+  },
+  {
+   "text": "pieni",
+   "s": 3.873541,
+   "d": 0.441166
+  },
+  {
+   "text": "parveke",
+   "s": 4.329416,
+   "d": 0.647041
+  }
+ ]
+}

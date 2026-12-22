@@ -1,0 +1,49 @@
+{
+ "meta": {
+  "text": "Housing words for Yki practice. First, the rent:",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "Housing",
+   "s": 0.1,
+   "d": 0.3625
+  },
+  {
+   "text": "words",
+   "s": 0.475,
+   "d": 0.3125
+  },
+  {
+   "text": "for",
+   "s": 0.7875,
+   "d": 0.15
+  },
+  {
+   "text": "Yki",
+   "s": 1.0,
+   "d": 0.2625
+  },
+  {
+   "text": "practice",
+   "s": 1.275,
+   "d": 0.65
+  },
+  {
+   "text": "First",
+   "s": 2.4,
+   "d": 0.425
+  },
+  {
+   "text": "the",
+   "s": 2.8375,
+   "d": 0.0875
+  },
+  {
+   "text": "rent",
+   "s": 2.925,
+   "d": 0.5
+  }
+ ]
+}

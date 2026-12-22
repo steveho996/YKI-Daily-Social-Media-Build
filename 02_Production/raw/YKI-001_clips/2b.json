@@ -1,0 +1,19 @@
+{
+ "meta": {
+  "text": "Yleiset kielitutkinnot.",
+  "voice": "fi-FI-NooraNeural",
+  "rate": "-15%"
+ },
+ "words": [
+  {
+   "text": "Yleiset",
+   "s": 0.108833,
+   "d": 0.529416
+  },
+  {
+   "text": "kielitutkinnot",
+   "s": 0.652958,
+   "d": 1.058833
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "meta": {
+  "text": "Grades three or four. That's roughly B1 to B2 on the European scale.",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "Grades",
+   "s": 0.075,
+   "d": 0.3375
+  },
+  {
+   "text": "three",
+   "s": 0.4125,
+   "d": 0.4125
+  },
+  {
+   "text": "or",
+   "s": 0.8375,
+   "d": 0.175
+  },
+  {
+   "text": "four",
+   "s": 1.0125,
+   "d": 0.4625
+  },
+  {
+   "text": "That's",
+   "s": 1.875,
+   "d": 0.2875
+  },
+  {
+   "text": "roughly",
+   "s": 2.175,
+   "d": 0.4
+  },
+  {
+   "text": "B1",
+   "s": 2.5875,
+   "d": 0.5125
+  },
+  {
+   "text": "to",
+   "s": 3.1125,
+   "d": 0.1125
+  },
+  {
+   "text": "B2",
+   "s": 3.2375,
+   "d": 0.5875
+  },
+  {
+   "text": "on",
+   "s": 3.8375,
+   "d": 0.125
+  },
+  {
+   "text": "the",
+   "s": 3.9625,
+   "d": 0.0375
+  },
+  {
+   "text": "European",
+   "s": 4.0125,
+   "d": 0.4375
+  },
+  {
+   "text": "scale",
+   "s": 4.4625,
+   "d": 0.475
+  }
+ ]
+}

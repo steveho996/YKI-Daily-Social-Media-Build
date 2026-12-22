@@ -1,0 +1,54 @@
+{
+ "meta": {
+  "text": "Sorry, but I can't make it for coffee today.",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "Sorry",
+   "s": 0.075,
+   "d": 0.425
+  },
+  {
+   "text": "but",
+   "s": 0.525,
+   "d": 0.2875
+  },
+  {
+   "text": "I",
+   "s": 0.825,
+   "d": 0.125
+  },
+  {
+   "text": "can't",
+   "s": 0.9625,
+   "d": 0.275
+  },
+  {
+   "text": "make",
+   "s": 1.25,
+   "d": 0.1625
+  },
+  {
+   "text": "it",
+   "s": 1.425,
+   "d": 0.0625
+  },
+  {
+   "text": "for",
+   "s": 1.5,
+   "d": 0.1125
+  },
+  {
+   "text": "coffee",
+   "s": 1.6125,
+   "d": 0.3125
+  },
+  {
+   "text": "today",
+   "s": 1.9375,
+   "d": 0.4375
+  }
+ ]
+}

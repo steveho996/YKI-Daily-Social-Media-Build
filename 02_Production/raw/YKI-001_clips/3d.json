@@ -1,0 +1,19 @@
+{
+ "meta": {
+  "text": "puheen ymmärtäminen.",
+  "voice": "fi-FI-NooraNeural",
+  "rate": "-15%"
+ },
+ "words": [
+  {
+   "text": "puheen",
+   "s": 0.108833,
+   "d": 0.441166
+  },
+  {
+   "text": "ymmärtäminen",
+   "s": 0.594125,
+   "d": 0.91175
+  }
+ ]
+}

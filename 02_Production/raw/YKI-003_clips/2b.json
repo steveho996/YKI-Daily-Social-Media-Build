@@ -1,0 +1,19 @@
+{
+ "meta": {
+  "text": "Kerro kodistasi.",
+  "voice": "fi-FI-NooraNeural",
+  "rate": "-15%"
+ },
+ "words": [
+  {
+   "text": "Kerro",
+   "s": 0.108833,
+   "d": 0.367625
+  },
+  {
+   "text": "kodistasi",
+   "s": 0.476458,
+   "d": 0.823541
+  }
+ ]
+}

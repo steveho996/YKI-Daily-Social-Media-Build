@@ -1,0 +1,49 @@
+{
+ "meta": {
+  "text": "Living room, bedroom, kitchen and a small balcony.",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "Living",
+   "s": 0.075,
+   "d": 0.2875
+  },
+  {
+   "text": "room",
+   "s": 0.375,
+   "d": 0.3875
+  },
+  {
+   "text": "bedroom",
+   "s": 0.9125,
+   "d": 0.5375
+  },
+  {
+   "text": "kitchen",
+   "s": 1.4625,
+   "d": 0.5125
+  },
+  {
+   "text": "and",
+   "s": 1.9875,
+   "d": 0.1875
+  },
+  {
+   "text": "a",
+   "s": 2.175,
+   "d": 0.0375
+  },
+  {
+   "text": "small",
+   "s": 2.225,
+   "d": 0.35
+  },
+  {
+   "text": "balcony",
+   "s": 2.5875,
+   "d": 0.5375
+  }
+ ]
+}

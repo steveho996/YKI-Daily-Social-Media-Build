@@ -1,0 +1,39 @@
+{
+ "meta": {
+  "text": "Second, your building. An apartment building:",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "Second",
+   "s": 0.1,
+   "d": 0.5125
+  },
+  {
+   "text": "your",
+   "s": 0.7625,
+   "d": 0.1125
+  },
+  {
+   "text": "building",
+   "s": 0.8875,
+   "d": 0.4875
+  },
+  {
+   "text": "An",
+   "s": 1.725,
+   "d": 0.075
+  },
+  {
+   "text": "apartment",
+   "s": 1.8,
+   "d": 0.45
+  },
+  {
+   "text": "building",
+   "s": 2.2625,
+   "d": 0.5375
+  }
+ ]
+}

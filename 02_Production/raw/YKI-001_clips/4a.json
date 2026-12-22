@@ -1,0 +1,79 @@
+{
+ "meta": {
+  "text": "There are three levels: basic, intermediate and advanced. Many people take the intermediate level:",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "There",
+   "s": 0.0875,
+   "d": 0.1125
+  },
+  {
+   "text": "are",
+   "s": 0.2125,
+   "d": 0.0875
+  },
+  {
+   "text": "three",
+   "s": 0.3125,
+   "d": 0.325
+  },
+  {
+   "text": "levels",
+   "s": 0.65,
+   "d": 0.5
+  },
+  {
+   "text": "basic",
+   "s": 1.5875,
+   "d": 0.5625
+  },
+  {
+   "text": "intermediate",
+   "s": 2.3375,
+   "d": 0.65
+  },
+  {
+   "text": "and",
+   "s": 3.075,
+   "d": 0.1625
+  },
+  {
+   "text": "advanced",
+   "s": 3.25,
+   "d": 0.6
+  },
+  {
+   "text": "Many",
+   "s": 4.2125,
+   "d": 0.225
+  },
+  {
+   "text": "people",
+   "s": 4.45,
+   "d": 0.35
+  },
+  {
+   "text": "take",
+   "s": 4.8125,
+   "d": 0.3
+  },
+  {
+   "text": "the",
+   "s": 5.125,
+   "d": 0.0875
+  },
+  {
+   "text": "intermediate",
+   "s": 5.225,
+   "d": 0.5625
+  },
+  {
+   "text": "level",
+   "s": 5.8,
+   "d": 0.4125
+  }
+ ]
+}

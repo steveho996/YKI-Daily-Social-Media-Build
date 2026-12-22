@@ -1,0 +1,44 @@
+{
+ "meta": {
+  "text": "Step one: say hi, then cancel politely.",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "Step",
+   "s": 0.075,
+   "d": 0.3125
+  },
+  {
+   "text": "one",
+   "s": 0.4,
+   "d": 0.3125
+  },
+  {
+   "text": "say",
+   "s": 1.25,
+   "d": 0.2125
+  },
+  {
+   "text": "hi",
+   "s": 1.475,
+   "d": 0.3875
+  },
+  {
+   "text": "then",
+   "s": 2.2875,
+   "d": 0.25
+  },
+  {
+   "text": "cancel",
+   "s": 2.55,
+   "d": 0.4
+  },
+  {
+   "text": "politely",
+   "s": 2.9625,
+   "d": 0.6
+  }
+ ]
+}

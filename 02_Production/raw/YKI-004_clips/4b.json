@@ -1,0 +1,14 @@
+{
+ "meta": {
+  "text": "huoltoyhtiö.",
+  "voice": "fi-FI-NooraNeural",
+  "rate": "-15%"
+ },
+ "words": [
+  {
+   "text": "huoltoyhtiö",
+   "s": 0.106625,
+   "d": 1.029416
+  }
+ ]
+}

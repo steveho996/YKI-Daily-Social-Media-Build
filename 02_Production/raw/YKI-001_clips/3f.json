@@ -1,0 +1,14 @@
+{
+ "meta": {
+  "text": "kirjoittaminen.",
+  "voice": "fi-FI-NooraNeural",
+  "rate": "-15%"
+ },
+ "words": [
+  {
+   "text": "kirjoittaminen",
+   "s": 0.108833,
+   "d": 0.985291
+  }
+ ]
+}

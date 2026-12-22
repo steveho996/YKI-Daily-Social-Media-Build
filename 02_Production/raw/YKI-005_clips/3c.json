@@ -1,0 +1,39 @@
+{
+ "meta": {
+  "text": "Anteeksi, mutta en pääse tänään kahville,",
+  "voice": "fi-FI-NooraNeural",
+  "rate": "-15%"
+ },
+ "words": [
+  {
+   "text": "Anteeksi",
+   "s": 0.106625,
+   "d": 0.691166
+  },
+  {
+   "text": "mutta",
+   "s": 0.944833,
+   "d": 0.382333
+  },
+  {
+   "text": "en",
+   "s": 1.327208,
+   "d": 0.147041
+  },
+  {
+   "text": "pääse",
+   "s": 1.503666,
+   "d": 0.397041
+  },
+  {
+   "text": "tänään",
+   "s": 1.90075,
+   "d": 0.485291
+  },
+  {
+   "text": "kahville",
+   "s": 2.40075,
+   "d": 0.691166
+  }
+ ]
+}

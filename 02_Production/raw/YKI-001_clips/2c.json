@@ -1,0 +1,74 @@
+{
+ "meta": {
+  "text": "Finland's official language test for adults. Every test has four parts, called subtests.",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "Finland's",
+   "s": 0.2125,
+   "d": 0.375
+  },
+  {
+   "text": "official",
+   "s": 0.6375,
+   "d": 0.425
+  },
+  {
+   "text": "language",
+   "s": 1.0625,
+   "d": 0.35
+  },
+  {
+   "text": "test",
+   "s": 1.425,
+   "d": 0.3375
+  },
+  {
+   "text": "for",
+   "s": 1.775,
+   "d": 0.1125
+  },
+  {
+   "text": "adults",
+   "s": 1.9,
+   "d": 0.5
+  },
+  {
+   "text": "Every",
+   "s": 2.775,
+   "d": 0.2125
+  },
+  {
+   "text": "test",
+   "s": 3.0,
+   "d": 0.35
+  },
+  {
+   "text": "has",
+   "s": 3.3625,
+   "d": 0.175
+  },
+  {
+   "text": "four",
+   "s": 3.55,
+   "d": 0.1875
+  },
+  {
+   "text": "parts",
+   "s": 3.7375,
+   "d": 0.425
+  },
+  {
+   "text": "called",
+   "s": 4.1875,
+   "d": 0.275
+  },
+  {
+   "text": "subtests",
+   "s": 4.475,
+   "d": 0.7125
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "meta": {
+  "text": "Step three: your opinion, plus a reason with",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "Step",
+   "s": 0.0875,
+   "d": 0.2875
+  },
+  {
+   "text": "three",
+   "s": 0.3875,
+   "d": 0.4
+  },
+  {
+   "text": "your",
+   "s": 1.025,
+   "d": 0.1625
+  },
+  {
+   "text": "opinion",
+   "s": 1.2,
+   "d": 0.4875
+  },
+  {
+   "text": "plus",
+   "s": 1.6875,
+   "d": 0.2375
+  },
+  {
+   "text": "a",
+   "s": 1.9375,
+   "d": 0.0375
+  },
+  {
+   "text": "reason",
+   "s": 1.9875,
+   "d": 0.375
+  },
+  {
+   "text": "with",
+   "s": 2.375,
+   "d": 0.2375
+  }
+ ]
+}

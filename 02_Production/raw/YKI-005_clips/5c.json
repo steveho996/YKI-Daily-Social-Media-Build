@@ -1,0 +1,24 @@
+{
+ "meta": {
+  "text": "See you soon!",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "See",
+   "s": 0.05,
+   "d": 0.225
+  },
+  {
+   "text": "you",
+   "s": 0.275,
+   "d": 0.1375
+  },
+  {
+   "text": "soon",
+   "s": 0.4125,
+   "d": 0.6125
+  }
+ ]
+}

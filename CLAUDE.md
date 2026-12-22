@@ -29,6 +29,13 @@ IDEA → SCRIPTED → [QA script] → EDITING → [QA video] → APPROVED → SC
    - n8n workflow `YKI – Daily Facebook Reel` (https://finnishyki.app.n8n.cloud/workflow/tKEqj80euOjqi3Q4) tự đăng từ thư mục Drive này: T2–T6 18:00 giờ Phần Lan, từ 2027-01-04, mỗi lần 1 video có **số tập nhỏ nhất** (không đọc `content-calendar.csv`). Vì vậy: chỉ bỏ vào thư mục video đã sẵn sàng đăng, mỗi tập chỉ 1 phiên bản, luôn kèm `.txt` cùng tên. Đăng xong → `YKI/Posted`; không xác nhận được → `YKI/Rejected` (kiểm tra Page trước khi đăng lại). **Đã BẬT 2026-12-23** (YKI-001 đã đăng Facebook ngày đó; YKI-002 lên 2027-01-04, sớm hơn lịch 1 ngày làm việc; cần YKI-006 trước 18:00 ngày 2027-01-08).
 5. **Planner** xếp lịch → `SCHEDULED`; sau khi đăng ghi link vào `04_Published/publish-log.csv` → `PUBLISHED`.
 
+## Chạy trên cloud (Claude Code cloud / Linux)
+- Mọi đường dẫn `G:\My Drive\YKI Shorts\...` trong CLAUDE.md và file agent = **thư mục gốc của repo**. Ổ `G:` không có trên cloud.
+- Trước khi render: `bash 02_Production/tools/setup_cloud.sh` (cài ffmpeg, font Noto Color Emoji, thư viện Python; báo nếu dịch vụ giọng đọc bị chặn). Render: `cd 02_Production/tools && python3 yki_engine.py YKI-### --version N`.
+- Emoji trên cloud là Noto, trên Windows là Segoe: bố cục giống nhau, chỉ hình emoji khác. YKI-001–005 render bằng Segoe.
+- Clip giọng đọc (`raw/YKI-###_clips/*.mp3|json`) nằm trong git. Video trong `exports/` KHÔNG nằm trong git: render xong phải đưa MP4 + `.txt` lên thư mục Drive "YKI – Publish to Facebook" (id `1KvjeQ8qUf-1ngkaiG6E6hjkdskYY3DjW`) trước khi phiên cloud kết thúc, và kiểm tra dung lượng file sau khi tải lên.
+- Không bao giờ ghi token hay mật khẩu vào repo.
+
 ## Quy tắc chung
 - Mã video: `YKI-001`, `YKI-002`… tăng dần, không tái sử dụng.
 - Không ai được sửa file của người khác: góp ý qua file review của QA.

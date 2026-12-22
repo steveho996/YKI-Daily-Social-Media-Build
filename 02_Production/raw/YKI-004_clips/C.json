@@ -1,0 +1,34 @@
+{
+ "meta": {
+  "text": "Follow for daily Yki prep.",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "Follow",
+   "s": 0.1625,
+   "d": 0.3375
+  },
+  {
+   "text": "for",
+   "s": 0.5125,
+   "d": 0.175
+  },
+  {
+   "text": "daily",
+   "s": 0.7,
+   "d": 0.4625
+  },
+  {
+   "text": "Yki",
+   "s": 1.175,
+   "d": 0.225
+  },
+  {
+   "text": "prep",
+   "s": 1.4125,
+   "d": 0.4
+  }
+ ]
+}

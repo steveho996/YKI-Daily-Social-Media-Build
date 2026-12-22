@@ -1,0 +1,39 @@
+{
+ "meta": {
+  "text": "Quiz time! Thirst in Finnish is",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "Quiz",
+   "s": 0.075,
+   "d": 0.325
+  },
+  {
+   "text": "time",
+   "s": 0.4125,
+   "d": 0.5875
+  },
+  {
+   "text": "Thirst",
+   "s": 1.45,
+   "d": 0.3375
+  },
+  {
+   "text": "in",
+   "s": 1.8,
+   "d": 0.1
+  },
+  {
+   "text": "Finnish",
+   "s": 1.9125,
+   "d": 0.45
+  },
+  {
+   "text": "is",
+   "s": 2.4625,
+   "d": 0.375
+  }
+ ]
+}

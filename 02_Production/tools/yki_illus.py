@@ -27,9 +27,10 @@ from functools import lru_cache
 
 from PIL import Image, ImageChops, ImageDraw, ImageFont
 
+import yki_emoji
+
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 FONT_HEAD = str(ROOT / "00_Brand" / "assets" / "fonts" / "Montserrat-ExtraBold.ttf")
-FONT_EMOJI = "C:/Windows/Fonts/seguiemj.ttf"
 SS = 2                      # supersampling factor
 FPS = 30
 IN_FR, OUT_FR = 10, 6       # layer entrance / exit in frames
@@ -140,18 +141,21 @@ class Sc:
 # ---------------------------------------------------------------- cached elements (all at SS)
 @lru_cache(maxsize=256)
 def emoji_img(ch, px):
-    f = ImageFont.truetype(FONT_EMOJI, int(px * SS * 0.9))
-    n = int(px * SS * 1.7)
-    im = layer(n, n)
-    ImageDraw.Draw(im).text((n / 2, n / 2), ch, font=f, embedded_color=True, anchor="mm")
-    im = im.crop(im.getbbox())
+    if yki_emoji.strike() is None:
+        f = ImageFont.truetype(yki_emoji.PATH, int(px * SS * 0.9), layout_engine=yki_emoji.BASIC)
+        n = int(px * SS * 1.7)
+        im = layer(n, n)
+        ImageDraw.Draw(im).text((n / 2, n / 2), ch, font=f, embedded_color=True, anchor="mm")
+        im = im.crop(im.getbbox())
+    else:
+        im = yki_emoji.glyph(ch)
     k = px * SS / max(im.size)
     return resize(im, im.width * k, im.height * k)
 
 
 @lru_cache(maxsize=64)
 def text_img(s, px, col):
-    f = ImageFont.truetype(FONT_HEAD, int(px * SS))
+    f = ImageFont.truetype(FONT_HEAD, int(px * SS), layout_engine=yki_emoji.BASIC)
     bb = f.getbbox(s)
     im = layer(bb[2] - bb[0] + 8, bb[3] - bb[1] + 8)
     ImageDraw.Draw(im).text((4 - bb[0], 4 - bb[1]), s, font=f, fill=col)

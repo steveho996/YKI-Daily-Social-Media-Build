@@ -1,0 +1,29 @@
+{
+ "meta": {
+  "text": "Yki is short for",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "Yki",
+   "s": 0.075,
+   "d": 0.5125
+  },
+  {
+   "text": "is",
+   "s": 0.6625,
+   "d": 0.1375
+  },
+  {
+   "text": "short",
+   "s": 0.8125,
+   "d": 0.325
+  },
+  {
+   "text": "for",
+   "s": 1.15,
+   "d": 0.3625
+  }
+ ]
+}

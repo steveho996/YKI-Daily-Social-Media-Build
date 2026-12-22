@@ -1,0 +1,84 @@
+{
+ "meta": {
+  "text": "Where, what, why. Now you: describe your home in one Finnish sentence in the comments!",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "Where",
+   "s": 0.05,
+   "d": 0.375
+  },
+  {
+   "text": "what",
+   "s": 0.5875,
+   "d": 0.3625
+  },
+  {
+   "text": "why",
+   "s": 1.2375,
+   "d": 0.525
+  },
+  {
+   "text": "Now",
+   "s": 2.15,
+   "d": 0.2875
+  },
+  {
+   "text": "you",
+   "s": 2.45,
+   "d": 0.3125
+  },
+  {
+   "text": "describe",
+   "s": 3.3,
+   "d": 0.4625
+  },
+  {
+   "text": "your",
+   "s": 3.775,
+   "d": 0.1125
+  },
+  {
+   "text": "home",
+   "s": 3.9,
+   "d": 0.375
+  },
+  {
+   "text": "in",
+   "s": 4.325,
+   "d": 0.1875
+  },
+  {
+   "text": "one",
+   "s": 4.525,
+   "d": 0.2875
+  },
+  {
+   "text": "Finnish",
+   "s": 4.825,
+   "d": 0.325
+  },
+  {
+   "text": "sentence",
+   "s": 5.1625,
+   "d": 0.4875
+  },
+  {
+   "text": "in",
+   "s": 5.6625,
+   "d": 0.125
+  },
+  {
+   "text": "the",
+   "s": 5.8,
+   "d": 0.0625
+  },
+  {
+   "text": "comments",
+   "s": 5.875,
+   "d": 0.6375
+  }
+ ]
+}

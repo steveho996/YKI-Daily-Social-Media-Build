@@ -1,0 +1,54 @@
+{
+ "meta": {
+  "text": "I like my home because it's bright and peaceful.",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "I",
+   "s": 0.1,
+   "d": 0.125
+  },
+  {
+   "text": "like",
+   "s": 0.2375,
+   "d": 0.2375
+  },
+  {
+   "text": "my",
+   "s": 0.4875,
+   "d": 0.125
+  },
+  {
+   "text": "home",
+   "s": 0.625,
+   "d": 0.4
+  },
+  {
+   "text": "because",
+   "s": 1.0375,
+   "d": 0.2625
+  },
+  {
+   "text": "it's",
+   "s": 1.3125,
+   "d": 0.1625
+  },
+  {
+   "text": "bright",
+   "s": 1.4875,
+   "d": 0.475
+  },
+  {
+   "text": "and",
+   "s": 2.0625,
+   "d": 0.1625
+  },
+  {
+   "text": "peaceful",
+   "s": 2.2375,
+   "d": 0.65
+  }
+ ]
+}

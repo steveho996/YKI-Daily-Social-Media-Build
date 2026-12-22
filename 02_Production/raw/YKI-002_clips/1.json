@@ -1,0 +1,49 @@
+{
+ "meta": {
+  "text": "Saying \"I'm cold\" in Finnish? Don't say this!",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "Saying",
+   "s": 0.0875,
+   "d": 0.425
+  },
+  {
+   "text": "I'm",
+   "s": 0.525,
+   "d": 0.1625
+  },
+  {
+   "text": "cold",
+   "s": 0.7,
+   "d": 0.4125
+  },
+  {
+   "text": "in",
+   "s": 1.125,
+   "d": 0.125
+  },
+  {
+   "text": "Finnish",
+   "s": 1.2625,
+   "d": 0.5625
+  },
+  {
+   "text": "Don't",
+   "s": 2.2125,
+   "d": 0.175
+  },
+  {
+   "text": "say",
+   "s": 2.4,
+   "d": 0.3
+  },
+  {
+   "text": "this",
+   "s": 2.7,
+   "d": 0.45
+  }
+ ]
+}

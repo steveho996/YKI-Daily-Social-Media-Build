@@ -1,0 +1,24 @@
+{
+ "meta": {
+  "text": "because I'm sick.",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "because",
+   "s": 0.075,
+   "d": 0.425
+  },
+  {
+   "text": "I'm",
+   "s": 0.5125,
+   "d": 0.175
+  },
+  {
+   "text": "sick",
+   "s": 0.6875,
+   "d": 0.5625
+  }
+ ]
+}

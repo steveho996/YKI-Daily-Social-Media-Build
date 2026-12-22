@@ -1,0 +1,49 @@
+{
+ "meta": {
+  "text": "But \"happy\" or \"tired\" still use \"I am\".",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "But",
+   "s": 0.1,
+   "d": 0.2125
+  },
+  {
+   "text": "happy",
+   "s": 0.325,
+   "d": 0.525
+  },
+  {
+   "text": "or",
+   "s": 0.875,
+   "d": 0.3125
+  },
+  {
+   "text": "tired",
+   "s": 1.2125,
+   "d": 0.5
+  },
+  {
+   "text": "still",
+   "s": 1.725,
+   "d": 0.2875
+  },
+  {
+   "text": "use",
+   "s": 2.025,
+   "d": 0.4
+  },
+  {
+   "text": "I",
+   "s": 2.45,
+   "d": 0.175
+  },
+  {
+   "text": "am",
+   "s": 2.625,
+   "d": 0.3625
+  }
+ ]
+}

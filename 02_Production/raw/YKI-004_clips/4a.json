@@ -1,0 +1,34 @@
+{
+ "meta": {
+  "text": "Third, repairs. The maintenance company:",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "Third",
+   "s": 0.175,
+   "d": 0.35
+  },
+  {
+   "text": "repairs",
+   "s": 0.775,
+   "d": 0.7
+  },
+  {
+   "text": "The",
+   "s": 1.8625,
+   "d": 0.0625
+  },
+  {
+   "text": "maintenance",
+   "s": 1.9375,
+   "d": 0.625
+  },
+  {
+   "text": "company",
+   "s": 2.575,
+   "d": 0.5125
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "meta": {
+  "text": "Nähdään pian!",
+  "voice": "fi-FI-NooraNeural",
+  "rate": "-15%"
+ },
+ "words": [
+  {
+   "text": "Nähdään",
+   "s": 0.106625,
+   "d": 0.558833
+  },
+  {
+   "text": "pian",
+   "s": 0.694833,
+   "d": 0.485291
+  }
+ ]
+}

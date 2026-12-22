@@ -1,0 +1,24 @@
+{
+ "meta": {
+  "text": "And your neighbour:",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "And",
+   "s": 0.1,
+   "d": 0.2125
+  },
+  {
+   "text": "your",
+   "s": 0.325,
+   "d": 0.1125
+  },
+  {
+   "text": "neighbour",
+   "s": 0.45,
+   "d": 0.5
+  }
+ ]
+}

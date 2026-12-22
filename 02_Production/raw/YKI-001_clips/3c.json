@@ -1,0 +1,14 @@
+{
+ "meta": {
+  "text": "Listening:",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "Listening",
+   "s": 0.0625,
+   "d": 0.55
+  }
+ ]
+}

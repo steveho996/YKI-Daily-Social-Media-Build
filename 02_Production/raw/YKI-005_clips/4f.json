@@ -1,0 +1,34 @@
+{
+ "meta": {
+  "text": "Does Saturday work for you?",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "Does",
+   "s": 0.05,
+   "d": 0.275
+  },
+  {
+   "text": "Saturday",
+   "s": 0.3375,
+   "d": 0.5125
+  },
+  {
+   "text": "work",
+   "s": 0.8625,
+   "d": 0.2125
+  },
+  {
+   "text": "for",
+   "s": 1.075,
+   "d": 0.125
+  },
+  {
+   "text": "you",
+   "s": 1.2125,
+   "d": 0.225
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "meta": {
+  "text": "Quiz: who lives next door? Answer in Finnish in the comments!",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "Quiz",
+   "s": 0.0875,
+   "d": 0.5
+  },
+  {
+   "text": "who",
+   "s": 1.125,
+   "d": 0.125
+  },
+  {
+   "text": "lives",
+   "s": 1.25,
+   "d": 0.35
+  },
+  {
+   "text": "next",
+   "s": 1.6125,
+   "d": 0.2625
+  },
+  {
+   "text": "door",
+   "s": 1.875,
+   "d": 0.3875
+  },
+  {
+   "text": "Answer",
+   "s": 2.65,
+   "d": 0.4125
+  },
+  {
+   "text": "in",
+   "s": 3.0625,
+   "d": 0.2125
+  },
+  {
+   "text": "Finnish",
+   "s": 3.2875,
+   "d": 0.5125
+  },
+  {
+   "text": "in",
+   "s": 3.9125,
+   "d": 0.0625
+  },
+  {
+   "text": "the",
+   "s": 3.9875,
+   "d": 0.075
+  },
+  {
+   "text": "comments",
+   "s": 4.075,
+   "d": 0.675
+  }
+ ]
+}

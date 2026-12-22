@@ -1,0 +1,39 @@
+{
+ "meta": {
+  "text": "Same pattern for hot and hungry:",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "Same",
+   "s": 0.075,
+   "d": 0.3375
+  },
+  {
+   "text": "pattern",
+   "s": 0.4125,
+   "d": 0.4125
+  },
+  {
+   "text": "for",
+   "s": 0.825,
+   "d": 0.125
+  },
+  {
+   "text": "hot",
+   "s": 0.9625,
+   "d": 0.4125
+  },
+  {
+   "text": "and",
+   "s": 1.45,
+   "d": 0.1375
+  },
+  {
+   "text": "hungry",
+   "s": 1.6,
+   "d": 0.6
+  }
+ ]
+}

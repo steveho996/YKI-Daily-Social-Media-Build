@@ -1,0 +1,49 @@
+{
+ "meta": {
+  "text": "Renting in Finland? Learn these six Finnish words.",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "Renting",
+   "s": 0.05,
+   "d": 0.3875
+  },
+  {
+   "text": "in",
+   "s": 0.45,
+   "d": 0.1
+  },
+  {
+   "text": "Finland",
+   "s": 0.5625,
+   "d": 0.4875
+  },
+  {
+   "text": "Learn",
+   "s": 1.4,
+   "d": 0.35
+  },
+  {
+   "text": "these",
+   "s": 1.7625,
+   "d": 0.2875
+  },
+  {
+   "text": "six",
+   "s": 2.0625,
+   "d": 0.35
+  },
+  {
+   "text": "Finnish",
+   "s": 2.425,
+   "d": 0.2875
+  },
+  {
+   "text": "words",
+   "s": 2.725,
+   "d": 0.525
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "meta": {
+  "text": "koska olen kipeä.",
+  "voice": "fi-FI-NooraNeural",
+  "rate": "-15%"
+ },
+ "words": [
+  {
+   "text": "koska",
+   "s": 0.108833,
+   "d": 0.397041
+  },
+  {
+   "text": "olen",
+   "s": 0.535291,
+   "d": 0.323541
+  },
+  {
+   "text": "kipeä",
+   "s": 0.88825,
+   "d": 0.602958
+  }
+ ]
+}

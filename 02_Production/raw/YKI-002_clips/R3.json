@@ -1,0 +1,69 @@
+{
+ "meta": {
+  "text": "So how do you say \"I'm thirsty\"? Write it in the comments!",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "So",
+   "s": 0.1,
+   "d": 0.4
+  },
+  {
+   "text": "how",
+   "s": 0.675,
+   "d": 0.175
+  },
+  {
+   "text": "do",
+   "s": 0.8625,
+   "d": 0.0625
+  },
+  {
+   "text": "you",
+   "s": 0.9375,
+   "d": 0.1
+  },
+  {
+   "text": "say",
+   "s": 1.05,
+   "d": 0.425
+  },
+  {
+   "text": "I'm",
+   "s": 1.4875,
+   "d": 0.2375
+  },
+  {
+   "text": "thirsty",
+   "s": 1.7375,
+   "d": 0.55
+  },
+  {
+   "text": "Write",
+   "s": 2.9625,
+   "d": 0.25
+  },
+  {
+   "text": "it",
+   "s": 3.225,
+   "d": 0.0875
+  },
+  {
+   "text": "in",
+   "s": 3.325,
+   "d": 0.05
+  },
+  {
+   "text": "the",
+   "s": 3.3875,
+   "d": 0.05
+  },
+  {
+   "text": "comments",
+   "s": 3.45,
+   "d": 0.6375
+  }
+ ]
+}

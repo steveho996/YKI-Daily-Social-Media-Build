@@ -1,6 +1,8 @@
 # large or generated media: kept in Google Drive, not in git
 02_Production/exports/
-02_Production/raw/
+02_Production/raw/*
+!02_Production/raw/YKI-*_clips/
+02_Production/raw/YKI-*_clips/*.wav
 03_QA/frames/
 __pycache__/
 *.pyc

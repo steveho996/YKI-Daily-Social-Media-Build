@@ -1,0 +1,49 @@
+{
+ "meta": {
+  "text": "Describe your home in Finnish, in three sentences.",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "Describe",
+   "s": 0.0875,
+   "d": 0.45
+  },
+  {
+   "text": "your",
+   "s": 0.55,
+   "d": 0.1
+  },
+  {
+   "text": "home",
+   "s": 0.6625,
+   "d": 0.25
+  },
+  {
+   "text": "in",
+   "s": 0.925,
+   "d": 0.1
+  },
+  {
+   "text": "Finnish",
+   "s": 1.0375,
+   "d": 0.5375
+  },
+  {
+   "text": "in",
+   "s": 1.725,
+   "d": 0.2
+  },
+  {
+   "text": "three",
+   "s": 1.9375,
+   "d": 0.3375
+  },
+  {
+   "text": "sentences",
+   "s": 2.275,
+   "d": 0.775
+  }
+ ]
+}

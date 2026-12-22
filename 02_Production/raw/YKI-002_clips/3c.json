@@ -1,0 +1,104 @@
+{
+ "meta": {
+  "text": "The ending double L, A means \"at\" or \"on\" you. You have the feeling. You are not the feeling.",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "The",
+   "s": 0.0875,
+   "d": 0.0625
+  },
+  {
+   "text": "ending",
+   "s": 0.1625,
+   "d": 0.4125
+  },
+  {
+   "text": "double",
+   "s": 0.5875,
+   "d": 0.3125
+  },
+  {
+   "text": "L",
+   "s": 0.925,
+   "d": 0.2625
+  },
+  {
+   "text": "A",
+   "s": 1.65,
+   "d": 0.0375
+  },
+  {
+   "text": "means",
+   "s": 1.7,
+   "d": 0.475
+  },
+  {
+   "text": "at",
+   "s": 2.2,
+   "d": 0.3
+  },
+  {
+   "text": "or",
+   "s": 2.525,
+   "d": 0.3125
+  },
+  {
+   "text": "on",
+   "s": 2.9125,
+   "d": 0.15
+  },
+  {
+   "text": "you",
+   "s": 3.075,
+   "d": 0.3375
+  },
+  {
+   "text": "You",
+   "s": 3.775,
+   "d": 0.0875
+  },
+  {
+   "text": "have",
+   "s": 3.875,
+   "d": 0.3
+  },
+  {
+   "text": "the",
+   "s": 4.1875,
+   "d": 0.0875
+  },
+  {
+   "text": "feeling",
+   "s": 4.2875,
+   "d": 0.675
+  },
+  {
+   "text": "You",
+   "s": 5.35,
+   "d": 0.1375
+  },
+  {
+   "text": "are",
+   "s": 5.5,
+   "d": 0.075
+  },
+  {
+   "text": "not",
+   "s": 5.5875,
+   "d": 0.275
+  },
+  {
+   "text": "the",
+   "s": 5.875,
+   "d": 0.075
+  },
+  {
+   "text": "feeling",
+   "s": 5.95,
+   "d": 0.5375
+  }
+ ]
+}

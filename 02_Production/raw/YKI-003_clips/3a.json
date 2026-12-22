@@ -1,0 +1,34 @@
+{
+ "meta": {
+  "text": "Step one: where you live.",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "Step",
+   "s": 0.0875,
+   "d": 0.3375
+  },
+  {
+   "text": "one",
+   "s": 0.425,
+   "d": 0.275
+  },
+  {
+   "text": "where",
+   "s": 1.3375,
+   "d": 0.1375
+  },
+  {
+   "text": "you",
+   "s": 1.475,
+   "d": 0.0875
+  },
+  {
+   "text": "live",
+   "s": 1.575,
+   "d": 0.45
+  }
+ ]
+}

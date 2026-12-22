@@ -1,0 +1,14 @@
+{
+ "meta": {
+  "text": "vuokranantaja.",
+  "voice": "fi-FI-NooraNeural",
+  "rate": "-15%"
+ },
+ "words": [
+  {
+   "text": "vuokranantaja",
+   "s": 0.106625,
+   "d": 1.073541
+  }
+ ]
+}

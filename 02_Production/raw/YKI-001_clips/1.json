@@ -1,0 +1,49 @@
+{
+ "meta": {
+  "text": "Taking Yki? Here's the whole exam in 40 seconds.",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "Taking",
+   "s": 0.0875,
+   "d": 0.35
+  },
+  {
+   "text": "Yki",
+   "s": 0.45,
+   "d": 0.45
+  },
+  {
+   "text": "Here's",
+   "s": 1.325,
+   "d": 0.2875
+  },
+  {
+   "text": "the",
+   "s": 1.625,
+   "d": 0.0625
+  },
+  {
+   "text": "whole",
+   "s": 1.7,
+   "d": 0.2875
+  },
+  {
+   "text": "exam",
+   "s": 2.0,
+   "d": 0.5
+  },
+  {
+   "text": "in",
+   "s": 2.5625,
+   "d": 0.1375
+  },
+  {
+   "text": "40 seconds",
+   "s": 2.7125,
+   "d": 0.9625
+  }
+ ]
+}

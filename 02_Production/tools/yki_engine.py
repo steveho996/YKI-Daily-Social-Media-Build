@@ -22,7 +22,7 @@ from PIL import Image, ImageDraw, ImageFont
 from fontTools.ttLib import TTFont
 
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
-import yki_say
+import yki_emoji, yki_say
 from yki_ffmpeg import tool
 
 # ----------------------------------------------------------------------------- paths / tools
@@ -41,7 +41,7 @@ LOGO_H = ROOT / "00_Brand" / "assets" / "logo" / "yki-logo-horizontal-2000.png"
 FONT_DIR = ROOT / "00_Brand" / "assets" / "fonts"
 FONT_HEAD = str(FONT_DIR / "Montserrat-ExtraBold.ttf")
 FONT_BODY = str(FONT_DIR / "Inter-Bold.ttf")
-FONT_EMOJI = "C:/Windows/Fonts/seguiemj.ttf"     # system colour-emoji font (fallback only)
+FONT_EMOJI = yki_emoji.PATH                      # system colour-emoji font (fallback only)
 for _f in (FONT_HEAD, FONT_BODY, FONT_EMOJI):
     if not pathlib.Path(_f).exists():
         raise SystemExit(f"font missing: {_f}")
@@ -104,7 +104,7 @@ _font_cache, _cmap_cache = {}, {}
 def font(path, size):
     key = (path, int(size))
     if key not in _font_cache:
-        _font_cache[key] = ImageFont.truetype(path, int(size))
+        _font_cache[key] = ImageFont.truetype(path, int(size), layout_engine=yki_emoji.BASIC)
     return _font_cache[key]
 
 
@@ -160,8 +160,7 @@ def draw_runs(d, img, x, baseline, text, fpath, size, fill, key_style=("white", 
             d.text((x, baseline), s, font=f, fill=fill, anchor="ls")
             x += f.getlength(s)
         elif kind == "e":
-            ef = font(FONT_EMOJI, size * 0.92)
-            d.text((x + size * 0.04, baseline + size * 0.08), s, font=ef, embedded_color=True, anchor="ls")
+            yki_emoji.draw(d, img, x + size * 0.04, baseline + size * 0.08, s, size * 0.92, font)
             x += size * 1.12
         elif kind == "k":                       # keycap: rounded square + digit
             sz = size * 0.92

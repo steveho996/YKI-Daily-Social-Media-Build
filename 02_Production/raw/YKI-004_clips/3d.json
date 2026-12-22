@@ -1,0 +1,14 @@
+{
+ "meta": {
+  "text": "naapuri.",
+  "voice": "fi-FI-NooraNeural",
+  "rate": "-15%"
+ },
+ "words": [
+  {
+   "text": "naapuri",
+   "s": 0.106625,
+   "d": 0.617666
+  }
+ ]
+}

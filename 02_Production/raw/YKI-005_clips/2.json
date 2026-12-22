@@ -1,0 +1,49 @@
+{
+ "meta": {
+  "text": "Yki-style writing practice: cancel coffee with a friend.",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "Yki-style",
+   "s": 0.075,
+   "d": 0.725
+  },
+  {
+   "text": "writing",
+   "s": 0.8125,
+   "d": 0.2875
+  },
+  {
+   "text": "practice",
+   "s": 1.1125,
+   "d": 0.5875
+  },
+  {
+   "text": "cancel",
+   "s": 2.2,
+   "d": 0.35
+  },
+  {
+   "text": "coffee",
+   "s": 2.55,
+   "d": 0.425
+  },
+  {
+   "text": "with",
+   "s": 3.05,
+   "d": 0.15
+  },
+  {
+   "text": "a",
+   "s": 3.2,
+   "d": 0.05
+  },
+  {
+   "text": "friend",
+   "s": 3.2625,
+   "d": 0.5375
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "meta": {
+  "text": "And a renovation:",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "And",
+   "s": 0.0875,
+   "d": 0.3
+  },
+  {
+   "text": "a",
+   "s": 0.4875,
+   "d": 0.0375
+  },
+  {
+   "text": "renovation",
+   "s": 0.5375,
+   "d": 0.75
+  }
+ ]
+}

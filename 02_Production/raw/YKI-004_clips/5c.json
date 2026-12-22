@@ -1,0 +1,44 @@
+{
+ "meta": {
+  "text": "There's a renovation in the apartment building.",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "There's",
+   "s": 0.0625,
+   "d": 0.175
+  },
+  {
+   "text": "a",
+   "s": 0.2375,
+   "d": 0.0375
+  },
+  {
+   "text": "renovation",
+   "s": 0.2875,
+   "d": 0.7125
+  },
+  {
+   "text": "in",
+   "s": 1.0125,
+   "d": 0.15
+  },
+  {
+   "text": "the",
+   "s": 1.175,
+   "d": 0.0625
+  },
+  {
+   "text": "apartment",
+   "s": 1.2375,
+   "d": 0.4125
+  },
+  {
+   "text": "building",
+   "s": 1.65,
+   "d": 0.475
+  }
+ ]
+}

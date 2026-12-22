@@ -1,0 +1,89 @@
+{
+ "meta": {
+  "text": "Quick quiz: which of the four parts scares you the most? Tell me in the comments!",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "Quick",
+   "s": 0.1,
+   "d": 0.2125
+  },
+  {
+   "text": "quiz",
+   "s": 0.3125,
+   "d": 0.5
+  },
+  {
+   "text": "which",
+   "s": 1.4125,
+   "d": 0.2125
+  },
+  {
+   "text": "of",
+   "s": 1.6375,
+   "d": 0.075
+  },
+  {
+   "text": "the",
+   "s": 1.7125,
+   "d": 0.1125
+  },
+  {
+   "text": "four",
+   "s": 1.8375,
+   "d": 0.3375
+  },
+  {
+   "text": "parts",
+   "s": 2.175,
+   "d": 0.3125
+  },
+  {
+   "text": "scares",
+   "s": 2.5,
+   "d": 0.35
+  },
+  {
+   "text": "you",
+   "s": 2.8625,
+   "d": 0.0625
+  },
+  {
+   "text": "the",
+   "s": 2.9375,
+   "d": 0.075
+  },
+  {
+   "text": "most",
+   "s": 3.025,
+   "d": 0.4875
+  },
+  {
+   "text": "Tell",
+   "s": 3.9125,
+   "d": 0.225
+  },
+  {
+   "text": "me",
+   "s": 4.15,
+   "d": 0.1375
+  },
+  {
+   "text": "in",
+   "s": 4.2875,
+   "d": 0.075
+  },
+  {
+   "text": "the",
+   "s": 4.375,
+   "d": 0.075
+  },
+  {
+   "text": "comments",
+   "s": 4.45,
+   "d": 0.7125
+  }
+ ]
+}

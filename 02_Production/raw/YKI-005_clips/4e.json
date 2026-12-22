@@ -1,0 +1,24 @@
+{
+ "meta": {
+  "text": "Käykö sinulle lauantai?",
+  "voice": "fi-FI-NooraNeural",
+  "rate": "-15%"
+ },
+ "words": [
+  {
+   "text": "Käykö",
+   "s": 0.108833,
+   "d": 0.352916
+  },
+  {
+   "text": "sinulle",
+   "s": 0.46175,
+   "d": 0.455875
+  },
+  {
+   "text": "lauantai",
+   "s": 0.917666,
+   "d": 0.794125
+  }
+ ]
+}

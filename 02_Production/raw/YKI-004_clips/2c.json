@@ -1,0 +1,39 @@
+{
+ "meta": {
+  "text": "And who gets it? The landlord:",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "And",
+   "s": 0.075,
+   "d": 0.2875
+  },
+  {
+   "text": "who",
+   "s": 0.5375,
+   "d": 0.225
+  },
+  {
+   "text": "gets",
+   "s": 0.775,
+   "d": 0.3
+  },
+  {
+   "text": "it",
+   "s": 1.0875,
+   "d": 0.25
+  },
+  {
+   "text": "The",
+   "s": 1.75,
+   "d": 0.0875
+  },
+  {
+   "text": "landlord",
+   "s": 1.85,
+   "d": 0.7125
+  }
+ ]
+}

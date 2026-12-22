@@ -1,0 +1,49 @@
+{
+ "meta": {
+  "text": "Can't meet your friend? Write this in Finnish.",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "Can't",
+   "s": 0.1,
+   "d": 0.2375
+  },
+  {
+   "text": "meet",
+   "s": 0.3375,
+   "d": 0.1625
+  },
+  {
+   "text": "your",
+   "s": 0.5125,
+   "d": 0.125
+  },
+  {
+   "text": "friend",
+   "s": 0.65,
+   "d": 0.4875
+  },
+  {
+   "text": "Write",
+   "s": 1.5,
+   "d": 0.2375
+  },
+  {
+   "text": "this",
+   "s": 1.75,
+   "d": 0.2
+  },
+  {
+   "text": "in",
+   "s": 1.9625,
+   "d": 0.1125
+  },
+  {
+   "text": "Finnish",
+   "s": 2.0875,
+   "d": 0.5875
+  }
+ ]
+}
