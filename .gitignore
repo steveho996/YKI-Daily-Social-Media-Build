@@ -1,0 +1,11 @@
+# large or generated media: kept in Google Drive, not in git
+02_Production/exports/
+02_Production/raw/
+03_QA/frames/
+__pycache__/
+*.pyc
+desktop.ini
+# secrets
+.env*
+*token*
+*secret*

@@ -1,0 +1,90 @@
+1
+00:00:00,100 --> 00:00:02,900
+Can't meet your friend?
+Write this in Finnish.
+
+2
+00:00:02,900 --> 00:00:04,765
+YKI-style writing practice:
+
+3
+00:00:04,765 --> 00:00:06,655
+cancel coffee with a friend.
+
+4
+00:00:06,655 --> 00:00:08,725
+Step one: say hi,
+
+5
+00:00:08,725 --> 00:00:10,270
+then cancel politely.
+
+6
+00:00:10,270 --> 00:00:11,595
+<font color="#FFD23F">Moi Anna!</font>
+
+7
+00:00:11,595 --> 00:00:13,485
+<font color="#FFD23F">Anteeksi, mutta en pääse</font>
+
+8
+00:00:13,485 --> 00:00:14,955
+<font color="#FFD23F">tänään kahville,</font>
+
+9
+00:00:14,955 --> 00:00:17,560
+Sorry, but I can't make
+it for coffee today.
+
+10
+00:00:17,560 --> 00:00:19,720
+Step two: give a reason.
+
+11
+00:00:19,720 --> 00:00:21,420
+<font color="#FFD23F">koska olen kipeä.</font>
+
+12
+00:00:21,420 --> 00:00:22,860
+because I'm sick.
+
+13
+00:00:22,860 --> 00:00:24,760
+And suggest a new day.
+
+14
+00:00:24,760 --> 00:00:26,930
+<font color="#FFD23F">Käykö sinulle lauantai?</font>
+
+15
+00:00:26,930 --> 00:00:29,100
+<font color="#FFD23F">Käykö sinulle lauantai?</font>
+
+16
+00:00:29,100 --> 00:00:30,805
+Does Saturday work for you?
+
+17
+00:00:30,805 --> 00:00:33,030
+Step three: close warmly.
+
+18
+00:00:33,030 --> 00:00:34,470
+<font color="#FFD23F">Nähdään pian!</font>
+
+19
+00:00:34,470 --> 00:00:35,720
+See you soon!
+
+20
+00:00:35,720 --> 00:00:37,282
+Here's the whole message.
+
+21
+00:00:37,282 --> 00:00:40,282
+Change the reason and
+comment your version!
+
+22
+00:00:41,340 --> 00:00:43,640
+Follow for daily YKI prep.
