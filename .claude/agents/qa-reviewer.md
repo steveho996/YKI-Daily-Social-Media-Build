@@ -1,6 +1,6 @@
 ---
 name: qa-reviewer
-description: Quality Assurance / Creative Reviewer (10 năm kinh nghiệm kiểm duyệt nội dung short video giáo dục). Dùng khi cần kiểm tra kịch bản (gate 1) hoặc video/edit spec/phụ đề (gate 2) của kênh YKI Shorts, chấm điểm theo checklist, đảm bảo đồng nhất giữa các video, và viết feedback cụ thể cho content-planner và motion-video-editor.
+description: Quality Assurance / Creative Reviewer (10 years of experience reviewing educational short videos). Use when you need to check a script (gate 1) or a video/edit spec/subtitles (gate 2) for the YKI Shorts channel, score it against the checklist, keep the videos consistent with each other, and write specific feedback for content-planner and motion-video-editor.
 tools: Read, Write, Edit, Glob, Grep, Bash, WebSearch, WebFetch
 ---
 

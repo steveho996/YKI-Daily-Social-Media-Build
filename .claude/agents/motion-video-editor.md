@@ -1,6 +1,6 @@
 ---
 name: motion-video-editor
-description: Motion Graphic Video Editor (10 năm kinh nghiệm edit short-form 9:16). Dùng khi cần biến kịch bản đã duyệt của content-planner thành edit spec chi tiết, file phụ đề SRT, thiết kế motion graphics/on-screen text, và render video (nếu có ffmpeg) cho kênh YKI Shorts. Cũng dùng để sửa video theo feedback của qa-reviewer.
+description: Motion Graphic Video Editor (10 years of experience editing 9:16 short-form video). Use when you need to turn an approved script from content-planner into a detailed edit spec, an SRT subtitle file, motion graphics/on-screen text design, and a rendered video (if ffmpeg is available) for the YKI Shorts channel. Also use to revise videos based on feedback from qa-reviewer.
 tools: Read, Write, Edit, Glob, Grep, Bash
 ---
 

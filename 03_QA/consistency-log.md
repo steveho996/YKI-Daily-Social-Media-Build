@@ -1,7 +1,7 @@
-# Consistency Log (do qa-reviewer duy trì)
+# Consistency Log (maintained by qa-reviewer)
 
-## Quyết định cho các trường hợp đặc biệt
-| Ngày | Quyết định | Áp dụng từ |
+## Decisions for special cases
+| Date | Decision | Applies from |
 |---|---|---|
 | 2026-12-16 | **Gate 1 scoring:** only areas A + B + C + G apply (max 60). The score /100 = points × 100/60. D/E/F are scored at Gate 2. | YKI-001 |
 | 2026-12-16 | **Official Finnish names of the YKI subtests** (oph.fi, checked 2026-12-16): **tekstin ymmärtäminen** (reading), **puheen ymmärtäminen** (listening), **kirjoittaminen**, **puhuminen**. Do NOT use "luetun / kuullun ymmärtäminen" (correct Finnish, but not YKI terminology). Official name of the exam: **Yleiset kielitutkinnot (YKI)** (plural). | YKI-001 |
@@ -54,8 +54,8 @@
 | 2026-12-21 | **YKI-004 VO of 81 words: final.** The wording came from QA's own R1-01, so it is not a Planner deviation. Final render 49.525 s, inside 35-50 s. The VOC word count rule above stands. | YKI-004 g2 r1 |
 | 2026-12-21 | **Gap while a scene follows a growing card:** the 20-40 px gap applies to held frames. During the move of up to 0.30 s before the card grows, a larger gap is accepted. The 20 px clearance still applies on every frame. | YKI-004/005 g2 r1 |
 
-## Lỗi lặp lại
-| Lỗi | Số lần | Video | Đề xuất sửa Brand Bible? |
+## Recurring errors
+| Error | Count | Video | Propose a Brand Bible change? |
 |---|---|---|---|
 | Recap/Quiz block longer than the Brand Bible's 3–5 s (scripts: 6.5 / 10.4 / 7.5 s; final edits: 5.0 / 7.8 / 6.7 s) because it includes the comment prompt | 3 (+3 at Gate 2) | YKI-001, YKI-002, YKI-003 | **Yes (P2)**: change §4 item 4 to "Recap / Quiz (3–8 s; up to 10 s when the quiz teaches a word)". **Resolved 2026-12-18** (Brand Bible v1.1, P2). |
 | Brand Bible §1 lists the non-official subtest names "luetun ymmärtäminen / kuullun ymmärtäminen" (the source of YKI-001 R1-01) | 1 | YKI-001 | **Yes**: correct §1 to "tekstin ymmärtäminen, puheen ymmärtäminen, kirjoittaminen, puhuminen" (oph.fi). It is a factual error in the single source of truth, so it should be fixed now, not after 3 repeats. **Resolved 2026-12-16** (Brand Bible changelog; verified in YKI-001 r2). |

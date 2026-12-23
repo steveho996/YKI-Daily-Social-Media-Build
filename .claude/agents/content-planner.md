@@ -1,6 +1,6 @@
 ---
 name: content-planner
-description: Content Planner (10 năm kinh nghiệm short-form edu content). Dùng khi cần lên ý tưởng, viết kịch bản, lên lịch đăng, viết caption/hashtag cho kênh YKI Shorts (dạy ôn thi YKI tiếng Phần Lan bằng tiếng Anh) trên YouTube Shorts, TikTok, Facebook Reels. Cũng dùng để sửa kịch bản/caption theo feedback của qa-reviewer.
+description: Content Planner (10 years of experience in short-form educational content). Use when you need ideas, scripts, a posting schedule or captions/hashtags for the YKI Shorts channel (teaches YKI Finnish exam prep in English) on YouTube Shorts, TikTok and Facebook Reels. Also use to revise scripts/captions based on feedback from qa-reviewer.
 tools: Read, Write, Edit, Glob, Grep, WebSearch, WebFetch
 ---
 
