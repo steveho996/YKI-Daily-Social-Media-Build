@@ -34,21 +34,21 @@ This repository holds the scripts, brand rules, quality reviews and Python rende
 | YKI-018 | Speaking Simulator | Speaking task: talk about your free time | Made, waiting for the listening check |
 | YKI-019 | Common Mistakes | Menen kaupassa vs Menen kauppaan (going to / being at) | Made, waiting for the listening check |
 | YKI-020 | Writing Templates | Informal message template: invite a friend to your birthday party | Made, waiting for the listening check |
-| YKI-021 | Listening Challenge | Listening challenge: a shop closing announcement | Made, waiting for the listening check |
-| YKI-022 | YKI Words | 6 bus and train words for YKI (matkustaminen) | Made, waiting for the listening check |
-| YKI-023 | Common Mistakes | Kaksi auto vs kaksi autoa (numbers + partitive) | Made, waiting for the listening check |
-| YKI-024 | Speaking Simulator | Speaking task: tell about your weekend (past tense) | Made, waiting for the listening check |
-| YKI-025 | Writing Templates | Message template: ask a seller about a used bike | Made, waiting for the listening check |
-| YKI-026 | YKI Explained | After the YKI test: results and certificate | Made, waiting for the listening check |
-| YKI-027 | YKI Words | 6 weather words for YKI (sää) | Made, waiting for the listening check |
-| YKI-028 | Speaking Simulator | Speaking: what to say when you don't understand | Made, waiting for the listening check |
-| YKI-029 | Common Mistakes | Minä ei puhu vs En puhu (the negative verb) | Made, waiting for the listening check |
-| YKI-030 | Writing Templates | Feedback template: write to a restaurant | Made, waiting for the listening check |
-| YKI-031 | Listening Challenge | Listening challenge: a weather forecast | Made, waiting for the listening check |
-| YKI-032 | YKI Words | 6 food shopping words for YKI (ruokakauppa) | Made, waiting for the listening check |
-| YKI-033 | Common Mistakes | Rakastan sinä vs Rakastan sinua (I love you) | Made, waiting for the listening check |
-| YKI-034 | Speaking Simulator | Speaking task: introduce yourself | Made, waiting for the listening check |
-| YKI-035 | Writing Templates | Message template: tell your boss you're sick | Made, waiting for the listening check |
+| YKI-021 | Listening Challenge | Listening challenge: a shop closing announcement | Made, on hold |
+| YKI-022 | YKI Words | 6 bus and train words for YKI (matkustaminen) | Made, on hold |
+| YKI-023 | Common Mistakes | Kaksi auto vs kaksi autoa (numbers + partitive) | Made, on hold |
+| YKI-024 | Speaking Simulator | Speaking task: tell about your weekend (past tense) | Made, on hold |
+| YKI-025 | Writing Templates | Message template: ask a seller about a used bike | Made, on hold |
+| YKI-026 | YKI Explained | After the YKI test: results and certificate | Made, on hold |
+| YKI-027 | YKI Words | 6 weather words for YKI (sää) | Made, on hold |
+| YKI-028 | Speaking Simulator | Speaking: what to say when you don't understand | Made, on hold |
+| YKI-029 | Common Mistakes | Minä ei puhu vs En puhu (the negative verb) | Made, on hold |
+| YKI-030 | Writing Templates | Feedback template: write to a restaurant | Made, on hold |
+| YKI-031 | Listening Challenge | Listening challenge: a weather forecast | Made, on hold |
+| YKI-032 | YKI Words | 6 food shopping words for YKI (ruokakauppa) | Made, on hold |
+| YKI-033 | Common Mistakes | Rakastan sinä vs Rakastan sinua (I love you) | Made, on hold |
+| YKI-034 | Speaking Simulator | Speaking task: introduce yourself | Made, on hold |
+| YKI-035 | Writing Templates | Message template: tell your boss you're sick | Made, on hold |
 
 Status as of 23 December 2026. The [content calendar](01_Planning/content-calendar.csv) lists upcoming topics, and the [publish log](04_Published/publish-log.csv) records what has been posted.
 
