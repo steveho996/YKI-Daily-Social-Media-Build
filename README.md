@@ -93,7 +93,7 @@ TikTok and YouTube are not automated.
 - Never reuse an episode number.
 - Never commit tokens or passwords.
 
-The full project instructions, in Vietnamese, are in [`CLAUDE.md`](CLAUDE.md).
+The full project instructions are in [`CLAUDE.md`](CLAUDE.md).
 
 ## Fonts
 
