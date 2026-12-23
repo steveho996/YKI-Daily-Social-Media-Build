@@ -19,6 +19,36 @@ This repository holds the scripts, brand rules, quality reviews and Python rende
 | YKI-003 | Speaking Simulator | *Kerro kodistasi* (tell about your home) | Approved |
 | YKI-004 | YKI Words | 6 housing words | Approved |
 | YKI-005 | Writing Templates | Cancelling a meeting with a friend | Approved |
+| YKI-006 | Speaking Simulator | Speaking task: Complain politely in a shop | Made, waiting for the listening check |
+| YKI-007 | Listening Challenge | Listening challenge: train station announcement | Made, waiting for the listening check |
+| YKI-008 | Common Mistakes | Partitive mistake: Juon kahvi vs Juon kahvia | Made, waiting for the listening check |
+| YKI-009 | Writing Templates | Formal email template: complaint to the building manager | Made, waiting for the listening check |
+| YKI-010 | Speaking Simulator | Giving your opinion: Mielestäni... / Minun mielestäni... | Made, waiting for the listening check |
+| YKI-011 | YKI Words | 6 health words for YKI (terveys) | Made, waiting for the listening check |
+| YKI-012 | Common Mistakes | Pidän kahvi vs Pidän kahvista (I like coffee) | Made, waiting for the listening check |
+| YKI-013 | Writing Templates | Message template: tell your teacher you can't come to class | Made, waiting for the listening check |
+| YKI-014 | Listening Challenge | Listening challenge: a voicemail from the dentist | Made, waiting for the listening check |
+| YKI-015 | Speaking Simulator | Speaking task: call and book a doctor's appointment | Made, waiting for the listening check |
+| YKI-016 | YKI Explained | YKI goes digital in 2027: what changes and what stays | Made, waiting for the listening check |
+| YKI-017 | YKI Words | 6 work words for YKI (työ) | Made, waiting for the listening check |
+| YKI-018 | Speaking Simulator | Speaking task: talk about your free time | Made, waiting for the listening check |
+| YKI-019 | Common Mistakes | Menen kaupassa vs Menen kauppaan (going to / being at) | Made, waiting for the listening check |
+| YKI-020 | Writing Templates | Informal message template: invite a friend to your birthday party | Made, waiting for the listening check |
+| YKI-021 | Listening Challenge | Listening challenge: a shop closing announcement | Made, waiting for the listening check |
+| YKI-022 | YKI Words | 6 bus and train words for YKI (matkustaminen) | Made, waiting for the listening check |
+| YKI-023 | Common Mistakes | Kaksi auto vs kaksi autoa (numbers + partitive) | Made, waiting for the listening check |
+| YKI-024 | Speaking Simulator | Speaking task: tell about your weekend (past tense) | Made, waiting for the listening check |
+| YKI-025 | Writing Templates | Message template: ask a seller about a used bike | Made, waiting for the listening check |
+| YKI-026 | YKI Explained | After the YKI test: results and certificate | Made, waiting for the listening check |
+| YKI-027 | YKI Words | 6 weather words for YKI (sää) | Made, waiting for the listening check |
+| YKI-028 | Speaking Simulator | Speaking: what to say when you don't understand | Made, waiting for the listening check |
+| YKI-029 | Common Mistakes | Minä ei puhu vs En puhu (the negative verb) | Made, waiting for the listening check |
+| YKI-030 | Writing Templates | Feedback template: write to a restaurant | Made, waiting for the listening check |
+| YKI-031 | Listening Challenge | Listening challenge: a weather forecast | Made, waiting for the listening check |
+| YKI-032 | YKI Words | 6 food shopping words for YKI (ruokakauppa) | Made, waiting for the listening check |
+| YKI-033 | Common Mistakes | Rakastan sinä vs Rakastan sinua (I love you) | Made, waiting for the listening check |
+| YKI-034 | Speaking Simulator | Speaking task: introduce yourself | Made, waiting for the listening check |
+| YKI-035 | Writing Templates | Message template: tell your boss you're sick | Made, waiting for the listening check |
 
 Status as of 23 December 2026. The [content calendar](01_Planning/content-calendar.csv) lists upcoming topics, and the [publish log](04_Published/publish-log.csv) records what has been posted.
 
