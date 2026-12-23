@@ -1,0 +1,34 @@
+{
+ "meta": {
+  "text": "Step one: where you're from.",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "Step",
+   "s": 0.0625,
+   "d": 0.3375
+  },
+  {
+   "text": "one",
+   "s": 0.4,
+   "d": 0.275
+  },
+  {
+   "text": "where",
+   "s": 1.1875,
+   "d": 0.1375
+  },
+  {
+   "text": "you're",
+   "s": 1.325,
+   "d": 0.1
+  },
+  {
+   "text": "from",
+   "s": 1.4375,
+   "d": 0.475
+  }
+ ]
+}

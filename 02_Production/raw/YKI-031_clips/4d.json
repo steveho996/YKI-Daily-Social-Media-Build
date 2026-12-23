@@ -1,0 +1,19 @@
+{
+ "meta": {
+  "text": "viisi astetta.",
+  "voice": "fi-FI-NooraNeural",
+  "rate": "-15%"
+ },
+ "words": [
+  {
+   "text": "viisi",
+   "s": 0.106625,
+   "d": 0.441166
+  },
+  {
+   "text": "astetta",
+   "s": 0.621333,
+   "d": 0.75
+  }
+ ]
+}

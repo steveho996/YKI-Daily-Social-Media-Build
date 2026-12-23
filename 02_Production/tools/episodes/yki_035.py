@@ -1,0 +1,65 @@
+# YKI-035 — Message template: tell your boss you're sick (WRT). VO text = script.
+EPISODE = dict(
+    id="YKI-035", series="WRT", slug="sick-day-message", tag="WRITING TEMPLATES #7",
+    title="Message template: tell your boss you're sick",
+    script_date="2026-12-23", qa="r1",
+    rows=[
+        ("1", "en", "Sick today? Send your boss this Finnish message."),
+        ("2", "en", "YKI-style writing practice: a message to your boss.", {"snap": True}),
+        ("3a", "en", "Step one: say you can't come."),
+        ("3b", "fi", "Hei Anna!"),
+        ("3c", "fi", "En valitettavasti pääse tänään töihin.", {"snap": True}),
+        ("3d", "en", "Unfortunately, I can't come to work today."),
+        ("4a", "en", "Step two: say why."),
+        ("4b", "fi", "Olen kipeä, ja minulla on kuumetta.", {"snap": True}),
+        ("4c", "en", "I'm sick, and I have a fever."),
+        ("5a", "en", "Step three: say what happens next."),
+        ("5b", "fi", "Kerron huomenna, miten voin.", {"snap": True}),
+        ("5c", "en", "I'll tell you tomorrow how I'm doing."),
+        ("5d", "fi", "Terveisin Mika"),
+        ("R", "en", "Here's the whole message. Change the reason and comment your version!", {"extra_gap": 1.5}),
+        ("C", "en", "Follow for daily YKI prep."),
+    ],
+    hook=dict(row="1", lines=["Sick today?", "Tell your boss", "in Finnish"]),
+    cards=[
+        dict(id="T", until="3a", visual="task card", lines=[
+            dict(s="h", t="The task: a message", at="2"),
+            dict(s="h", t="to your boss", at="2"),
+        ]),
+        dict(id="S1", until="4a", visual="step counter 1", lines=[
+            dict(s="h", t="1️⃣ HI + THE NEWS", at="3a"),
+            dict(s="fi", t="Hei Anna!", at="3b", sfx="pop"),
+            dict(s="en", t="Hi Anna!", at="3b"),
+            dict(s="fi", t="En valitettavasti pääse", at="3c", sfx="pop"),
+            dict(s="fi", t="tänään töihin.", at="3c"),
+            dict(s="en", t="Unfortunately, I can't", at="3d"),
+            dict(s="en", t="come to work today.", at="3d"),
+        ]),
+        dict(id="S2", until="5a", visual="step counter 2", lines=[
+            dict(s="h", t="2️⃣ THE REASON", at="4a"),
+            dict(s="fi", t="Olen kipeä, ja minulla", at="4b", sfx="pop"),
+            dict(s="fi", t="on kuumetta.", at="4b"),
+            dict(s="en", t="I'm sick, and", at="4c"),
+            dict(s="en", t="I have a fever.", at="4c"),
+        ]),
+        dict(id="S3", until="R", visual="step counter 3", lines=[
+            dict(s="h", t="3️⃣ NEXT + CLOSE", at="5a"),
+            dict(s="fi", t="Kerron huomenna,", at="5b", sfx="pop"),
+            dict(s="fi", t="miten voin.", at="5b"),
+            dict(s="en", t="I'll tell you tomorrow", at="5c"),
+            dict(s="en", t="how I'm doing.", at="5c"),
+            dict(s="fi", t="Terveisin Mika", at="5d", sfx="pop"),
+            dict(s="en", t="Regards, Mika", at="5d"),
+        ]),
+        dict(id="RC", until="C", visual="full message, Finnish only; held still, no pulse", lines=[
+            dict(s="fi_block", t="Hei Anna!\nEn valitettavasti pääse\ntänään töihin. Olen kipeä,\nja minulla on kuumetta.\n"
+                                 "Kerron huomenna,\nmiten voin.\nTerveisin Mika", at="R", sfx="ding"),
+            dict(s="cp", t="Your turn: comment below 👇", at="R"),
+        ]),
+    ],
+    groups=[["T"], ["S1"], ["S2"], ["S3"], ["RC"]],
+    illustrations=[
+        dict(id="A", scene="sick_message", under="T", size=(640, 280), at="2+message", until="3a"),
+        dict(id="B", scene="fever", under="S2", size=(620, 290), at="4b", until="4c"),
+    ],
+)

@@ -1,0 +1,24 @@
+{
+ "meta": {
+  "text": "And the checkout:",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "And",
+   "s": 0.0875,
+   "d": 0.2875
+  },
+  {
+   "text": "the",
+   "s": 0.3875,
+   "d": 0.075
+  },
+  {
+   "text": "checkout",
+   "s": 0.475,
+   "d": 0.65
+  }
+ ]
+}

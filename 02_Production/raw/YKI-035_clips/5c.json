@@ -1,0 +1,44 @@
+{
+ "meta": {
+  "text": "I'll tell you tomorrow how I'm doing.",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "I'll",
+   "s": 0.0875,
+   "d": 0.1
+  },
+  {
+   "text": "tell",
+   "s": 0.2,
+   "d": 0.1875
+  },
+  {
+   "text": "you",
+   "s": 0.4,
+   "d": 0.1
+  },
+  {
+   "text": "tomorrow",
+   "s": 0.5,
+   "d": 0.425
+  },
+  {
+   "text": "how",
+   "s": 0.9375,
+   "d": 0.1875
+  },
+  {
+   "text": "I'm",
+   "s": 1.125,
+   "d": 0.125
+  },
+  {
+   "text": "doing",
+   "s": 1.2625,
+   "d": 0.4625
+  }
+ ]
+}

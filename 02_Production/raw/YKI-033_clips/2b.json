@@ -1,0 +1,69 @@
+{
+ "meta": {
+  "text": "Not quite. After \"I love\", the person or thing changes its form.",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "Not",
+   "s": 0.075,
+   "d": 0.3875
+  },
+  {
+   "text": "quite",
+   "s": 0.4625,
+   "d": 0.525
+  },
+  {
+   "text": "After",
+   "s": 1.4,
+   "d": 0.4375
+  },
+  {
+   "text": "I",
+   "s": 1.85,
+   "d": 0.0625
+  },
+  {
+   "text": "love",
+   "s": 1.925,
+   "d": 0.4375
+  },
+  {
+   "text": "the",
+   "s": 2.625,
+   "d": 0.0875
+  },
+  {
+   "text": "person",
+   "s": 2.725,
+   "d": 0.55
+  },
+  {
+   "text": "or",
+   "s": 3.2875,
+   "d": 0.2
+  },
+  {
+   "text": "thing",
+   "s": 3.5,
+   "d": 0.375
+  },
+  {
+   "text": "changes",
+   "s": 3.8875,
+   "d": 0.3875
+  },
+  {
+   "text": "its",
+   "s": 4.2875,
+   "d": 0.1375
+  },
+  {
+   "text": "form",
+   "s": 4.4375,
+   "d": 0.4125
+  }
+ ]
+}

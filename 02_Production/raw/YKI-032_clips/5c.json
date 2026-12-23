@@ -1,0 +1,39 @@
+{
+ "meta": {
+  "text": "Excuse me, where is the cheese?",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "Excuse",
+   "s": 0.05,
+   "d": 0.525
+  },
+  {
+   "text": "me",
+   "s": 0.575,
+   "d": 0.275
+  },
+  {
+   "text": "where",
+   "s": 1.1,
+   "d": 0.1625
+  },
+  {
+   "text": "is",
+   "s": 1.275,
+   "d": 0.1
+  },
+  {
+   "text": "the",
+   "s": 1.375,
+   "d": 0.075
+  },
+  {
+   "text": "cheese",
+   "s": 1.45,
+   "d": 0.65
+  }
+ ]
+}

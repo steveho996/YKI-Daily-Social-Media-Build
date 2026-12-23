@@ -1,0 +1,39 @@
+{
+ "meta": {
+  "text": "Step three: say what happens next.",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "Step",
+   "s": 0.075,
+   "d": 0.3125
+  },
+  {
+   "text": "three",
+   "s": 0.3875,
+   "d": 0.4
+  },
+  {
+   "text": "say",
+   "s": 1.3,
+   "d": 0.2875
+  },
+  {
+   "text": "what",
+   "s": 1.6,
+   "d": 0.1125
+  },
+  {
+   "text": "happens",
+   "s": 1.725,
+   "d": 0.4
+  },
+  {
+   "text": "next",
+   "s": 2.125,
+   "d": 0.4875
+  }
+ ]
+}

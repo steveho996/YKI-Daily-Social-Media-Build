@@ -1,0 +1,44 @@
+{
+ "meta": {
+  "text": "Step two: how long you've lived here.",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "Step",
+   "s": 0.1,
+   "d": 0.2875
+  },
+  {
+   "text": "two",
+   "s": 0.3875,
+   "d": 0.3
+  },
+  {
+   "text": "how",
+   "s": 1.225,
+   "d": 0.125
+  },
+  {
+   "text": "long",
+   "s": 1.3625,
+   "d": 0.25
+  },
+  {
+   "text": "you've",
+   "s": 1.625,
+   "d": 0.1625
+  },
+  {
+   "text": "lived",
+   "s": 1.8,
+   "d": 0.2125
+  },
+  {
+   "text": "here",
+   "s": 2.025,
+   "d": 0.375
+  }
+ ]
+}

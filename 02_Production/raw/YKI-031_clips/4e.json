@@ -1,0 +1,24 @@
+{
+ "meta": {
+  "text": "And below zero:",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "And",
+   "s": 0.0875,
+   "d": 0.15
+  },
+  {
+   "text": "below",
+   "s": 0.25,
+   "d": 0.3875
+  },
+  {
+   "text": "zero",
+   "s": 0.65,
+   "d": 0.5375
+  }
+ ]
+}

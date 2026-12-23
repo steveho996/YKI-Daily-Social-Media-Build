@@ -1,0 +1,44 @@
+{
+ "meta": {
+  "text": "Speaking practice, Yki style: tell about yourself.",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "Speaking",
+   "s": 0.1,
+   "d": 0.45
+  },
+  {
+   "text": "practice",
+   "s": 0.5625,
+   "d": 0.575
+  },
+  {
+   "text": "Yki",
+   "s": 1.3875,
+   "d": 0.2125
+  },
+  {
+   "text": "style",
+   "s": 1.6125,
+   "d": 0.5
+  },
+  {
+   "text": "tell",
+   "s": 2.7,
+   "d": 0.175
+  },
+  {
+   "text": "about",
+   "s": 2.875,
+   "d": 0.2
+  },
+  {
+   "text": "yourself",
+   "s": 3.075,
+   "d": 0.6125
+  }
+ ]
+}

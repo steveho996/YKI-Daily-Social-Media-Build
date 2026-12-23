@@ -1,0 +1,24 @@
+{
+ "meta": {
+  "text": "Second, a fruit:",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "Second",
+   "s": 0.075,
+   "d": 0.4625
+  },
+  {
+   "text": "a",
+   "s": 0.7125,
+   "d": 0.05
+  },
+  {
+   "text": "fruit",
+   "s": 0.7625,
+   "d": 0.4875
+  }
+ ]
+}

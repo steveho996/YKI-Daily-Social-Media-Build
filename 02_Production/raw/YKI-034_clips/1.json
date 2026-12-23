@@ -1,0 +1,54 @@
+{
+ "meta": {
+  "text": "Introduce yourself in Finnish. More than just your name!",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "Introduce",
+   "s": 0.075,
+   "d": 0.475
+  },
+  {
+   "text": "yourself",
+   "s": 0.5625,
+   "d": 0.4625
+  },
+  {
+   "text": "in",
+   "s": 1.0375,
+   "d": 0.1375
+  },
+  {
+   "text": "Finnish",
+   "s": 1.1875,
+   "d": 0.55
+  },
+  {
+   "text": "More",
+   "s": 2.1125,
+   "d": 0.275
+  },
+  {
+   "text": "than",
+   "s": 2.4,
+   "d": 0.1625
+  },
+  {
+   "text": "just",
+   "s": 2.575,
+   "d": 0.275
+  },
+  {
+   "text": "your",
+   "s": 2.8625,
+   "d": 0.0875
+  },
+  {
+   "text": "name",
+   "s": 2.95,
+   "d": 0.5125
+  }
+ ]
+}

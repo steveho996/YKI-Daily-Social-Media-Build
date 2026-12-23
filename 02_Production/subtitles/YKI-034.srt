@@ -1,0 +1,83 @@
+1
+00:00:00,100 --> 00:00:02,012
+Introduce yourself in Finnish.
+
+2
+00:00:02,012 --> 00:00:03,700
+More than just your name!
+
+3
+00:00:03,700 --> 00:00:04,960
+Speaking practice,
+
+4
+00:00:04,960 --> 00:00:07,230
+YKI style: tell about yourself.
+
+5
+00:00:07,230 --> 00:00:09,310
+Step one: where you're from.
+
+6
+00:00:09,310 --> 00:00:10,361
+<font color="#FFD23F">Olen Maria, ja</font>
+
+7
+00:00:10,361 --> 00:00:12,760
+<font color="#FFD23F">olen kotoisin Espanjasta.</font>
+
+8
+00:00:12,760 --> 00:00:15,070
+I'm Maria,
+and I'm from Spain.
+
+9
+00:00:15,070 --> 00:00:17,575
+Step two: how long
+you've lived here.
+
+10
+00:00:17,575 --> 00:00:20,450
+<font color="#FFD23F">Olen asunut Suomessa
+kolme vuotta.</font>
+
+11
+00:00:20,450 --> 00:00:22,800
+I've lived in Finland
+for three years.
+
+12
+00:00:22,800 --> 00:00:25,370
+Step three:
+why you study Finnish.
+
+13
+00:00:25,370 --> 00:00:26,696
+<font color="#FFD23F">Opiskelen suomea,</font>
+
+14
+00:00:26,696 --> 00:00:29,370
+<font color="#FFD23F">koska haluan
+työskennellä täällä.</font>
+
+15
+00:00:29,370 --> 00:00:30,435
+I study Finnish
+
+16
+00:00:30,435 --> 00:00:32,720
+because I want to work here.
+
+17
+00:00:32,720 --> 00:00:35,030
+Your turn:
+where are you from?
+
+18
+00:00:35,030 --> 00:00:37,355
+Answer in Finnish
+in the comments!
+
+19
+00:00:37,355 --> 00:00:39,655
+Follow for daily YKI prep.

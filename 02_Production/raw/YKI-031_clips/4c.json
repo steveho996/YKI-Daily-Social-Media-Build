@@ -1,0 +1,19 @@
+{
+ "meta": {
+  "text": "Five degrees:",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "Five",
+   "s": 0.175,
+   "d": 0.225
+  },
+  {
+   "text": "degrees",
+   "s": 0.4125,
+   "d": 0.6625
+  }
+ ]
+}

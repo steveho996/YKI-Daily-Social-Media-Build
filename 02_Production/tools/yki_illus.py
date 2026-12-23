@@ -1989,6 +1989,64 @@ def s_good_slow(sc, lt, cues):
     if x > 0: sc.put(clock(96, 0, 20), 520, 108, scale=popc(x), alpha=min(1.0, 3 * x))
 
 
+# ---------------------------------------------------------------- YKI-031–035 elements
+def s_radio_listen(sc, lt, cues):
+    """Listening to a forecast: the loudspeaker sends sound waves to the learner (same picture as the station scene)."""
+    s_station_listen(sc, lt, cues)
+
+
+def s_cheese(sc, lt, cues):
+    """'juusto' (cheese): 🧀."""
+    sc.put(emoji_img("🧀", 160), 150, 106 + 2 * math.sin(BOB * lt))
+
+
+def s_fruit(sc, lt, cues):
+    """'hedelmä' (fruit): 🍎."""
+    sc.put(emoji_img("🍎", 160), 150, 106 + 2 * math.sin(BOB * lt))
+
+
+def s_vegetable(sc, lt, cues):
+    """'vihannes' (vegetable): 🥕."""
+    sc.put(emoji_img("🥕", 160), 150, 106 + 2 * math.sin(BOB * lt))
+
+
+def s_love_you(sc, lt, cues):
+    """'Rakastan sinua' (I love you): the learner 🙂, a warm heart, the second person 🙂."""
+    b = 2 * math.sin(BOB * lt)
+    sc.put(learner("🙂", 126), 100, 126 + b)
+    x = prog(lt, 0.3, 0.25)
+    if x > 0: sc.put(warm_heart(110), 330, 108, scale=popc(x), alpha=min(1.0, 3 * x))
+    sc.put(second_person("🙂", 126), 560, 126 - b)
+
+
+def s_music_snow(sc, lt, cues):
+    """'Rakastan musiikkia' … 'Rakastan talvea': the note 🎵; the snowflake ❄️ pops on 'talvea' (winter)."""
+    sc.put(emoji_img("🎵", 150), 160, 110)
+    x = prog(lt, cues.get("winter", 1.8), 0.25)
+    if x > 0: sc.put(emoji_img("❄️", 150), 420, 110, scale=popc(x), alpha=min(1.0, 3 * x))
+
+
+def s_introduce(sc, lt, cues):
+    """Introducing yourself: the learner speaks (sound waves) to the second person."""
+    b = 2 * math.sin(BOB * lt)
+    sc.put(learner("🙂", 130), 110, 130 + b)
+    sound_arcs(sc, 210, 100, lt, direction=1, span=190, h=130)
+    sc.put(second_person("🙂", 130), 560, 130 - b)
+
+
+def s_in_finland(sc, lt, cues):
+    """'Suomessa' (in Finland): the Finnish flag with the map pin (= this place)."""
+    sc.put(fi_flag(200, 200), 170, 112)
+    x = prog(lt, 0.3, 0.25)
+    if x > 0: sc.put(pin(140), 400, 110, scale=popc(x), alpha=min(1.0, 3 * x))
+
+
+def s_sick_message(sc, lt, cues):
+    """The task: the learner with a fever 🤒 and a phone with the message (to the boss)."""
+    sc.put(learner("🤒", 140), 160, 140 + 2 * math.sin(BOB * lt))
+    sc.put(phone(206), 460, 116)
+
+
 SCENES = {
     "hook_shiver": s_hook_shiver, "frozen_person": s_frozen_person, "heart_touch": s_heart_touch,
     "feel_cold": s_feel_cold, "at_me": s_at_me, "hot": s_hot, "hungry": s_hungry,
@@ -2014,6 +2072,8 @@ SCENES = {
     "shop_listen": s_shop_listen, "shop_closes": s_shop_closes, "quarter": s_quarter, "stop_sign": s_stop_sign, "platform": s_platform, "ticket": s_ticket, "two_cars": s_two_cars, "books_euros": s_books_euros, "one_car": s_one_car, "weekend_task": s_weekend_task, "cook_film": s_cook_film, "fun": s_fun, "bike_ad": s_bike_ad,
     # YKI-026 – YKI-030
     "two_months": s_two_months, "certificate_ok": s_certificate_ok, "rain": s_rain, "snow": s_snow, "wind": s_wind, "sunny": s_sunny, "not_understood": s_not_understood, "understood": s_understood, "restaurant_task": s_restaurant_task, "good_slow": s_good_slow, "dont_speak": s_dont_speak,
+    # YKI-031 – YKI-035
+    "radio_listen": s_radio_listen, "cheese": s_cheese, "fruit": s_fruit, "vegetable": s_vegetable, "love_you": s_love_you, "music_snow": s_music_snow, "introduce": s_introduce, "in_finland": s_in_finland, "sick_message": s_sick_message,
 }
 
 

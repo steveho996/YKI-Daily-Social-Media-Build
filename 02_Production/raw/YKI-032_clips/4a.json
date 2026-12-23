@@ -1,0 +1,39 @@
+{
+ "meta": {
+  "text": "Third, saving and paying. A discount:",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "Third",
+   "s": 0.1375,
+   "d": 0.4
+  },
+  {
+   "text": "saving",
+   "s": 0.8125,
+   "d": 0.5375
+  },
+  {
+   "text": "and",
+   "s": 1.3625,
+   "d": 0.125
+  },
+  {
+   "text": "paying",
+   "s": 1.4875,
+   "d": 0.4875
+  },
+  {
+   "text": "A",
+   "s": 2.35,
+   "d": 0.075
+  },
+  {
+   "text": "discount",
+   "s": 2.4375,
+   "d": 0.6375
+  }
+ ]
+}

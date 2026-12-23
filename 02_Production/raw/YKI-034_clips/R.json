@@ -1,0 +1,69 @@
+{
+ "meta": {
+  "text": "Your turn: where are you from? Answer in Finnish in the comments!",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "Your",
+   "s": 0.05,
+   "d": 0.125
+  },
+  {
+   "text": "turn",
+   "s": 0.1875,
+   "d": 0.425
+  },
+  {
+   "text": "where",
+   "s": 1.2375,
+   "d": 0.2
+  },
+  {
+   "text": "are",
+   "s": 1.45,
+   "d": 0.1
+  },
+  {
+   "text": "you",
+   "s": 1.5625,
+   "d": 0.2875
+  },
+  {
+   "text": "from",
+   "s": 1.8625,
+   "d": 0.4375
+  },
+  {
+   "text": "Answer",
+   "s": 2.7,
+   "d": 0.4
+  },
+  {
+   "text": "in",
+   "s": 3.1,
+   "d": 0.15
+  },
+  {
+   "text": "Finnish",
+   "s": 3.2625,
+   "d": 0.5375
+  },
+  {
+   "text": "in",
+   "s": 3.8875,
+   "d": 0.0875
+  },
+  {
+   "text": "the",
+   "s": 3.975,
+   "d": 0.0625
+  },
+  {
+   "text": "comments",
+   "s": 4.0375,
+   "d": 0.65
+  }
+ ]
+}

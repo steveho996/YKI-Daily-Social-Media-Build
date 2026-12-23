@@ -1,0 +1,19 @@
+{
+ "meta": {
+  "text": "sataa lunta.",
+  "voice": "fi-FI-NooraNeural",
+  "rate": "-15%"
+ },
+ "words": [
+  {
+   "text": "sataa",
+   "s": 0.106625,
+   "d": 0.441166
+  },
+  {
+   "text": "lunta",
+   "s": 0.5625,
+   "d": 0.573541
+  }
+ ]
+}

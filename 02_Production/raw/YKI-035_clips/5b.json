@@ -1,0 +1,29 @@
+{
+ "meta": {
+  "text": "Kerron huomenna, miten voin.",
+  "voice": "fi-FI-NooraNeural",
+  "rate": "-15%"
+ },
+ "words": [
+  {
+   "text": "Kerron",
+   "s": 0.108833,
+   "d": 0.397041
+  },
+  {
+   "text": "huomenna",
+   "s": 0.520583,
+   "d": 0.676458
+  },
+  {
+   "text": "miten",
+   "s": 1.373541,
+   "d": 0.441166
+  },
+  {
+   "text": "voin",
+   "s": 1.829416,
+   "d": 0.426458
+  }
+ ]
+}

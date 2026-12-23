@@ -1,0 +1,44 @@
+{
+ "meta": {
+  "text": "Unfortunately, I can't come to work today.",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "Unfortunately",
+   "s": 0.0875,
+   "d": 0.8625
+  },
+  {
+   "text": "I",
+   "s": 1.35,
+   "d": 0.15
+  },
+  {
+   "text": "can't",
+   "s": 1.5,
+   "d": 0.275
+  },
+  {
+   "text": "come",
+   "s": 1.775,
+   "d": 0.1625
+  },
+  {
+   "text": "to",
+   "s": 1.9375,
+   "d": 0.0875
+  },
+  {
+   "text": "work",
+   "s": 2.025,
+   "d": 0.1875
+  },
+  {
+   "text": "today",
+   "s": 2.225,
+   "d": 0.475
+  }
+ ]
+}

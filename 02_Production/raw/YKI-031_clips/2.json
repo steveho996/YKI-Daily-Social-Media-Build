@@ -1,0 +1,44 @@
+{
+ "meta": {
+  "text": "Yki-style listening practice. What's the weather tomorrow?",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "Yki-style",
+   "s": 0.075,
+   "d": 0.6875
+  },
+  {
+   "text": "listening",
+   "s": 0.775,
+   "d": 0.3875
+  },
+  {
+   "text": "practice",
+   "s": 1.1625,
+   "d": 0.675
+  },
+  {
+   "text": "What's",
+   "s": 2.2,
+   "d": 0.2125
+  },
+  {
+   "text": "the",
+   "s": 2.425,
+   "d": 0.1
+  },
+  {
+   "text": "weather",
+   "s": 2.5375,
+   "d": 0.225
+  },
+  {
+   "text": "tomorrow",
+   "s": 2.775,
+   "d": 0.525
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "meta": {
+  "text": "And a vegetable:",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "And",
+   "s": 0.05,
+   "d": 0.3625
+  },
+  {
+   "text": "a",
+   "s": 0.5125,
+   "d": 0.05
+  },
+  {
+   "text": "vegetable",
+   "s": 0.575,
+   "d": 0.7375
+  }
+ ]
+}

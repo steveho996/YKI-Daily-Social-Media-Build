@@ -1,0 +1,74 @@
+{
+ "meta": {
+  "text": "So how do you say \"I love Finland\"? Write it in the comments!",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "So",
+   "s": 0.1125,
+   "d": 0.375
+  },
+  {
+   "text": "how",
+   "s": 0.5375,
+   "d": 0.175
+  },
+  {
+   "text": "do",
+   "s": 0.725,
+   "d": 0.05
+  },
+  {
+   "text": "you",
+   "s": 0.7875,
+   "d": 0.0625
+  },
+  {
+   "text": "say",
+   "s": 0.8625,
+   "d": 0.4
+  },
+  {
+   "text": "I",
+   "s": 1.275,
+   "d": 0.1125
+  },
+  {
+   "text": "love",
+   "s": 1.4,
+   "d": 0.3875
+  },
+  {
+   "text": "Finland",
+   "s": 1.8,
+   "d": 0.5125
+  },
+  {
+   "text": "Write",
+   "s": 3.025,
+   "d": 0.2625
+  },
+  {
+   "text": "it",
+   "s": 3.3,
+   "d": 0.075
+  },
+  {
+   "text": "in",
+   "s": 3.375,
+   "d": 0.05
+  },
+  {
+   "text": "the",
+   "s": 3.4375,
+   "d": 0.05
+  },
+  {
+   "text": "comments",
+   "s": 3.5,
+   "d": 0.6375
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "meta": {
+  "text": "Olen Maria, ja olen kotoisin Espanjasta.",
+  "voice": "fi-FI-NooraNeural",
+  "rate": "-15%"
+ },
+ "words": [
+  {
+   "text": "Olen",
+   "s": 0.108833,
+   "d": 0.264708
+  },
+  {
+   "text": "Maria",
+   "s": 0.373541,
+   "d": 0.544125
+  },
+  {
+   "text": "ja",
+   "s": 1.035291,
+   "d": 0.147041
+  },
+  {
+   "text": "olen",
+   "s": 1.241166,
+   "d": 0.323541
+  },
+  {
+   "text": "kotoisin",
+   "s": 1.594125,
+   "d": 0.617666
+  },
+  {
+   "text": "Espanjasta",
+   "s": 2.270583,
+   "d": 0.941166
+  }
+ ]
+}

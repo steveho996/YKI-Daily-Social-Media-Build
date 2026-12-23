@@ -1,0 +1,34 @@
+{
+ "meta": {
+  "text": "Three key phrases. It's snowing:",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "Three",
+   "s": 0.1125,
+   "d": 0.375
+  },
+  {
+   "text": "key",
+   "s": 0.4875,
+   "d": 0.325
+  },
+  {
+   "text": "phrases",
+   "s": 0.825,
+   "d": 0.7625
+  },
+  {
+   "text": "It's",
+   "s": 1.9625,
+   "d": 0.175
+  },
+  {
+   "text": "snowing",
+   "s": 2.15,
+   "d": 0.5625
+  }
+ ]
+}

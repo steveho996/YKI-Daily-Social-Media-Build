@@ -1,0 +1,19 @@
+{
+ "meta": {
+  "text": "And meat:",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "And",
+   "s": 0.1,
+   "d": 0.25
+  },
+  {
+   "text": "meat",
+   "s": 0.3625,
+   "d": 0.4125
+  }
+ ]
+}

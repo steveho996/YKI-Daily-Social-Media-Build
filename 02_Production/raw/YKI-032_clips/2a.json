@@ -1,0 +1,44 @@
+{
+ "meta": {
+  "text": "Shopping words for Yki practice. First, cheese:",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "Shopping",
+   "s": 0.1,
+   "d": 0.4
+  },
+  {
+   "text": "words",
+   "s": 0.5,
+   "d": 0.325
+  },
+  {
+   "text": "for",
+   "s": 0.8375,
+   "d": 0.175
+  },
+  {
+   "text": "Yki",
+   "s": 1.075,
+   "d": 0.2375
+  },
+  {
+   "text": "practice",
+   "s": 1.325,
+   "d": 0.65
+  },
+  {
+   "text": "First",
+   "s": 2.3625,
+   "d": 0.475
+  },
+  {
+   "text": "cheese",
+   "s": 2.85,
+   "d": 0.625
+  }
+ ]
+}

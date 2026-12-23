@@ -1,0 +1,44 @@
+{
+ "meta": {
+  "text": "I've lived in Finland for three years.",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "I've",
+   "s": 0.0875,
+   "d": 0.15
+  },
+  {
+   "text": "lived",
+   "s": 0.2375,
+   "d": 0.2625
+  },
+  {
+   "text": "in",
+   "s": 0.5125,
+   "d": 0.1125
+  },
+  {
+   "text": "Finland",
+   "s": 0.6375,
+   "d": 0.4375
+  },
+  {
+   "text": "for",
+   "s": 1.0875,
+   "d": 0.15
+  },
+  {
+   "text": "three",
+   "s": 1.2375,
+   "d": 0.3125
+  },
+  {
+   "text": "years",
+   "s": 1.5625,
+   "d": 0.6125
+  }
+ ]
+}

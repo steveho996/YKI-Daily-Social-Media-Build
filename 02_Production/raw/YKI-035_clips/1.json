@@ -1,0 +1,49 @@
+{
+ "meta": {
+  "text": "Sick today? Send your boss this Finnish message.",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "Sick",
+   "s": 0.1,
+   "d": 0.2375
+  },
+  {
+   "text": "today",
+   "s": 0.35,
+   "d": 0.4125
+  },
+  {
+   "text": "Send",
+   "s": 1.1625,
+   "d": 0.275
+  },
+  {
+   "text": "your",
+   "s": 1.45,
+   "d": 0.125
+  },
+  {
+   "text": "boss",
+   "s": 1.575,
+   "d": 0.325
+  },
+  {
+   "text": "this",
+   "s": 1.9125,
+   "d": 0.225
+  },
+  {
+   "text": "Finnish",
+   "s": 2.1375,
+   "d": 0.2625
+  },
+  {
+   "text": "message",
+   "s": 2.4125,
+   "d": 0.575
+  }
+ ]
+}

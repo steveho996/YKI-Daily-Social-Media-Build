@@ -1,0 +1,59 @@
+{
+ "meta": {
+  "text": "Saying \"I love you\" in Finnish? Get the ending right.",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "Saying",
+   "s": 0.0875,
+   "d": 0.4125
+  },
+  {
+   "text": "I",
+   "s": 0.525,
+   "d": 0.125
+  },
+  {
+   "text": "love",
+   "s": 0.65,
+   "d": 0.3125
+  },
+  {
+   "text": "you",
+   "s": 0.975,
+   "d": 0.1875
+  },
+  {
+   "text": "in",
+   "s": 1.175,
+   "d": 0.1375
+  },
+  {
+   "text": "Finnish",
+   "s": 1.325,
+   "d": 0.525
+  },
+  {
+   "text": "Get",
+   "s": 2.225,
+   "d": 0.2
+  },
+  {
+   "text": "the",
+   "s": 2.4375,
+   "d": 0.05
+  },
+  {
+   "text": "ending",
+   "s": 2.5,
+   "d": 0.4375
+  },
+  {
+   "text": "right",
+   "s": 2.95,
+   "d": 0.4125
+  }
+ ]
+}

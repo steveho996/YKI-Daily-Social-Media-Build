@@ -1,0 +1,54 @@
+{
+ "meta": {
+  "text": "It's B: snow tomorrow, and about minus five degrees.",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "It's",
+   "s": 0.0875,
+   "d": 0.1625
+  },
+  {
+   "text": "B",
+   "s": 0.2625,
+   "d": 0.225
+  },
+  {
+   "text": "snow",
+   "s": 0.9875,
+   "d": 0.2625
+  },
+  {
+   "text": "tomorrow",
+   "s": 1.2625,
+   "d": 0.5625
+  },
+  {
+   "text": "and",
+   "s": 2.025,
+   "d": 0.3125
+  },
+  {
+   "text": "about",
+   "s": 2.4375,
+   "d": 0.2625
+  },
+  {
+   "text": "minus",
+   "s": 2.7,
+   "d": 0.45
+  },
+  {
+   "text": "five",
+   "s": 3.1625,
+   "d": 0.2125
+  },
+  {
+   "text": "degrees",
+   "s": 3.3875,
+   "d": 0.6
+  }
+ ]
+}

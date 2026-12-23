@@ -1,0 +1,39 @@
+{
+ "meta": {
+  "text": "Opiskelen suomea, koska haluan työskennellä täällä.",
+  "voice": "fi-FI-NooraNeural",
+  "rate": "-15%"
+ },
+ "words": [
+  {
+   "text": "Opiskelen",
+   "s": 0.108833,
+   "d": 0.647041
+  },
+  {
+   "text": "suomea",
+   "s": 0.755875,
+   "d": 0.617666
+  },
+  {
+   "text": "koska",
+   "s": 1.520583,
+   "d": 0.426458
+  },
+  {
+   "text": "haluan",
+   "s": 1.947041,
+   "d": 0.455875
+  },
+  {
+   "text": "työskennellä",
+   "s": 2.402958,
+   "d": 0.794125
+  },
+  {
+   "text": "täällä",
+   "s": 3.21175,
+   "d": 0.558833
+  }
+ ]
+}

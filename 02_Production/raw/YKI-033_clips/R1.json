@@ -1,0 +1,39 @@
+{
+ "meta": {
+  "text": "Quiz time! Finland in Finnish is",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "Quiz",
+   "s": 0.0875,
+   "d": 0.3
+  },
+  {
+   "text": "time",
+   "s": 0.3875,
+   "d": 0.5
+  },
+  {
+   "text": "Finland",
+   "s": 1.225,
+   "d": 0.5125
+  },
+  {
+   "text": "in",
+   "s": 1.75,
+   "d": 0.1625
+  },
+  {
+   "text": "Finnish",
+   "s": 1.925,
+   "d": 0.475
+  },
+  {
+   "text": "is",
+   "s": 2.5125,
+   "d": 0.4
+  }
+ ]
+}

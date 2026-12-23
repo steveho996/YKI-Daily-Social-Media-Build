@@ -1,0 +1,49 @@
+{
+ "meta": {
+  "text": "Food shopping in Finland? Learn these six words.",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "Food",
+   "s": 0.125,
+   "d": 0.2
+  },
+  {
+   "text": "shopping",
+   "s": 0.3375,
+   "d": 0.3375
+  },
+  {
+   "text": "in",
+   "s": 0.675,
+   "d": 0.1
+  },
+  {
+   "text": "Finland",
+   "s": 0.7875,
+   "d": 0.4375
+  },
+  {
+   "text": "Learn",
+   "s": 1.6,
+   "d": 0.3125
+  },
+  {
+   "text": "these",
+   "s": 1.925,
+   "d": 0.225
+  },
+  {
+   "text": "six",
+   "s": 2.1625,
+   "d": 0.275
+  },
+  {
+   "text": "words",
+   "s": 2.4375,
+   "d": 0.55
+  }
+ ]
+}

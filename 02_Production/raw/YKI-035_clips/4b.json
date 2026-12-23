@@ -1,0 +1,39 @@
+{
+ "meta": {
+  "text": "Olen kipeä, ja minulla on kuumetta.",
+  "voice": "fi-FI-NooraNeural",
+  "rate": "-15%"
+ },
+ "words": [
+  {
+   "text": "Olen",
+   "s": 0.108833,
+   "d": 0.264708
+  },
+  {
+   "text": "kipeä",
+   "s": 0.402958,
+   "d": 0.558833
+  },
+  {
+   "text": "ja",
+   "s": 1.064708,
+   "d": 0.176458
+  },
+  {
+   "text": "minulla",
+   "s": 1.241166,
+   "d": 0.5
+  },
+  {
+   "text": "on",
+   "s": 1.8,
+   "d": 0.191166
+  },
+  {
+   "text": "kuumetta",
+   "s": 2.005875,
+   "d": 0.794125
+  }
+ ]
+}

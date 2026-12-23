@@ -1,0 +1,54 @@
+{
+ "meta": {
+  "text": "It's the same form as in \"I drink coffee\":",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "It's",
+   "s": 0.075,
+   "d": 0.175
+  },
+  {
+   "text": "the",
+   "s": 0.2625,
+   "d": 0.1
+  },
+  {
+   "text": "same",
+   "s": 0.3625,
+   "d": 0.3875
+  },
+  {
+   "text": "form",
+   "s": 0.7625,
+   "d": 0.4
+  },
+  {
+   "text": "as",
+   "s": 1.225,
+   "d": 0.175
+  },
+  {
+   "text": "in",
+   "s": 1.4125,
+   "d": 0.275
+  },
+  {
+   "text": "I",
+   "s": 1.7,
+   "d": 0.1
+  },
+  {
+   "text": "drink",
+   "s": 1.8125,
+   "d": 0.225
+  },
+  {
+   "text": "coffee",
+   "s": 2.0375,
+   "d": 0.525
+  }
+ ]
+}
