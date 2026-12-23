@@ -1,0 +1,29 @@
+{
+ "meta": {
+  "text": "Minä ei puhu suomea.",
+  "voice": "fi-FI-NooraNeural",
+  "rate": "-15%"
+ },
+ "words": [
+  {
+   "text": "Minä",
+   "s": 0.106625,
+   "d": 0.33825
+  },
+  {
+   "text": "ei",
+   "s": 0.459541,
+   "d": 0.147041
+  },
+  {
+   "text": "puhu",
+   "s": 0.65075,
+   "d": 0.352916
+  },
+  {
+   "text": "suomea",
+   "s": 1.003666,
+   "d": 0.676458
+  }
+ ]
+}

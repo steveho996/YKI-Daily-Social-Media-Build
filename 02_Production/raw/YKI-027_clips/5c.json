@@ -1,0 +1,29 @@
+{
+ "meta": {
+  "text": "It's freezing cold today.",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "It's",
+   "s": 0.0875,
+   "d": 0.1875
+  },
+  {
+   "text": "freezing",
+   "s": 0.275,
+   "d": 0.4125
+  },
+  {
+   "text": "cold",
+   "s": 0.6875,
+   "d": 0.325
+  },
+  {
+   "text": "today",
+   "s": 1.025,
+   "d": 0.425
+  }
+ ]
+}

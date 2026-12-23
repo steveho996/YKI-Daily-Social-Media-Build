@@ -1,0 +1,19 @@
+{
+ "meta": {
+  "text": "And snow:",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "And",
+   "s": 0.0875,
+   "d": 0.2
+  },
+  {
+   "text": "snow",
+   "s": 0.2875,
+   "d": 0.55
+  }
+ ]
+}

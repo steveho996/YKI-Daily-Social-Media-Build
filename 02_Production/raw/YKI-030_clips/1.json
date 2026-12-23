@@ -1,0 +1,49 @@
+{
+ "meta": {
+  "text": "Good food, slow service? Give feedback in Finnish.",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "Good",
+   "s": 0.0875,
+   "d": 0.15
+  },
+  {
+   "text": "food",
+   "s": 0.25,
+   "d": 0.3625
+  },
+  {
+   "text": "slow",
+   "s": 0.8875,
+   "d": 0.3375
+  },
+  {
+   "text": "service",
+   "s": 1.225,
+   "d": 0.6
+  },
+  {
+   "text": "Give",
+   "s": 2.2,
+   "d": 0.175
+  },
+  {
+   "text": "feedback",
+   "s": 2.375,
+   "d": 0.5875
+  },
+  {
+   "text": "in",
+   "s": 2.975,
+   "d": 0.15
+  },
+  {
+   "text": "Finnish",
+   "s": 3.125,
+   "d": 0.5625
+  }
+ ]
+}

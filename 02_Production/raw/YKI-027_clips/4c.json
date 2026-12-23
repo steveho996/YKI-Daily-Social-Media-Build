@@ -1,0 +1,19 @@
+{
+ "meta": {
+  "text": "And warm:",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "And",
+   "s": 0.0875,
+   "d": 0.15
+  },
+  {
+   "text": "warm",
+   "s": 0.25,
+   "d": 0.5125
+  }
+ ]
+}

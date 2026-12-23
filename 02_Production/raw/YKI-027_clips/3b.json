@@ -1,0 +1,14 @@
+{
+ "meta": {
+  "text": "aurinko.",
+  "voice": "fi-FI-NooraNeural",
+  "rate": "-15%"
+ },
+ "words": [
+  {
+   "text": "aurinko",
+   "s": 0.106625,
+   "d": 0.66175
+  }
+ ]
+}

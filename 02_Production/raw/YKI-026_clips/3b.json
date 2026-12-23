@@ -1,0 +1,59 @@
+{
+ "meta": {
+  "text": "On the intermediate test, three or four is a pass.",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "On",
+   "s": 0.075,
+   "d": 0.125
+  },
+  {
+   "text": "the",
+   "s": 0.2125,
+   "d": 0.0625
+  },
+  {
+   "text": "intermediate",
+   "s": 0.2875,
+   "d": 0.55
+  },
+  {
+   "text": "test",
+   "s": 0.85,
+   "d": 0.45
+  },
+  {
+   "text": "three",
+   "s": 1.575,
+   "d": 0.35
+  },
+  {
+   "text": "or",
+   "s": 1.9375,
+   "d": 0.2
+  },
+  {
+   "text": "four",
+   "s": 2.15,
+   "d": 0.3125
+  },
+  {
+   "text": "is",
+   "s": 2.475,
+   "d": 0.1
+  },
+  {
+   "text": "a",
+   "s": 2.5875,
+   "d": 0.05
+  },
+  {
+   "text": "pass",
+   "s": 2.6375,
+   "d": 0.575
+  }
+ ]
+}

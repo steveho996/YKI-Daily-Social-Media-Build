@@ -1,0 +1,44 @@
+{
+ "meta": {
+  "text": "Step three: say what you hope for.",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "Step",
+   "s": 0.0875,
+   "d": 0.3
+  },
+  {
+   "text": "three",
+   "s": 0.4,
+   "d": 0.375
+  },
+  {
+   "text": "say",
+   "s": 1.2875,
+   "d": 0.2375
+  },
+  {
+   "text": "what",
+   "s": 1.525,
+   "d": 0.125
+  },
+  {
+   "text": "you",
+   "s": 1.6625,
+   "d": 0.075
+  },
+  {
+   "text": "hope",
+   "s": 1.75,
+   "d": 0.1875
+  },
+  {
+   "text": "for",
+   "s": 1.9375,
+   "d": 0.4125
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "meta": {
+  "text": "Yki-style writing practice: feedback to a restaurant.",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "Yki-style",
+   "s": 0.0875,
+   "d": 0.7125
+  },
+  {
+   "text": "writing",
+   "s": 0.8,
+   "d": 0.275
+  },
+  {
+   "text": "practice",
+   "s": 1.0875,
+   "d": 0.575
+  },
+  {
+   "text": "feedback",
+   "s": 2.15,
+   "d": 0.5125
+  },
+  {
+   "text": "to",
+   "s": 2.675,
+   "d": 0.1375
+  },
+  {
+   "text": "a",
+   "s": 2.8125,
+   "d": 0.075
+  },
+  {
+   "text": "restaurant",
+   "s": 2.8875,
+   "d": 0.6
+  }
+ ]
+}

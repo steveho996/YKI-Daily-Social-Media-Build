@@ -1,0 +1,39 @@
+{
+ "meta": {
+  "text": "Two: ask them to slow down.",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "Two",
+   "s": 0.0875,
+   "d": 0.3125
+  },
+  {
+   "text": "ask",
+   "s": 0.65,
+   "d": 0.2875
+  },
+  {
+   "text": "them",
+   "s": 0.95,
+   "d": 0.125
+  },
+  {
+   "text": "to",
+   "s": 1.0875,
+   "d": 0.0625
+  },
+  {
+   "text": "slow",
+   "s": 1.1625,
+   "d": 0.3875
+  },
+  {
+   "text": "down",
+   "s": 1.5625,
+   "d": 0.4375
+  }
+ ]
+}

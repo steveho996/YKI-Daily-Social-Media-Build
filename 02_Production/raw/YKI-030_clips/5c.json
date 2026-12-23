@@ -1,0 +1,39 @@
+{
+ "meta": {
+  "text": "I hope the service gets better.",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "I",
+   "s": 0.1,
+   "d": 0.1
+  },
+  {
+   "text": "hope",
+   "s": 0.2,
+   "d": 0.3
+  },
+  {
+   "text": "the",
+   "s": 0.5,
+   "d": 0.075
+  },
+  {
+   "text": "service",
+   "s": 0.5875,
+   "d": 0.4
+  },
+  {
+   "text": "gets",
+   "s": 0.9875,
+   "d": 0.2125
+  },
+  {
+   "text": "better",
+   "s": 1.2125,
+   "d": 0.3875
+  }
+ ]
+}

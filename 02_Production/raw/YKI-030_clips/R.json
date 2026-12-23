@@ -1,0 +1,69 @@
+{
+ "meta": {
+  "text": "Here's the whole message. What was good or bad? Comment your version!",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "Here's",
+   "s": 0.125,
+   "d": 0.3625
+  },
+  {
+   "text": "the",
+   "s": 0.5,
+   "d": 0.075
+  },
+  {
+   "text": "whole",
+   "s": 0.5875,
+   "d": 0.2875
+  },
+  {
+   "text": "message",
+   "s": 0.875,
+   "d": 0.575
+  },
+  {
+   "text": "What",
+   "s": 1.825,
+   "d": 0.175
+  },
+  {
+   "text": "was",
+   "s": 2.0125,
+   "d": 0.175
+  },
+  {
+   "text": "good",
+   "s": 2.2,
+   "d": 0.2625
+  },
+  {
+   "text": "or",
+   "s": 2.475,
+   "d": 0.1375
+  },
+  {
+   "text": "bad",
+   "s": 2.625,
+   "d": 0.475
+  },
+  {
+   "text": "Comment",
+   "s": 3.5125,
+   "d": 0.425
+  },
+  {
+   "text": "your",
+   "s": 3.95,
+   "d": 0.125
+  },
+  {
+   "text": "version",
+   "s": 4.075,
+   "d": 0.525
+  }
+ ]
+}

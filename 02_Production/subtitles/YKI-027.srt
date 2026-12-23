@@ -1,0 +1,84 @@
+1
+00:00:00,100 --> 00:00:03,100
+Finns talk about the weather.
+Learn these six words.
+
+2
+00:00:03,270 --> 00:00:05,398
+Weather words
+for YKI practice.
+
+3
+00:00:05,398 --> 00:00:06,805
+First, rain:
+
+4
+00:00:06,805 --> 00:00:08,815
+<font color="#FFD23F">sade. … sade.</font>
+
+5
+00:00:08,815 --> 00:00:10,000
+And snow:
+
+6
+00:00:10,000 --> 00:00:11,900
+<font color="#FFD23F">lumi. … lumi.</font>
+
+7
+00:00:11,900 --> 00:00:13,690
+Second, the sun:
+
+8
+00:00:13,690 --> 00:00:16,150
+<font color="#FFD23F">aurinko. … aurinko.</font>
+
+9
+00:00:16,150 --> 00:00:17,295
+And the wind:
+
+10
+00:00:17,295 --> 00:00:19,175
+<font color="#FFD23F">tuuli. … tuuli.</font>
+
+11
+00:00:19,175 --> 00:00:22,175
+Third, temperature.
+Below zero:
+
+12
+00:00:22,245 --> 00:00:24,665
+<font color="#FFD23F">pakkanen. … pakkanen.</font>
+
+13
+00:00:24,665 --> 00:00:25,780
+And warm:
+
+14
+00:00:25,780 --> 00:00:27,960
+<font color="#FFD23F">lämmin. … lämmin.</font>
+
+15
+00:00:27,960 --> 00:00:29,985
+Now use one in a sentence:
+
+16
+00:00:29,985 --> 00:00:32,165
+<font color="#FFD23F">Tänään on kova pakkanen.</font>
+
+17
+00:00:32,165 --> 00:00:33,825
+It's freezing cold today.
+
+18
+00:00:33,825 --> 00:00:36,645
+Quiz: what falls from
+the sky in winter?
+
+19
+00:00:36,645 --> 00:00:38,975
+Answer in Finnish
+in the comments!
+
+20
+00:00:38,975 --> 00:00:41,275
+Follow for daily YKI prep.

@@ -1,0 +1,34 @@
+{
+ "meta": {
+  "text": "One: ask them to repeat.",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "One",
+   "s": 0.075,
+   "d": 0.25
+  },
+  {
+   "text": "ask",
+   "s": 0.975,
+   "d": 0.275
+  },
+  {
+   "text": "them",
+   "s": 1.2625,
+   "d": 0.1625
+  },
+  {
+   "text": "to",
+   "s": 1.4375,
+   "d": 0.0875
+  },
+  {
+   "text": "repeat",
+   "s": 1.5375,
+   "d": 0.4625
+  }
+ ]
+}

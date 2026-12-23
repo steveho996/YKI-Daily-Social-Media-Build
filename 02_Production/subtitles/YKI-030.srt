@@ -1,0 +1,83 @@
+1
+00:00:00,100 --> 00:00:02,100
+Good food, slow service?
+
+2
+00:00:02,100 --> 00:00:03,920
+Give feedback in Finnish.
+
+3
+00:00:03,920 --> 00:00:05,830
+YKI-style writing practice:
+
+4
+00:00:05,830 --> 00:00:07,355
+feedback to a restaurant.
+
+5
+00:00:07,355 --> 00:00:09,775
+Step one:
+say when you visited.
+
+6
+00:00:09,775 --> 00:00:10,775
+<font color="#FFD23F">Hei!</font>
+
+7
+00:00:10,775 --> 00:00:13,385
+<font color="#FFD23F">Kävin ravintolassanne
+lauantaina.</font>
+
+8
+00:00:13,385 --> 00:00:15,640
+I visited your
+restaurant on Saturday.
+
+9
+00:00:15,640 --> 00:00:18,235
+Step two:
+the good and the bad.
+
+10
+00:00:18,235 --> 00:00:20,145
+<font color="#FFD23F">Ruoka oli erinomaista,</font>
+
+11
+00:00:20,145 --> 00:00:22,280
+<font color="#FFD23F">mutta palvelu oli hidasta.</font>
+
+12
+00:00:22,280 --> 00:00:25,115
+The food was excellent,
+but the service was slow.
+
+13
+00:00:25,115 --> 00:00:27,545
+Step three:
+say what you hope for.
+
+14
+00:00:27,545 --> 00:00:29,985
+<font color="#FFD23F">Toivon, että palvelu paranee.</font>
+
+15
+00:00:29,985 --> 00:00:31,770
+I hope the service
+gets better.
+
+16
+00:00:31,770 --> 00:00:33,830
+<font color="#FFD23F">Ystävällisin terveisin</font>
+
+17
+00:00:33,830 --> 00:00:35,415
+Here's the whole message.
+
+18
+00:00:35,415 --> 00:00:38,415
+What was good or bad?
+Comment your version!
+
+19
+00:00:40,230 --> 00:00:42,530
+Follow for daily YKI prep.

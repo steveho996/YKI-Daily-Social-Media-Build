@@ -1,0 +1,49 @@
+{
+ "meta": {
+  "text": "You took the Yki test. What happens now?",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "You",
+   "s": 0.05,
+   "d": 0.1
+  },
+  {
+   "text": "took",
+   "s": 0.15,
+   "d": 0.2125
+  },
+  {
+   "text": "the",
+   "s": 0.375,
+   "d": 0.05
+  },
+  {
+   "text": "Yki",
+   "s": 0.4375,
+   "d": 0.35
+  },
+  {
+   "text": "test",
+   "s": 0.8,
+   "d": 0.55
+  },
+  {
+   "text": "What",
+   "s": 1.7,
+   "d": 0.1125
+  },
+  {
+   "text": "happens",
+   "s": 1.825,
+   "d": 0.4375
+  },
+  {
+   "text": "now",
+   "s": 2.275,
+   "d": 0.375
+  }
+ ]
+}

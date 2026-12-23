@@ -1,0 +1,64 @@
+{
+ "meta": {
+  "text": "Are you waiting for your results? Tell us in the comments!",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "Are",
+   "s": 0.0875,
+   "d": 0.1
+  },
+  {
+   "text": "you",
+   "s": 0.2,
+   "d": 0.125
+  },
+  {
+   "text": "waiting",
+   "s": 0.3375,
+   "d": 0.2875
+  },
+  {
+   "text": "for",
+   "s": 0.6375,
+   "d": 0.1125
+  },
+  {
+   "text": "your",
+   "s": 0.7625,
+   "d": 0.0875
+  },
+  {
+   "text": "results",
+   "s": 0.8625,
+   "d": 0.6125
+  },
+  {
+   "text": "Tell",
+   "s": 1.8625,
+   "d": 0.2
+  },
+  {
+   "text": "us",
+   "s": 2.0625,
+   "d": 0.175
+  },
+  {
+   "text": "in",
+   "s": 2.25,
+   "d": 0.075
+  },
+  {
+   "text": "the",
+   "s": 2.3375,
+   "d": 0.0625
+  },
+  {
+   "text": "comments",
+   "s": 2.4125,
+   "d": 0.6125
+  }
+ ]
+}

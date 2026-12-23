@@ -1,0 +1,34 @@
+{
+ "meta": {
+  "text": "Speaking practice: three polite questions.",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "Speaking",
+   "s": 0.0875,
+   "d": 0.45
+  },
+  {
+   "text": "practice",
+   "s": 0.55,
+   "d": 0.575
+  },
+  {
+   "text": "three",
+   "s": 1.6375,
+   "d": 0.3
+  },
+  {
+   "text": "polite",
+   "s": 1.95,
+   "d": 0.3625
+  },
+  {
+   "text": "questions",
+   "s": 2.325,
+   "d": 0.7
+  }
+ ]
+}

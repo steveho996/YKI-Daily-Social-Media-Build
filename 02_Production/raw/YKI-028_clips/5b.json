@@ -1,0 +1,29 @@
+{
+ "meta": {
+  "text": "Mitä tämä sana tarkoittaa?",
+  "voice": "fi-FI-NooraNeural",
+  "rate": "-15%"
+ },
+ "words": [
+  {
+   "text": "Mitä",
+   "s": 0.106625,
+   "d": 0.323541
+  },
+  {
+   "text": "tämä",
+   "s": 0.430166,
+   "d": 0.294083
+  },
+  {
+   "text": "sana",
+   "s": 0.72425,
+   "d": 0.294125
+  },
+  {
+   "text": "tarkoittaa",
+   "s": 1.033083,
+   "d": 0.941166
+  }
+ ]
+}

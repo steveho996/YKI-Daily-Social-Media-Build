@@ -1,0 +1,44 @@
+{
+ "meta": {
+  "text": "Ruoka oli erinomaista, mutta palvelu oli hidasta.",
+  "voice": "fi-FI-NooraNeural",
+  "rate": "-15%"
+ },
+ "words": [
+  {
+   "text": "Ruoka",
+   "s": 0.106625,
+   "d": 0.485291
+  },
+  {
+   "text": "oli",
+   "s": 0.606625,
+   "d": 0.205875
+  },
+  {
+   "text": "erinomaista",
+   "s": 0.886041,
+   "d": 0.91175
+  },
+  {
+   "text": "mutta",
+   "s": 1.97425,
+   "d": 0.33825
+  },
+  {
+   "text": "palvelu",
+   "s": 2.3125,
+   "d": 0.529416
+  },
+  {
+   "text": "oli",
+   "s": 2.871333,
+   "d": 0.279416
+  },
+  {
+   "text": "hidasta",
+   "s": 3.15075,
+   "d": 0.66175
+  }
+ ]
+}

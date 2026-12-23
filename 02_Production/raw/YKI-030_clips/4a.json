@@ -1,0 +1,44 @@
+{
+ "meta": {
+  "text": "Step two: the good and the bad.",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "Step",
+   "s": 0.0875,
+   "d": 0.3125
+  },
+  {
+   "text": "two",
+   "s": 0.4125,
+   "d": 0.3375
+  },
+  {
+   "text": "the",
+   "s": 1.25,
+   "d": 0.125
+  },
+  {
+   "text": "good",
+   "s": 1.3875,
+   "d": 0.4
+  },
+  {
+   "text": "and",
+   "s": 1.9375,
+   "d": 0.1125
+  },
+  {
+   "text": "the",
+   "s": 2.0625,
+   "d": 0.0625
+  },
+  {
+   "text": "bad",
+   "s": 2.125,
+   "d": 0.45
+  }
+ ]
+}

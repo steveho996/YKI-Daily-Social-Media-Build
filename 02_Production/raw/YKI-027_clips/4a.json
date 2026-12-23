@@ -1,0 +1,29 @@
+{
+ "meta": {
+  "text": "Third, temperature. Below zero:",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "Third",
+   "s": 0.1625,
+   "d": 0.4
+  },
+  {
+   "text": "temperature",
+   "s": 1.0,
+   "d": 0.5875
+  },
+  {
+   "text": "Below",
+   "s": 1.95,
+   "d": 0.425
+  },
+  {
+   "text": "zero",
+   "s": 2.3875,
+   "d": 0.5125
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "meta": {
+  "text": "Voisitteko puhua hitaammin?",
+  "voice": "fi-FI-NooraNeural",
+  "rate": "-15%"
+ },
+ "words": [
+  {
+   "text": "Voisitteko",
+   "s": 0.106625,
+   "d": 0.691166
+  },
+  {
+   "text": "puhua",
+   "s": 0.8125,
+   "d": 0.485291
+  },
+  {
+   "text": "hitaammin",
+   "s": 1.297791,
+   "d": 0.735291
+  }
+ ]
+}

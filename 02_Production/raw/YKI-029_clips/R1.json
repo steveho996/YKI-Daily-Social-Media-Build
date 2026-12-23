@@ -1,0 +1,44 @@
+{
+ "meta": {
+  "text": "Quiz time! \"I understand\" in Finnish is",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "Quiz",
+   "s": 0.075,
+   "d": 0.3125
+  },
+  {
+   "text": "time",
+   "s": 0.3875,
+   "d": 0.55
+  },
+  {
+   "text": "I",
+   "s": 1.3875,
+   "d": 0.0625
+  },
+  {
+   "text": "understand",
+   "s": 1.5125,
+   "d": 0.575
+  },
+  {
+   "text": "in",
+   "s": 2.1125,
+   "d": 0.1125
+  },
+  {
+   "text": "Finnish",
+   "s": 2.2375,
+   "d": 0.4
+  },
+  {
+   "text": "is",
+   "s": 2.6875,
+   "d": 0.3375
+  }
+ ]
+}

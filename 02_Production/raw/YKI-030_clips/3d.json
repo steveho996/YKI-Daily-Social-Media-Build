@@ -1,0 +1,39 @@
+{
+ "meta": {
+  "text": "I visited your restaurant on Saturday.",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "I",
+   "s": 0.1,
+   "d": 0.1
+  },
+  {
+   "text": "visited",
+   "s": 0.2125,
+   "d": 0.4625
+  },
+  {
+   "text": "your",
+   "s": 0.6875,
+   "d": 0.1125
+  },
+  {
+   "text": "restaurant",
+   "s": 0.8125,
+   "d": 0.4875
+  },
+  {
+   "text": "on",
+   "s": 1.3125,
+   "d": 0.1625
+  },
+  {
+   "text": "Saturday",
+   "s": 1.4875,
+   "d": 0.575
+  }
+ ]
+}

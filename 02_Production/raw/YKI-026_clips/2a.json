@@ -1,0 +1,54 @@
+{
+ "meta": {
+  "text": "First: you wait. The assessment takes about two months.",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "First",
+   "s": 0.15,
+   "d": 0.3625
+  },
+  {
+   "text": "you",
+   "s": 0.525,
+   "d": 0.125
+  },
+  {
+   "text": "wait",
+   "s": 0.6625,
+   "d": 0.3875
+  },
+  {
+   "text": "The",
+   "s": 1.4125,
+   "d": 0.0625
+  },
+  {
+   "text": "assessment",
+   "s": 1.4875,
+   "d": 0.5625
+  },
+  {
+   "text": "takes",
+   "s": 2.0625,
+   "d": 0.3375
+  },
+  {
+   "text": "about",
+   "s": 2.4125,
+   "d": 0.2875
+  },
+  {
+   "text": "two",
+   "s": 2.7125,
+   "d": 0.25
+  },
+  {
+   "text": "months",
+   "s": 2.9625,
+   "d": 0.5375
+  }
+ ]
+}

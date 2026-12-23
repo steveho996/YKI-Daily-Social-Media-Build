@@ -1,0 +1,59 @@
+{
+ "meta": {
+  "text": "Saying \"I don't\" in Finnish? Many learners get this wrong.",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "Saying",
+   "s": 0.1,
+   "d": 0.3875
+  },
+  {
+   "text": "I",
+   "s": 0.5125,
+   "d": 0.125
+  },
+  {
+   "text": "don't",
+   "s": 0.65,
+   "d": 0.25
+  },
+  {
+   "text": "in",
+   "s": 0.9125,
+   "d": 0.1125
+  },
+  {
+   "text": "Finnish",
+   "s": 1.025,
+   "d": 0.55
+  },
+  {
+   "text": "Many",
+   "s": 1.9125,
+   "d": 0.3
+  },
+  {
+   "text": "learners",
+   "s": 2.225,
+   "d": 0.475
+  },
+  {
+   "text": "get",
+   "s": 2.7125,
+   "d": 0.1875
+  },
+  {
+   "text": "this",
+   "s": 2.9,
+   "d": 0.1875
+  },
+  {
+   "text": "wrong",
+   "s": 3.1,
+   "d": 0.475
+  }
+ ]
+}

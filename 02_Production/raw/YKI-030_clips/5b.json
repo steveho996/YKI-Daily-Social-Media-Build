@@ -1,0 +1,29 @@
+{
+ "meta": {
+  "text": "Toivon, että palvelu paranee.",
+  "voice": "fi-FI-NooraNeural",
+  "rate": "-15%"
+ },
+ "words": [
+  {
+   "text": "Toivon",
+   "s": 0.108833,
+   "d": 0.455875
+  },
+  {
+   "text": "että",
+   "s": 0.667666,
+   "d": 0.264666
+  },
+  {
+   "text": "palvelu",
+   "s": 0.932333,
+   "d": 0.558833
+  },
+  {
+   "text": "paranee",
+   "s": 1.505875,
+   "d": 0.66175
+  }
+ ]
+}

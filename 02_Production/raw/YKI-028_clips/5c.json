@@ -1,0 +1,34 @@
+{
+ "meta": {
+  "text": "What does this word mean?",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "What",
+   "s": 0.05,
+   "d": 0.125
+  },
+  {
+   "text": "does",
+   "s": 0.175,
+   "d": 0.125
+  },
+  {
+   "text": "this",
+   "s": 0.3125,
+   "d": 0.1875
+  },
+  {
+   "text": "word",
+   "s": 0.5125,
+   "d": 0.2625
+  },
+  {
+   "text": "mean",
+   "s": 0.7875,
+   "d": 0.425
+  }
+ ]
+}

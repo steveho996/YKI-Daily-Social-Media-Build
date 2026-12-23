@@ -1,0 +1,24 @@
+{
+ "meta": {
+  "text": "Et puhu suomea.",
+  "voice": "fi-FI-NooraNeural",
+  "rate": "-15%"
+ },
+ "words": [
+  {
+   "text": "Et",
+   "s": 0.108833,
+   "d": 0.147041
+  },
+  {
+   "text": "puhu",
+   "s": 0.270583,
+   "d": 0.426458
+  },
+  {
+   "text": "suomea",
+   "s": 0.697041,
+   "d": 0.691166
+  }
+ ]
+}

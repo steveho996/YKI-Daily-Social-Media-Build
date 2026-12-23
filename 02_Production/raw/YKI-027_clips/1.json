@@ -1,0 +1,54 @@
+{
+ "meta": {
+  "text": "Finns talk about the weather. Learn these six words.",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "Finns",
+   "s": 0.125,
+   "d": 0.275
+  },
+  {
+   "text": "talk",
+   "s": 0.4,
+   "d": 0.225
+  },
+  {
+   "text": "about",
+   "s": 0.625,
+   "d": 0.2125
+  },
+  {
+   "text": "the",
+   "s": 0.85,
+   "d": 0.0625
+  },
+  {
+   "text": "weather",
+   "s": 0.925,
+   "d": 0.4
+  },
+  {
+   "text": "Learn",
+   "s": 1.7,
+   "d": 0.325
+  },
+  {
+   "text": "these",
+   "s": 2.0375,
+   "d": 0.2
+  },
+  {
+   "text": "six",
+   "s": 2.25,
+   "d": 0.275
+  },
+  {
+   "text": "words",
+   "s": 2.5375,
+   "d": 0.55
+  }
+ ]
+}

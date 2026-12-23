@@ -1,0 +1,39 @@
+{
+ "meta": {
+  "text": "Step one: say when you visited.",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "Step",
+   "s": 0.1,
+   "d": 0.35
+  },
+  {
+   "text": "one",
+   "s": 0.4625,
+   "d": 0.375
+  },
+  {
+   "text": "say",
+   "s": 1.425,
+   "d": 0.3375
+  },
+  {
+   "text": "when",
+   "s": 1.775,
+   "d": 0.125
+  },
+  {
+   "text": "you",
+   "s": 1.9125,
+   "d": 0.0875
+  },
+  {
+   "text": "visited",
+   "s": 2.0125,
+   "d": 0.45
+  }
+ ]
+}

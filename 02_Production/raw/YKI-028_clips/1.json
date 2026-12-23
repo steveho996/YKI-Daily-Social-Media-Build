@@ -1,0 +1,54 @@
+{
+ "meta": {
+  "text": "Didn't understand the Finnish? Don't switch to English yet.",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "Didn't",
+   "s": 0.05,
+   "d": 0.225
+  },
+  {
+   "text": "understand",
+   "s": 0.2875,
+   "d": 0.5375
+  },
+  {
+   "text": "the",
+   "s": 0.8375,
+   "d": 0.05
+  },
+  {
+   "text": "Finnish",
+   "s": 0.9,
+   "d": 0.5625
+  },
+  {
+   "text": "Don't",
+   "s": 1.825,
+   "d": 0.2125
+  },
+  {
+   "text": "switch",
+   "s": 2.05,
+   "d": 0.375
+  },
+  {
+   "text": "to",
+   "s": 2.4375,
+   "d": 0.1125
+  },
+  {
+   "text": "English",
+   "s": 2.55,
+   "d": 0.375
+  },
+  {
+   "text": "yet",
+   "s": 2.9375,
+   "d": 0.2875
+  }
+ ]
+}

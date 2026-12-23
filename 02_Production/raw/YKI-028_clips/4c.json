@@ -1,0 +1,34 @@
+{
+ "meta": {
+  "text": "Could you speak more slowly?",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "Could",
+   "s": 0.075,
+   "d": 0.125
+  },
+  {
+   "text": "you",
+   "s": 0.2,
+   "d": 0.075
+  },
+  {
+   "text": "speak",
+   "s": 0.2875,
+   "d": 0.3125
+  },
+  {
+   "text": "more",
+   "s": 0.6125,
+   "d": 0.2125
+  },
+  {
+   "text": "slowly",
+   "s": 0.8375,
+   "d": 0.65
+  }
+ ]
+}

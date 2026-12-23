@@ -1,0 +1,19 @@
+{
+ "meta": {
+  "text": "Ystävällisin terveisin",
+  "voice": "fi-FI-NooraNeural",
+  "rate": "-15%"
+ },
+ "words": [
+  {
+   "text": "Ystävällisin",
+   "s": 0.108833,
+   "d": 0.808833
+  },
+  {
+   "text": "terveisin",
+   "s": 0.932333,
+   "d": 0.852958
+  }
+ ]
+}

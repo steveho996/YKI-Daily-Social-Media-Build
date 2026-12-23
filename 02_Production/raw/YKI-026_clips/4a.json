@@ -1,0 +1,74 @@
+{
+ "meta": {
+  "text": "Below three in one part? That doesn't mean the whole test is rejected.",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "Below",
+   "s": 0.075,
+   "d": 0.4625
+  },
+  {
+   "text": "three",
+   "s": 0.5375,
+   "d": 0.4875
+  },
+  {
+   "text": "in",
+   "s": 1.0375,
+   "d": 0.1375
+  },
+  {
+   "text": "one",
+   "s": 1.1875,
+   "d": 0.15
+  },
+  {
+   "text": "part",
+   "s": 1.3375,
+   "d": 0.375
+  },
+  {
+   "text": "That",
+   "s": 2.075,
+   "d": 0.1625
+  },
+  {
+   "text": "doesn't",
+   "s": 2.25,
+   "d": 0.225
+  },
+  {
+   "text": "mean",
+   "s": 2.475,
+   "d": 0.1625
+  },
+  {
+   "text": "the",
+   "s": 2.65,
+   "d": 0.05
+  },
+  {
+   "text": "whole",
+   "s": 2.7125,
+   "d": 0.325
+  },
+  {
+   "text": "test",
+   "s": 3.05,
+   "d": 0.4125
+  },
+  {
+   "text": "is",
+   "s": 3.475,
+   "d": 0.1
+  },
+  {
+   "text": "rejected",
+   "s": 3.5875,
+   "d": 0.575
+  }
+ ]
+}

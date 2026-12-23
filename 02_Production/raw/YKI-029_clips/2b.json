@@ -1,0 +1,64 @@
+{
+ "meta": {
+  "text": "Not quite. In Finnish, the word \"not\" changes with the person.",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "Not",
+   "s": 0.0625,
+   "d": 0.275
+  },
+  {
+   "text": "quite",
+   "s": 0.35,
+   "d": 0.475
+  },
+  {
+   "text": "In",
+   "s": 1.2,
+   "d": 0.15
+  },
+  {
+   "text": "Finnish",
+   "s": 1.3625,
+   "d": 0.5375
+  },
+  {
+   "text": "the",
+   "s": 1.9625,
+   "d": 0.125
+  },
+  {
+   "text": "word",
+   "s": 2.0875,
+   "d": 0.4125
+  },
+  {
+   "text": "not",
+   "s": 2.575,
+   "d": 0.4
+  },
+  {
+   "text": "changes",
+   "s": 3.025,
+   "d": 0.5625
+  },
+  {
+   "text": "with",
+   "s": 3.6,
+   "d": 0.1
+  },
+  {
+   "text": "the",
+   "s": 3.7125,
+   "d": 0.0625
+  },
+  {
+   "text": "person",
+   "s": 3.775,
+   "d": 0.5125
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "meta": {
+  "text": "Second: you get a separate grade for each of the four parts.",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "Second",
+   "s": 0.075,
+   "d": 0.4875
+  },
+  {
+   "text": "you",
+   "s": 1.175,
+   "d": 0.075
+  },
+  {
+   "text": "get",
+   "s": 1.2625,
+   "d": 0.125
+  },
+  {
+   "text": "a",
+   "s": 1.4,
+   "d": 0.05
+  },
+  {
+   "text": "separate",
+   "s": 1.4625,
+   "d": 0.3625
+  },
+  {
+   "text": "grade",
+   "s": 1.825,
+   "d": 0.35
+  },
+  {
+   "text": "for",
+   "s": 2.1875,
+   "d": 0.175
+  },
+  {
+   "text": "each",
+   "s": 2.45,
+   "d": 0.2125
+  },
+  {
+   "text": "of",
+   "s": 2.675,
+   "d": 0.075
+  },
+  {
+   "text": "the",
+   "s": 2.7625,
+   "d": 0.1
+  },
+  {
+   "text": "four",
+   "s": 2.875,
+   "d": 0.2375
+  },
+  {
+   "text": "parts",
+   "s": 3.125,
+   "d": 0.5
+  }
+ ]
+}

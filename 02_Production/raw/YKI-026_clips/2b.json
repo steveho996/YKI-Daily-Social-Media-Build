@@ -1,0 +1,84 @@
+{
+ "meta": {
+  "text": "So plan ahead if you have a deadline. Then you get a certificate. In Finnish:",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "So",
+   "s": 0.1,
+   "d": 0.2625
+  },
+  {
+   "text": "plan",
+   "s": 0.375,
+   "d": 0.3
+  },
+  {
+   "text": "ahead",
+   "s": 0.6875,
+   "d": 0.4375
+  },
+  {
+   "text": "if",
+   "s": 1.3375,
+   "d": 0.1125
+  },
+  {
+   "text": "you",
+   "s": 1.4625,
+   "d": 0.0625
+  },
+  {
+   "text": "have",
+   "s": 1.5375,
+   "d": 0.1
+  },
+  {
+   "text": "a",
+   "s": 1.6375,
+   "d": 0.0625
+  },
+  {
+   "text": "deadline",
+   "s": 1.7125,
+   "d": 0.5625
+  },
+  {
+   "text": "Then",
+   "s": 2.6375,
+   "d": 0.2625
+  },
+  {
+   "text": "you",
+   "s": 3.05,
+   "d": 0.1125
+  },
+  {
+   "text": "get",
+   "s": 3.175,
+   "d": 0.175
+  },
+  {
+   "text": "a",
+   "s": 3.3625,
+   "d": 0.05
+  },
+  {
+   "text": "certificate",
+   "s": 3.4125,
+   "d": 0.7375
+  },
+  {
+   "text": "In",
+   "s": 4.55,
+   "d": 0.1375
+  },
+  {
+   "text": "Finnish",
+   "s": 4.7,
+   "d": 0.625
+  }
+ ]
+}

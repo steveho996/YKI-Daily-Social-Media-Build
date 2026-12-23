@@ -1925,6 +1925,70 @@ def s_bike_ad(sc, lt, cues):
     sc.put(phone(200), 450, 114)
 
 
+# ---------------------------------------------------------------- YKI-026–030 elements
+def s_two_months(sc, lt, cues):
+    """'about two months': two calendar pages; the second one pops after the first."""
+    w, h = 330, 190
+    for k, cx in enumerate((190, 560)):
+        x = prog(lt, 0.1 + 0.35 * k, 0.25)
+        if x > 0: sc.put(calendar_page(w, h), cx, 114, scale=popc(x), alpha=min(1.0, 3 * x))
+
+
+def s_certificate_ok(sc, lt, cues):
+    """'the certificate never expires': the YKI certificate with its seal, and the learner, calm."""
+    sc.put(certificate(260, 190), 190, 116)
+    sc.put(learner("😌", 124), 520, 124 + 2 * math.sin(BOB * lt))
+
+
+def _emo(ch, px, w=300, cy=108):
+    def f(sc, lt, cues): sc.put(emoji_img(ch, px), w / 2, cy + 2 * math.sin(BOB * lt))
+    return f
+
+
+s_rain = _emo("🌧️", 170); s_rain.__doc__ = """'sade' (rain): 🌧️."""
+s_snow = _emo("❄️", 160); s_snow.__doc__ = """'lumi' (snow): ❄️."""
+s_wind = _emo("💨", 160); s_wind.__doc__ = """'tuuli' (wind): 💨."""
+
+
+def s_sunny(sc, lt, cues):
+    """'aurinko' (sun): the sun."""
+    sc.put(sun(68, 10 * lt), 150, 108)
+
+
+def s_not_understood(sc, lt, cues):
+    """You don't understand: the second person speaks (sound waves), the learner 😕 listens."""
+    b = 2 * math.sin(BOB * lt)
+    sc.put(second_person("🙂", 130), 110, 130 - b)
+    sound_arcs(sc, 210, 100, lt, direction=1, span=190, h=130)
+    sc.put(learner("😕", 130), 560, 130 + b)
+
+
+def s_understood(sc, lt, cues):
+    """Now it is clear: the learner 😌 with the second person 🙂."""
+    b = 2 * math.sin(BOB * lt)
+    sc.put(second_person("🙂", 126), 110, 126 - b)
+    sc.put(learner("😌", 126), 400, 126 + b)
+
+
+def s_dont_speak(sc, lt, cues):
+    """'En puhu suomea' (I don't speak Finnish): the learner with a closed mouth 🤐."""
+    sc.put(learner("🤐", 140), 160, 140 + 2 * math.sin(BOB * lt))
+
+
+def s_restaurant_task(sc, lt, cues):
+    """The task: feedback to a restaurant: food 🍲 and the envelope (formal email)."""
+    sc.put(emoji_img("🍲", 170), 160, 112)
+    sc.put(envelope(210, 140), 450, 112)
+
+
+def s_good_slow(sc, lt, cues):
+    """'Ruoka oli erinomaista, mutta palvelu oli hidasta': food 🍲 with a warm heart, then the clock with a delay on 'hidasta'."""
+    sc.put(emoji_img("🍲", 150), 110, 110)
+    sc.put(warm_heart(90), 260, 110)
+    x = prog(lt, cues.get("slow", 1.8), 0.25)
+    if x > 0: sc.put(clock(96, 0, 20), 520, 108, scale=popc(x), alpha=min(1.0, 3 * x))
+
+
 SCENES = {
     "hook_shiver": s_hook_shiver, "frozen_person": s_frozen_person, "heart_touch": s_heart_touch,
     "feel_cold": s_feel_cold, "at_me": s_at_me, "hot": s_hot, "hungry": s_hungry,
@@ -1948,6 +2012,8 @@ SCENES = {
     "digital_test": s_digital_test, "test_centre": s_test_centre, "same_tasks": s_same_tasks, "work_hours": s_work_hours, "workplace": s_workplace, "salary": s_salary, "colleagues": s_colleagues, "holiday": s_holiday, "free_task": s_free_task, "twice_week": s_twice_week, "relax": s_relax, "go_shop": s_go_shop, "at_shop": s_at_shop, "party_task": s_party_task, "six_clock": s_six_clock,
     # YKI-021 – YKI-025
     "shop_listen": s_shop_listen, "shop_closes": s_shop_closes, "quarter": s_quarter, "stop_sign": s_stop_sign, "platform": s_platform, "ticket": s_ticket, "two_cars": s_two_cars, "books_euros": s_books_euros, "one_car": s_one_car, "weekend_task": s_weekend_task, "cook_film": s_cook_film, "fun": s_fun, "bike_ad": s_bike_ad,
+    # YKI-026 – YKI-030
+    "two_months": s_two_months, "certificate_ok": s_certificate_ok, "rain": s_rain, "snow": s_snow, "wind": s_wind, "sunny": s_sunny, "not_understood": s_not_understood, "understood": s_understood, "restaurant_task": s_restaurant_task, "good_slow": s_good_slow, "dont_speak": s_dont_speak,
 }
 
 

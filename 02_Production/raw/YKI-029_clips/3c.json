@@ -1,0 +1,29 @@
+{
+ "meta": {
+  "text": "I don't speak Finnish.",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "I",
+   "s": 0.0875,
+   "d": 0.1125
+  },
+  {
+   "text": "don't",
+   "s": 0.2,
+   "d": 0.2125
+  },
+  {
+   "text": "speak",
+   "s": 0.425,
+   "d": 0.3
+  },
+  {
+   "text": "Finnish",
+   "s": 0.7375,
+   "d": 0.55
+  }
+ ]
+}

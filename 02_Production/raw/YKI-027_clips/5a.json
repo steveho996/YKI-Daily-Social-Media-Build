@@ -1,0 +1,39 @@
+{
+ "meta": {
+  "text": "Now use one in a sentence:",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "Now",
+   "s": 0.0875,
+   "d": 0.2875
+  },
+  {
+   "text": "use",
+   "s": 0.3875,
+   "d": 0.325
+  },
+  {
+   "text": "one",
+   "s": 0.725,
+   "d": 0.2875
+  },
+  {
+   "text": "in",
+   "s": 1.025,
+   "d": 0.075
+  },
+  {
+   "text": "a",
+   "s": 1.1,
+   "d": 0.05
+  },
+  {
+   "text": "sentence",
+   "s": 1.1625,
+   "d": 0.675
+  }
+ ]
+}

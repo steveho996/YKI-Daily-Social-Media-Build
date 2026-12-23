@@ -1,0 +1,39 @@
+{
+ "meta": {
+  "text": "Now \"you\", and \"he\" or \"she\":",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "Now",
+   "s": 0.075,
+   "d": 0.3
+  },
+  {
+   "text": "you",
+   "s": 0.4,
+   "d": 0.3375
+  },
+  {
+   "text": "and",
+   "s": 1.05,
+   "d": 0.325
+  },
+  {
+   "text": "he",
+   "s": 1.4,
+   "d": 0.3375
+  },
+  {
+   "text": "or",
+   "s": 1.8625,
+   "d": 0.275
+  },
+  {
+   "text": "she",
+   "s": 2.15,
+   "d": 0.3625
+  }
+ ]
+}

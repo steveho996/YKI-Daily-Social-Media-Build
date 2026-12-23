@@ -1,0 +1,79 @@
+{
+ "meta": {
+  "text": "Quiz: what falls from the sky in winter? Answer in Finnish in the comments!",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "Quiz",
+   "s": 0.1,
+   "d": 0.55
+  },
+  {
+   "text": "what",
+   "s": 1.2375,
+   "d": 0.2125
+  },
+  {
+   "text": "falls",
+   "s": 1.4625,
+   "d": 0.3625
+  },
+  {
+   "text": "from",
+   "s": 1.8375,
+   "d": 0.125
+  },
+  {
+   "text": "the",
+   "s": 1.975,
+   "d": 0.0625
+  },
+  {
+   "text": "sky",
+   "s": 2.05,
+   "d": 0.3125
+  },
+  {
+   "text": "in",
+   "s": 2.375,
+   "d": 0.1
+  },
+  {
+   "text": "winter",
+   "s": 2.4875,
+   "d": 0.4625
+  },
+  {
+   "text": "Answer",
+   "s": 3.35,
+   "d": 0.4125
+  },
+  {
+   "text": "in",
+   "s": 3.775,
+   "d": 0.1875
+  },
+  {
+   "text": "Finnish",
+   "s": 3.9625,
+   "d": 0.475
+  },
+  {
+   "text": "in",
+   "s": 4.525,
+   "d": 0.075
+  },
+  {
+   "text": "the",
+   "s": 4.6125,
+   "d": 0.075
+  },
+  {
+   "text": "comments",
+   "s": 4.7,
+   "d": 0.65
+  }
+ ]
+}

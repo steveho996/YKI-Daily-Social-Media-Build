@@ -1,0 +1,24 @@
+{
+ "meta": {
+  "text": "Kävin ravintolassanne lauantaina.",
+  "voice": "fi-FI-NooraNeural",
+  "rate": "-15%"
+ },
+ "words": [
+  {
+   "text": "Kävin",
+   "s": 0.108833,
+   "d": 0.33825
+  },
+  {
+   "text": "ravintolassanne",
+   "s": 0.46175,
+   "d": 0.985291
+  },
+  {
+   "text": "lauantaina",
+   "s": 1.447041,
+   "d": 0.926458
+  }
+ ]
+}

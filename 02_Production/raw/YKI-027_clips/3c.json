@@ -1,0 +1,24 @@
+{
+ "meta": {
+  "text": "And the wind:",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "And",
+   "s": 0.1,
+   "d": 0.15
+  },
+  {
+   "text": "the",
+   "s": 0.2625,
+   "d": 0.075
+  },
+  {
+   "text": "wind",
+   "s": 0.3375,
+   "d": 0.5125
+  }
+ ]
+}
