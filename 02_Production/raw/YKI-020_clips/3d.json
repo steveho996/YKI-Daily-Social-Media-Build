@@ -1,0 +1,39 @@
+{
+ "meta": {
+  "text": "My birthday party is on Saturday.",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "My",
+   "s": 0.075,
+   "d": 0.1625
+  },
+  {
+   "text": "birthday",
+   "s": 0.2375,
+   "d": 0.4125
+  },
+  {
+   "text": "party",
+   "s": 0.6625,
+   "d": 0.5
+  },
+  {
+   "text": "is",
+   "s": 1.225,
+   "d": 0.1375
+  },
+  {
+   "text": "on",
+   "s": 1.375,
+   "d": 0.1625
+  },
+  {
+   "text": "Saturday",
+   "s": 1.55,
+   "d": 0.5
+  }
+ ]
+}

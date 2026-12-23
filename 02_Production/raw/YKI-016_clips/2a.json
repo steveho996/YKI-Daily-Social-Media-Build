@@ -1,0 +1,74 @@
+{
+ "meta": {
+  "text": "From the start of 2027, all Finnish Yki tests are digital. In Finnish:",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "From",
+   "s": 0.1125,
+   "d": 0.125
+  },
+  {
+   "text": "the",
+   "s": 0.2375,
+   "d": 0.0625
+  },
+  {
+   "text": "start",
+   "s": 0.3,
+   "d": 0.325
+  },
+  {
+   "text": "of",
+   "s": 0.6375,
+   "d": 0.2875
+  },
+  {
+   "text": "2027",
+   "s": 0.9375,
+   "d": 0.9875
+  },
+  {
+   "text": "all",
+   "s": 2.5125,
+   "d": 0.225
+  },
+  {
+   "text": "Finnish",
+   "s": 2.7375,
+   "d": 0.4125
+  },
+  {
+   "text": "Yki",
+   "s": 3.2375,
+   "d": 0.25
+  },
+  {
+   "text": "tests",
+   "s": 3.5,
+   "d": 0.4625
+  },
+  {
+   "text": "are",
+   "s": 3.975,
+   "d": 0.2375
+  },
+  {
+   "text": "digital",
+   "s": 4.225,
+   "d": 0.4875
+  },
+  {
+   "text": "In",
+   "s": 5.1,
+   "d": 0.1375
+  },
+  {
+   "text": "Finnish",
+   "s": 5.25,
+   "d": 0.675
+  }
+ ]
+}

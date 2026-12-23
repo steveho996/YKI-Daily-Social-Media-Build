@@ -1,0 +1,29 @@
+{
+ "meta": {
+  "text": "Same with the library:",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "Same",
+   "s": 0.05,
+   "d": 0.45
+  },
+  {
+   "text": "with",
+   "s": 0.5125,
+   "d": 0.1375
+  },
+  {
+   "text": "the",
+   "s": 0.65,
+   "d": 0.0875
+  },
+  {
+   "text": "library",
+   "s": 0.75,
+   "d": 0.575
+  }
+ ]
+}

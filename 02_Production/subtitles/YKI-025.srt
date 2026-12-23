@@ -1,0 +1,74 @@
+1
+00:00:00,100 --> 00:00:03,100
+Buying a used bike? Write
+to the seller in Finnish.
+
+2
+00:00:03,285 --> 00:00:05,275
+YKI-style writing practice:
+
+3
+00:00:05,275 --> 00:00:06,915
+a message to a seller.
+
+4
+00:00:06,915 --> 00:00:09,525
+Step one: ask if it's
+still for sale.
+
+5
+00:00:09,525 --> 00:00:10,525
+<font color="#FFD23F">Hei!</font>
+
+6
+00:00:10,525 --> 00:00:13,155
+<font color="#FFD23F">Onko polkupyörä
+vielä myynnissä?</font>
+
+7
+00:00:13,155 --> 00:00:14,775
+Is the bike still for sale?
+
+8
+00:00:14,775 --> 00:00:17,400
+Step two:
+ask about its condition.
+
+9
+00:00:17,400 --> 00:00:19,555
+<font color="#FFD23F">Onko se hyvässä kunnossa?</font>
+
+10
+00:00:19,555 --> 00:00:20,845
+Is it in good condition?
+
+11
+00:00:20,845 --> 00:00:22,880
+Step three: ask to see it.
+
+12
+00:00:22,880 --> 00:00:25,685
+<font color="#FFD23F">Voinko tulla katsomaan
+sitä huomenna?</font>
+
+13
+00:00:25,685 --> 00:00:27,325
+Can I come and
+see it tomorrow?
+
+14
+00:00:27,325 --> 00:00:28,860
+<font color="#FFD23F">Terveisin Mika</font>
+
+15
+00:00:28,860 --> 00:00:30,390
+Here's the whole message.
+
+16
+00:00:30,390 --> 00:00:33,390
+What would you buy?
+Comment your version!
+
+17
+00:00:34,530 --> 00:00:36,830
+Follow for daily YKI prep.

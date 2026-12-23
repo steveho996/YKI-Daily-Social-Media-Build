@@ -1,0 +1,49 @@
+{
+ "meta": {
+  "text": "Not quite. That ending means you're already inside.",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "Not",
+   "s": 0.0625,
+   "d": 0.35
+  },
+  {
+   "text": "quite",
+   "s": 0.425,
+   "d": 0.5125
+  },
+  {
+   "text": "That",
+   "s": 1.325,
+   "d": 0.225
+  },
+  {
+   "text": "ending",
+   "s": 1.625,
+   "d": 0.2875
+  },
+  {
+   "text": "means",
+   "s": 1.925,
+   "d": 0.3125
+  },
+  {
+   "text": "you're",
+   "s": 2.25,
+   "d": 0.1625
+  },
+  {
+   "text": "already",
+   "s": 2.425,
+   "d": 0.3375
+  },
+  {
+   "text": "inside",
+   "s": 2.775,
+   "d": 0.6
+  }
+ ]
+}

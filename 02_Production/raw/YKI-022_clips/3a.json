@@ -1,0 +1,39 @@
+{
+ "meta": {
+  "text": "Second, before you go. A ticket:",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "Second",
+   "s": 0.0625,
+   "d": 0.5125
+  },
+  {
+   "text": "before",
+   "s": 0.5875,
+   "d": 0.2875
+  },
+  {
+   "text": "you",
+   "s": 0.8875,
+   "d": 0.0875
+  },
+  {
+   "text": "go",
+   "s": 0.9875,
+   "d": 0.3625
+  },
+  {
+   "text": "A",
+   "s": 1.75,
+   "d": 0.0625
+  },
+  {
+   "text": "ticket",
+   "s": 1.825,
+   "d": 0.5
+  }
+ ]
+}

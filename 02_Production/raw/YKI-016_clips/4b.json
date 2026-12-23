@@ -1,0 +1,39 @@
+{
+ "meta": {
+  "text": "So keep practising all four skills.",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "So",
+   "s": 0.075,
+   "d": 0.3
+  },
+  {
+   "text": "keep",
+   "s": 0.4625,
+   "d": 0.2375
+  },
+  {
+   "text": "practising",
+   "s": 0.7,
+   "d": 0.5625
+  },
+  {
+   "text": "all",
+   "s": 1.325,
+   "d": 0.225
+  },
+  {
+   "text": "four",
+   "s": 1.5625,
+   "d": 0.2375
+  },
+  {
+   "text": "skills",
+   "s": 1.8125,
+   "d": 0.625
+  }
+ ]
+}

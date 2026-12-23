@@ -1,0 +1,49 @@
+{
+ "meta": {
+  "text": "You're in a Finnish shop and hear this.",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "You're",
+   "s": 0.0625,
+   "d": 0.1625
+  },
+  {
+   "text": "in",
+   "s": 0.2375,
+   "d": 0.1
+  },
+  {
+   "text": "a",
+   "s": 0.3375,
+   "d": 0.05
+  },
+  {
+   "text": "Finnish",
+   "s": 0.4,
+   "d": 0.3375
+  },
+  {
+   "text": "shop",
+   "s": 0.75,
+   "d": 0.4
+  },
+  {
+   "text": "and",
+   "s": 1.2125,
+   "d": 0.1
+  },
+  {
+   "text": "hear",
+   "s": 1.325,
+   "d": 0.275
+  },
+  {
+   "text": "this",
+   "s": 1.6125,
+   "d": 0.4375
+  }
+ ]
+}

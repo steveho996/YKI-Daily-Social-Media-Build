@@ -1,0 +1,19 @@
+{
+ "meta": {
+  "text": "viisi euroa.",
+  "voice": "fi-FI-NooraNeural",
+  "rate": "-15%"
+ },
+ "words": [
+  {
+   "text": "viisi",
+   "s": 0.106625,
+   "d": 0.426458
+  },
+  {
+   "text": "euroa",
+   "s": 0.621333,
+   "d": 0.573541
+  }
+ ]
+}

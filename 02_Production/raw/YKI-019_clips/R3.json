@@ -1,0 +1,79 @@
+{
+ "meta": {
+  "text": "So how do you say \"I'm going to school\"? Write it in the comments!",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "So",
+   "s": 0.1125,
+   "d": 0.425
+  },
+  {
+   "text": "how",
+   "s": 0.725,
+   "d": 0.125
+  },
+  {
+   "text": "do",
+   "s": 0.8625,
+   "d": 0.05
+  },
+  {
+   "text": "you",
+   "s": 0.9125,
+   "d": 0.075
+  },
+  {
+   "text": "say",
+   "s": 0.9875,
+   "d": 0.3625
+  },
+  {
+   "text": "I'm",
+   "s": 1.3625,
+   "d": 0.1375
+  },
+  {
+   "text": "going",
+   "s": 1.5125,
+   "d": 0.1625
+  },
+  {
+   "text": "to",
+   "s": 1.675,
+   "d": 0.05
+  },
+  {
+   "text": "school",
+   "s": 1.7375,
+   "d": 0.475
+  },
+  {
+   "text": "Write",
+   "s": 2.525,
+   "d": 0.2625
+  },
+  {
+   "text": "it",
+   "s": 2.7875,
+   "d": 0.075
+  },
+  {
+   "text": "in",
+   "s": 2.875,
+   "d": 0.05
+  },
+  {
+   "text": "the",
+   "s": 2.925,
+   "d": 0.05
+  },
+  {
+   "text": "comments",
+   "s": 2.9875,
+   "d": 0.6375
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "meta": {
+  "text": "And changing trains:",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "And",
+   "s": 0.0875,
+   "d": 0.35
+  },
+  {
+   "text": "changing",
+   "s": 0.55,
+   "d": 0.4875
+  },
+  {
+   "text": "trains",
+   "s": 1.0375,
+   "d": 0.6875
+  }
+ ]
+}

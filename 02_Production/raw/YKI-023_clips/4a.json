@@ -1,0 +1,34 @@
+{
+ "meta": {
+  "text": "Same with books and euros:",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "Same",
+   "s": 0.0875,
+   "d": 0.3875
+  },
+  {
+   "text": "with",
+   "s": 0.475,
+   "d": 0.175
+  },
+  {
+   "text": "books",
+   "s": 0.6625,
+   "d": 0.45
+  },
+  {
+   "text": "and",
+   "s": 1.1875,
+   "d": 0.1625
+  },
+  {
+   "text": "euros",
+   "s": 1.3625,
+   "d": 0.6375
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "meta": {
+  "text": "We had a lot of fun!",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "We",
+   "s": 0.0875,
+   "d": 0.125
+  },
+  {
+   "text": "had",
+   "s": 0.225,
+   "d": 0.2
+  },
+  {
+   "text": "a",
+   "s": 0.4375,
+   "d": 0.05
+  },
+  {
+   "text": "lot",
+   "s": 0.5,
+   "d": 0.3375
+  },
+  {
+   "text": "of",
+   "s": 0.85,
+   "d": 0.075
+  },
+  {
+   "text": "fun",
+   "s": 0.925,
+   "d": 0.4625
+  }
+ ]
+}

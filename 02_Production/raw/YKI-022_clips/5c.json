@@ -1,0 +1,44 @@
+{
+ "meta": {
+  "text": "Excuse me, where is the bus stop?",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "Excuse",
+   "s": 0.05,
+   "d": 0.4875
+  },
+  {
+   "text": "me",
+   "s": 0.55,
+   "d": 0.2625
+  },
+  {
+   "text": "where",
+   "s": 1.3125,
+   "d": 0.1875
+  },
+  {
+   "text": "is",
+   "s": 1.5125,
+   "d": 0.1
+  },
+  {
+   "text": "the",
+   "s": 1.6125,
+   "d": 0.0875
+  },
+  {
+   "text": "bus",
+   "s": 1.7125,
+   "d": 0.25
+  },
+  {
+   "text": "stop",
+   "s": 1.975,
+   "d": 0.4375
+  }
+ ]
+}

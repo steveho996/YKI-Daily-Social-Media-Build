@@ -1,0 +1,34 @@
+{
+ "meta": {
+  "text": "Step three: how was it?",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "Step",
+   "s": 0.0875,
+   "d": 0.2875
+  },
+  {
+   "text": "three",
+   "s": 0.375,
+   "d": 0.425
+  },
+  {
+   "text": "how",
+   "s": 1.4125,
+   "d": 0.175
+  },
+  {
+   "text": "was",
+   "s": 1.6,
+   "d": 0.1875
+  },
+  {
+   "text": "it",
+   "s": 1.7875,
+   "d": 0.2375
+  }
+ ]
+}

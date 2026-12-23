@@ -1,0 +1,44 @@
+{
+ "meta": {
+  "text": "In my free time, I go swimming.",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "In",
+   "s": 0.0625,
+   "d": 0.0875
+  },
+  {
+   "text": "my",
+   "s": 0.1625,
+   "d": 0.1625
+  },
+  {
+   "text": "free",
+   "s": 0.3375,
+   "d": 0.2625
+  },
+  {
+   "text": "time",
+   "s": 0.6125,
+   "d": 0.45
+  },
+  {
+   "text": "I",
+   "s": 1.1125,
+   "d": 0.075
+  },
+  {
+   "text": "go",
+   "s": 1.2,
+   "d": 0.15
+  },
+  {
+   "text": "swimming",
+   "s": 1.3625,
+   "d": 0.5
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "meta": {
+  "text": "Three key words. Closes:",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "Three",
+   "s": 0.15,
+   "d": 0.375
+  },
+  {
+   "text": "key",
+   "s": 0.5375,
+   "d": 0.225
+  },
+  {
+   "text": "words",
+   "s": 0.775,
+   "d": 0.6
+  },
+  {
+   "text": "Closes",
+   "s": 1.7375,
+   "d": 0.7
+  }
+ ]
+}

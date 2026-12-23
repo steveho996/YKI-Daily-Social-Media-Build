@@ -1,0 +1,39 @@
+{
+ "meta": {
+  "text": "Step two: ask about its condition.",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "Step",
+   "s": 0.0875,
+   "d": 0.3875
+  },
+  {
+   "text": "two",
+   "s": 0.4875,
+   "d": 0.4375
+  },
+  {
+   "text": "ask",
+   "s": 1.4875,
+   "d": 0.275
+  },
+  {
+   "text": "about",
+   "s": 1.775,
+   "d": 0.1875
+  },
+  {
+   "text": "its",
+   "s": 1.975,
+   "d": 0.1125
+  },
+  {
+   "text": "condition",
+   "s": 2.1,
+   "d": 0.4875
+  }
+ ]
+}

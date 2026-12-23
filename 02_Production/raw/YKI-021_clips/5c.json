@@ -1,0 +1,49 @@
+{
+ "meta": {
+  "text": "It's B: the shop closes in fifteen minutes.",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "It's",
+   "s": 0.075,
+   "d": 0.1625
+  },
+  {
+   "text": "B",
+   "s": 0.25,
+   "d": 0.2875
+  },
+  {
+   "text": "the",
+   "s": 1.0625,
+   "d": 0.0625
+  },
+  {
+   "text": "shop",
+   "s": 1.1375,
+   "d": 0.375
+  },
+  {
+   "text": "closes",
+   "s": 1.525,
+   "d": 0.6
+  },
+  {
+   "text": "in",
+   "s": 2.1375,
+   "d": 0.1875
+  },
+  {
+   "text": "fifteen",
+   "s": 2.3375,
+   "d": 0.475
+  },
+  {
+   "text": "minutes",
+   "s": 2.8125,
+   "d": 0.5
+  }
+ ]
+}

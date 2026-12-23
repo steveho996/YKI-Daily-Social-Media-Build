@@ -1,0 +1,49 @@
+{
+ "meta": {
+  "text": "Working in Finland? Learn these six Finnish words.",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "Working",
+   "s": 0.05,
+   "d": 0.35
+  },
+  {
+   "text": "in",
+   "s": 0.4125,
+   "d": 0.1125
+  },
+  {
+   "text": "Finland",
+   "s": 0.5375,
+   "d": 0.4625
+  },
+  {
+   "text": "Learn",
+   "s": 1.3625,
+   "d": 0.3875
+  },
+  {
+   "text": "these",
+   "s": 1.7625,
+   "d": 0.3
+  },
+  {
+   "text": "six",
+   "s": 2.075,
+   "d": 0.35
+  },
+  {
+   "text": "Finnish",
+   "s": 2.4375,
+   "d": 0.2875
+  },
+  {
+   "text": "words",
+   "s": 2.7375,
+   "d": 0.525
+  }
+ ]
+}

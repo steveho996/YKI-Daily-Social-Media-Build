@@ -1,0 +1,39 @@
+{
+ "meta": {
+  "text": "You don't need your own computer.",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "You",
+   "s": 0.0625,
+   "d": 0.1
+  },
+  {
+   "text": "don't",
+   "s": 0.1625,
+   "d": 0.175
+  },
+  {
+   "text": "need",
+   "s": 0.3375,
+   "d": 0.15
+  },
+  {
+   "text": "your",
+   "s": 0.5,
+   "d": 0.1375
+  },
+  {
+   "text": "own",
+   "s": 0.65,
+   "d": 0.1875
+  },
+  {
+   "text": "computer",
+   "s": 0.85,
+   "d": 0.5375
+  }
+ ]
+}

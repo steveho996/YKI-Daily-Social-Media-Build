@@ -1,0 +1,19 @@
+{
+ "meta": {
+  "text": "One car.",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "One",
+   "s": 0.075,
+   "d": 0.3125
+  },
+  {
+   "text": "car",
+   "s": 0.4,
+   "d": 0.475
+  }
+ ]
+}

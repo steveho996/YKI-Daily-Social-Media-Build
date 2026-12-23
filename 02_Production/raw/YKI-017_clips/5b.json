@@ -1,0 +1,24 @@
+{
+ "meta": {
+  "text": "Työkaverini on lomalla.",
+  "voice": "fi-FI-NooraNeural",
+  "rate": "-15%"
+ },
+ "words": [
+  {
+   "text": "Työkaverini",
+   "s": 0.108833,
+   "d": 0.779416
+  },
+  {
+   "text": "on",
+   "s": 0.96175,
+   "d": 0.191166
+  },
+  {
+   "text": "lomalla",
+   "s": 1.182333,
+   "d": 0.632333
+  }
+ ]
+}

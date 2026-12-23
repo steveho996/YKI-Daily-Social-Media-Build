@@ -1,0 +1,19 @@
+{
+ "meta": {
+  "text": "Moi Sanna!",
+  "voice": "fi-FI-NooraNeural",
+  "rate": "-15%"
+ },
+ "words": [
+  {
+   "text": "Moi",
+   "s": 0.106625,
+   "d": 0.397041
+  },
+  {
+   "text": "Sanna",
+   "s": 0.518375,
+   "d": 0.544125
+  }
+ ]
+}

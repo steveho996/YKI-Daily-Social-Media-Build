@@ -1,0 +1,54 @@
+{
+ "meta": {
+  "text": "Taking Yki in 2027? You'll do it on a computer.",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "Taking",
+   "s": 0.1,
+   "d": 0.375
+  },
+  {
+   "text": "Yki",
+   "s": 0.4875,
+   "d": 0.475
+  },
+  {
+   "text": "in 2027",
+   "s": 0.975,
+   "d": 1.2375
+  },
+  {
+   "text": "You'll",
+   "s": 2.5875,
+   "d": 0.125
+  },
+  {
+   "text": "do",
+   "s": 2.725,
+   "d": 0.1625
+  },
+  {
+   "text": "it",
+   "s": 2.8875,
+   "d": 0.075
+  },
+  {
+   "text": "on",
+   "s": 2.975,
+   "d": 0.1125
+  },
+  {
+   "text": "a",
+   "s": 3.0875,
+   "d": 0.0375
+  },
+  {
+   "text": "computer",
+   "s": 3.1375,
+   "d": 0.525
+  }
+ ]
+}

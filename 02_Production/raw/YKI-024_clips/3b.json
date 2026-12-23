@@ -1,0 +1,29 @@
+{
+ "meta": {
+  "text": "Viikonloppuna kävin ystäväni luona.",
+  "voice": "fi-FI-NooraNeural",
+  "rate": "-15%"
+ },
+ "words": [
+  {
+   "text": "Viikonloppuna",
+   "s": 0.106625,
+   "d": 0.852958
+  },
+  {
+   "text": "kävin",
+   "s": 0.97425,
+   "d": 0.441166
+  },
+  {
+   "text": "ystäväni",
+   "s": 1.488958,
+   "d": 0.632333
+  },
+  {
+   "text": "luona",
+   "s": 2.121333,
+   "d": 0.514708
+  }
+ ]
+}

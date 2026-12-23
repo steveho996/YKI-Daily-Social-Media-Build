@@ -1,0 +1,34 @@
+{
+ "meta": {
+  "text": "I'm going to the shop.",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "I'm",
+   "s": 0.0625,
+   "d": 0.1125
+  },
+  {
+   "text": "going",
+   "s": 0.175,
+   "d": 0.1625
+  },
+  {
+   "text": "to",
+   "s": 0.35,
+   "d": 0.05
+  },
+  {
+   "text": "the",
+   "s": 0.4125,
+   "d": 0.0625
+  },
+  {
+   "text": "shop",
+   "s": 0.4875,
+   "d": 0.45
+  }
+ ]
+}

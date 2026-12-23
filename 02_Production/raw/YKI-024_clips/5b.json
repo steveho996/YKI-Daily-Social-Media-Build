@@ -1,0 +1,29 @@
+{
+ "meta": {
+  "text": "Meillä oli tosi hauskaa!",
+  "voice": "fi-FI-NooraNeural",
+  "rate": "-15%"
+ },
+ "words": [
+  {
+   "text": "Meillä",
+   "s": 0.106625,
+   "d": 0.397041
+  },
+  {
+   "text": "oli",
+   "s": 0.533083,
+   "d": 0.235291
+  },
+  {
+   "text": "tosi",
+   "s": 0.768375,
+   "d": 0.382333
+  },
+  {
+   "text": "hauskaa",
+   "s": 1.15075,
+   "d": 0.83825
+  }
+ ]
+}

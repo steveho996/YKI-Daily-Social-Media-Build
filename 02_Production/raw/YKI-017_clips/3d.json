@@ -1,0 +1,14 @@
+{
+ "meta": {
+  "text": "palkka.",
+  "voice": "fi-FI-NooraNeural",
+  "rate": "-15%"
+ },
+ "words": [
+  {
+   "text": "palkka",
+   "s": 0.108833,
+   "d": 0.58825
+  }
+ ]
+}

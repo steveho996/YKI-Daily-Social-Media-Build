@@ -1,0 +1,19 @@
+{
+ "meta": {
+  "text": "kaksi auto.",
+  "voice": "fi-FI-NooraNeural",
+  "rate": "-15%"
+ },
+ "words": [
+  {
+   "text": "kaksi",
+   "s": 0.108833,
+   "d": 0.426458
+  },
+  {
+   "text": "auto",
+   "s": 0.623541,
+   "d": 0.5
+  }
+ ]
+}

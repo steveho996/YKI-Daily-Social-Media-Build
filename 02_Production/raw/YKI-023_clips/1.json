@@ -1,0 +1,49 @@
+{
+ "meta": {
+  "text": "Counting things in Finnish? Don't forget this ending.",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "Counting",
+   "s": 0.0875,
+   "d": 0.3375
+  },
+  {
+   "text": "things",
+   "s": 0.4375,
+   "d": 0.3
+  },
+  {
+   "text": "in",
+   "s": 0.75,
+   "d": 0.1
+  },
+  {
+   "text": "Finnish",
+   "s": 0.85,
+   "d": 0.55
+  },
+  {
+   "text": "Don't",
+   "s": 1.775,
+   "d": 0.2
+  },
+  {
+   "text": "forget",
+   "s": 1.9875,
+   "d": 0.3375
+  },
+  {
+   "text": "this",
+   "s": 2.3375,
+   "d": 0.1625
+  },
+  {
+   "text": "ending",
+   "s": 2.5125,
+   "d": 0.4125
+  }
+ ]
+}

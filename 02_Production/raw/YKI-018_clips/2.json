@@ -1,0 +1,44 @@
+{
+ "meta": {
+  "text": "Speaking practice, Yki style: your free time.",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "Speaking",
+   "s": 0.1,
+   "d": 0.425
+  },
+  {
+   "text": "practice",
+   "s": 0.5375,
+   "d": 0.55
+  },
+  {
+   "text": "Yki",
+   "s": 1.35,
+   "d": 0.225
+  },
+  {
+   "text": "style",
+   "s": 1.5875,
+   "d": 0.4875
+  },
+  {
+   "text": "your",
+   "s": 2.35,
+   "d": 0.1375
+  },
+  {
+   "text": "free",
+   "s": 2.5,
+   "d": 0.2875
+  },
+  {
+   "text": "time",
+   "s": 2.8,
+   "d": 0.45
+  }
+ ]
+}

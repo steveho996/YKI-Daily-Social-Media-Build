@@ -1,0 +1,49 @@
+{
+ "meta": {
+  "text": "Work words for Yki practice. First, your workplace:",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "Work",
+   "s": 0.0625,
+   "d": 0.2125
+  },
+  {
+   "text": "words",
+   "s": 0.275,
+   "d": 0.3625
+  },
+  {
+   "text": "for",
+   "s": 0.65,
+   "d": 0.2125
+  },
+  {
+   "text": "Yki",
+   "s": 0.925,
+   "d": 0.275
+  },
+  {
+   "text": "practice",
+   "s": 1.2125,
+   "d": 0.675
+  },
+  {
+   "text": "First",
+   "s": 2.325,
+   "d": 0.4
+  },
+  {
+   "text": "your",
+   "s": 2.725,
+   "d": 0.1375
+  },
+  {
+   "text": "workplace",
+   "s": 2.875,
+   "d": 0.7625
+  }
+ ]
+}

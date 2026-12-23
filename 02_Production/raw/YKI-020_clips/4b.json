@@ -1,0 +1,29 @@
+{
+ "meta": {
+  "text": "Tuletko juhliin kello kuusi?",
+  "voice": "fi-FI-NooraNeural",
+  "rate": "-15%"
+ },
+ "words": [
+  {
+   "text": "Tuletko",
+   "s": 0.108833,
+   "d": 0.426458
+  },
+  {
+   "text": "juhliin",
+   "s": 0.535291,
+   "d": 0.58825
+  },
+  {
+   "text": "kello",
+   "s": 1.152958,
+   "d": 0.397041
+  },
+  {
+   "text": "kuusi",
+   "s": 1.564708,
+   "d": 0.58825
+  }
+ ]
+}

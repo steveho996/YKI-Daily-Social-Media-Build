@@ -1,0 +1,19 @@
+{
+ "meta": {
+  "text": "yksi auto.",
+  "voice": "fi-FI-NooraNeural",
+  "rate": "-15%"
+ },
+ "words": [
+  {
+   "text": "yksi",
+   "s": 0.108833,
+   "d": 0.367666
+  },
+  {
+   "text": "auto",
+   "s": 0.579416,
+   "d": 0.5
+  }
+ ]
+}

@@ -1,0 +1,83 @@
+1
+00:00:00,100 --> 00:00:03,100
+Birthday soon? Invite
+your friend in Finnish.
+
+2
+00:00:03,135 --> 00:00:05,075
+YKI-style writing practice:
+
+3
+00:00:05,075 --> 00:00:06,905
+an invitation to a friend.
+
+4
+00:00:06,905 --> 00:00:07,920
+Step one:
+
+5
+00:00:07,920 --> 00:00:10,490
+say hi and what's happening.
+
+6
+00:00:10,490 --> 00:00:11,815
+<font color="#FFD23F">Moi Sanna!</font>
+
+7
+00:00:11,815 --> 00:00:14,395
+<font color="#FFD23F">Minulla on synttärit
+lauantaina.</font>
+
+8
+00:00:14,395 --> 00:00:16,665
+My birthday party
+is on Saturday.
+
+9
+00:00:16,665 --> 00:00:19,540
+Step two: invite,
+and give the time.
+
+10
+00:00:19,540 --> 00:00:22,055
+<font color="#FFD23F">Tuletko juhliin kello kuusi?</font>
+
+11
+00:00:22,055 --> 00:00:24,570
+<font color="#FFD23F">Tuletko juhliin kello kuusi?</font>
+
+12
+00:00:24,570 --> 00:00:26,610
+Will you come to
+the party at six?
+
+13
+00:00:26,610 --> 00:00:28,955
+Step three:
+ask for an answer.
+
+14
+00:00:28,955 --> 00:00:31,450
+<font color="#FFD23F">Vastaa perjantaihin
+mennessä!</font>
+
+15
+00:00:31,450 --> 00:00:33,020
+Reply by Friday!
+
+16
+00:00:33,020 --> 00:00:34,555
+<font color="#FFD23F">Terveisin Mika</font>
+
+17
+00:00:34,555 --> 00:00:36,080
+Here's the whole message.
+
+18
+00:00:36,080 --> 00:00:39,080
+Change the day and time,
+and comment your version!
+
+19
+00:00:40,765 --> 00:00:43,065
+Follow for daily YKI prep.

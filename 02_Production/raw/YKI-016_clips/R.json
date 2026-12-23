@@ -1,0 +1,69 @@
+{
+ "meta": {
+  "text": "Computer or paper: which do you prefer? Tell us in the comments!",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "Computer",
+   "s": 0.075,
+   "d": 0.6
+  },
+  {
+   "text": "or",
+   "s": 0.6875,
+   "d": 0.175
+  },
+  {
+   "text": "paper",
+   "s": 0.875,
+   "d": 0.375
+  },
+  {
+   "text": "which",
+   "s": 1.8375,
+   "d": 0.2
+  },
+  {
+   "text": "do",
+   "s": 2.05,
+   "d": 0.0625
+  },
+  {
+   "text": "you",
+   "s": 2.1125,
+   "d": 0.0625
+  },
+  {
+   "text": "prefer",
+   "s": 2.175,
+   "d": 0.475
+  },
+  {
+   "text": "Tell",
+   "s": 3.05,
+   "d": 0.2125
+  },
+  {
+   "text": "us",
+   "s": 3.275,
+   "d": 0.1625
+  },
+  {
+   "text": "in",
+   "s": 3.45,
+   "d": 0.075
+  },
+  {
+   "text": "the",
+   "s": 3.525,
+   "d": 0.05
+  },
+  {
+   "text": "comments",
+   "s": 3.5875,
+   "d": 0.6375
+  }
+ ]
+}

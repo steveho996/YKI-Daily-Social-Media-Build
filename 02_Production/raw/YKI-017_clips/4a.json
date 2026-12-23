@@ -1,0 +1,34 @@
+{
+ "meta": {
+  "text": "Third, time off. A holiday:",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "Third",
+   "s": 0.175,
+   "d": 0.375
+  },
+  {
+   "text": "time",
+   "s": 0.75,
+   "d": 0.2375
+  },
+  {
+   "text": "off",
+   "s": 1.0,
+   "d": 0.4
+  },
+  {
+   "text": "A",
+   "s": 1.7625,
+   "d": 0.0375
+  },
+  {
+   "text": "holiday",
+   "s": 1.8,
+   "d": 0.6375
+  }
+ ]
+}

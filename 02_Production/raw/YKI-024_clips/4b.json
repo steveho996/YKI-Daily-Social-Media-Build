@@ -1,0 +1,34 @@
+{
+ "meta": {
+  "text": "Teimme ruokaa ja katsoimme elokuvan.",
+  "voice": "fi-FI-NooraNeural",
+  "rate": "-15%"
+ },
+ "words": [
+  {
+   "text": "Teimme",
+   "s": 0.108833,
+   "d": 0.352916
+  },
+  {
+   "text": "ruokaa",
+   "s": 0.46175,
+   "d": 0.602958
+  },
+  {
+   "text": "ja",
+   "s": 1.079416,
+   "d": 0.147041
+  },
+  {
+   "text": "katsoimme",
+   "s": 1.226458,
+   "d": 0.676458
+  },
+  {
+   "text": "elokuvan",
+   "s": 1.96175,
+   "d": 0.75
+  }
+ ]
+}

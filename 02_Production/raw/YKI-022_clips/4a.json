@@ -1,0 +1,39 @@
+{
+ "meta": {
+  "text": "Third, on the way. A departure:",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "Third",
+   "s": 0.1875,
+   "d": 0.35
+  },
+  {
+   "text": "on",
+   "s": 0.5625,
+   "d": 0.1375
+  },
+  {
+   "text": "the",
+   "s": 0.7,
+   "d": 0.075
+  },
+  {
+   "text": "way",
+   "s": 0.7875,
+   "d": 0.375
+  },
+  {
+   "text": "A",
+   "s": 1.525,
+   "d": 0.05
+  },
+  {
+   "text": "departure",
+   "s": 1.5875,
+   "d": 0.6625
+  }
+ ]
+}

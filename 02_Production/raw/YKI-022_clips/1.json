@@ -1,0 +1,54 @@
+{
+ "meta": {
+  "text": "Taking the bus in Finland? Learn these six words.",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "Taking",
+   "s": 0.1,
+   "d": 0.3
+  },
+  {
+   "text": "the",
+   "s": 0.4125,
+   "d": 0.0875
+  },
+  {
+   "text": "bus",
+   "s": 0.5,
+   "d": 0.3
+  },
+  {
+   "text": "in",
+   "s": 0.8125,
+   "d": 0.125
+  },
+  {
+   "text": "Finland",
+   "s": 0.9375,
+   "d": 0.4625
+  },
+  {
+   "text": "Learn",
+   "s": 1.75,
+   "d": 0.3375
+  },
+  {
+   "text": "these",
+   "s": 2.1,
+   "d": 0.25
+  },
+  {
+   "text": "six",
+   "s": 2.3625,
+   "d": 0.2875
+  },
+  {
+   "text": "words",
+   "s": 2.6625,
+   "d": 0.5375
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "meta": {
+  "text": "Yki-style writing practice: an invitation to a friend.",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "Yki-style",
+   "s": 0.0875,
+   "d": 0.725
+  },
+  {
+   "text": "writing",
+   "s": 0.825,
+   "d": 0.275
+  },
+  {
+   "text": "practice",
+   "s": 1.1125,
+   "d": 0.5625
+  },
+  {
+   "text": "an",
+   "s": 2.15,
+   "d": 0.075
+  },
+  {
+   "text": "invitation",
+   "s": 2.2375,
+   "d": 0.7
+  },
+  {
+   "text": "to",
+   "s": 2.9375,
+   "d": 0.15
+  },
+  {
+   "text": "a",
+   "s": 3.0875,
+   "d": 0.0625
+  },
+  {
+   "text": "friend",
+   "s": 3.1625,
+   "d": 0.5375
+  }
+ ]
+}

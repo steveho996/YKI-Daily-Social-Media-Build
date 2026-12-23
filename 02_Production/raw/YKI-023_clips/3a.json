@@ -1,0 +1,29 @@
+{
+ "meta": {
+  "text": "Two cars. Add A:",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "Two",
+   "s": 0.0875,
+   "d": 0.2125
+  },
+  {
+   "text": "cars",
+   "s": 0.3,
+   "d": 0.625
+  },
+  {
+   "text": "Add",
+   "s": 1.325,
+   "d": 0.3
+  },
+  {
+   "text": "A",
+   "s": 1.9,
+   "d": 0.2125
+  }
+ ]
+}

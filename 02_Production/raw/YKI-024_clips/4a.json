@@ -1,0 +1,39 @@
+{
+ "meta": {
+  "text": "Step two: what did you do?",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "Step",
+   "s": 0.0875,
+   "d": 0.3125
+  },
+  {
+   "text": "two",
+   "s": 0.4,
+   "d": 0.325
+  },
+  {
+   "text": "what",
+   "s": 1.175,
+   "d": 0.0875
+  },
+  {
+   "text": "did",
+   "s": 1.2625,
+   "d": 0.1
+  },
+  {
+   "text": "you",
+   "s": 1.375,
+   "d": 0.1
+  },
+  {
+   "text": "do",
+   "s": 1.475,
+   "d": 0.4125
+  }
+ ]
+}

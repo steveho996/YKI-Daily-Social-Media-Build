@@ -1,0 +1,66 @@
+# YKI-021 — Listening challenge: a shop announcement (LST). VO text = script.
+EPISODE = dict(
+    id="YKI-021", series="LST", slug="shop-closing", tag="LISTENING CHALLENGE #3",
+    title="Listening challenge: a shop closing announcement",
+    script_date="2026-12-23", qa="r1",
+    rows=[
+        ("1", "en", "You're in a Finnish shop and hear this."),
+        ("2", "en", "YKI-style listening practice. When does the shop close?"),
+        ("3", "fi", "Hyvät asiakkaat! Myymälä suljetaan viidentoista minuutin kuluttua.", {"snap": True, "no_burn": True, "extra_gap": 0.8}),
+        ("4a", "en", "Three key words. Closes:"),
+        ("4b", "fi", "suljetaan. … suljetaan."),
+        ("4c", "en", "Fifteen:"),
+        ("4d", "fi", "viidentoista. … viidentoista."),
+        ("4e", "en", "And \"in\", talking about time:"),
+        ("4f", "fi", "kuluttua. … kuluttua."),
+        ("5a", "en", "Now listen again."),
+        ("5b", "fi", "Hyvät asiakkaat! Myymälä suljetaan viidentoista minuutin kuluttua.", {"snap": True}),
+        ("5c", "en", "It's B: the shop closes in fifteen minutes."),
+        ("R", "en", "Did you get it the first time? Tell me in the comments!"),
+        ("C", "en", "Follow for daily YKI prep."),
+    ],
+    hook=dict(row="1", lines=["Finnish shop", "announcement:", "understand it?"]),
+    cards=[
+        dict(id="Q", until="4a", visual="question card with three options; stays up during the first listen; no Finnish text and no subtitle", lines=[
+            dict(s="h", t="When does the shop close?", at="2"),
+            dict(s="q", t="A  in 5 minutes", at="2+When"),
+            dict(s="q", t="B  in 15 minutes", at="2+When"),
+            dict(s="q", t="C  in 50 minutes", at="2+When"),
+        ]),
+        dict(id="K1", until="4c", visual="key word 1", lines=[
+            dict(s="h", t="1️⃣ KEY WORD", at="4a"),
+            dict(s="fi", t="suljetaan", at="4b", sfx="pop"),
+            dict(s="en", t="closes / will be closed", at="4b"),
+        ]),
+        dict(id="K2", until="4e", visual="key word 2", lines=[
+            dict(s="h", t="2️⃣ KEY WORD", at="4c"),
+            dict(s="fi", t="viidentoista", at="4d", sfx="pop"),
+            dict(s="mix", t="15 (basic form: {y:viisitoista})", at="4d"),
+        ]),
+        dict(id="K3", until="5a", visual="key word 3", lines=[
+            dict(s="h", t="3️⃣ KEY WORD", at="4e"),
+            dict(s="fi", t="kuluttua", at="4f", sfx="pop"),
+            dict(s="en", t="in … (time from now)", at="4f"),
+        ]),
+        dict(id="L2", until="R", pad_y=20, gap=9, visual="second listen with text; EN and answer added at 5c", lines=[
+            dict(s="h", t="Listen again 🎧", at="5a"),
+            dict(s="fi", t="Hyvät asiakkaat!", at="5b", sfx="pop"),
+            dict(s="fi", t="Myymälä suljetaan", at="5b+Myymälä"),
+            dict(s="fi", t="viidentoista minuutin", at="5b+Myymälä"),
+            dict(s="fi", t="kuluttua.", at="5b+Myymälä"),
+            dict(s="en", t="Dear customers! The shop", at="5c"),
+            dict(s="en", t="closes in 15 minutes.", at="5c"),
+            dict(s="q", t="✅ Answer: B", at="5c", sfx="ding"),
+        ]),
+        dict(id="RC", until="C", pulse=True, visual="recap card", lines=[
+            dict(s="q", t="Did you get it first time? 🤔", at="R"),
+            dict(s="cp", t="Comment below 👇", at="R"),
+        ]),
+    ],
+    groups=[["Q"], ["K1"], ["K2"], ["K3"], ["L2"], ["RC"]],
+    illustrations=[
+        dict(id="A", scene="shop_listen", under="Q", size=(780, 280), at="2+When", until="4a"),
+        dict(id="B1", scene="shop_closes", under="K1", size=(300, 230), at="4b", until="4c"),
+        dict(id="B2", scene="quarter", under="K2", size=(300, 230), at="4d", until="4e"),
+    ],
+)

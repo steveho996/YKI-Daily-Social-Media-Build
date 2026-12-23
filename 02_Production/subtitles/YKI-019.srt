@@ -1,0 +1,85 @@
+1
+00:00:00,100 --> 00:00:03,005
+Going to the shop in Finland?
+Fix this mistake.
+
+2
+00:00:03,005 --> 00:00:04,540
+<font color="#FFD23F">Menen kaupassa.</font>
+
+3
+00:00:04,540 --> 00:00:05,670
+Not quite.
+
+4
+00:00:05,670 --> 00:00:07,965
+That ending means
+you're already inside.
+
+5
+00:00:07,965 --> 00:00:09,930
+You're moving to
+the shop, so say:
+
+6
+00:00:09,930 --> 00:00:11,615
+<font color="#FFD23F">Menen kauppaan.</font>
+
+7
+00:00:11,615 --> 00:00:13,300
+<font color="#FFD23F">Menen kauppaan.</font>
+
+8
+00:00:13,300 --> 00:00:14,350
+I'm going to the shop.
+
+9
+00:00:14,350 --> 00:00:17,255
+Already there?
+Now use the other ending:
+
+10
+00:00:17,255 --> 00:00:18,860
+<font color="#FFD23F">Olen kaupassa.</font>
+
+11
+00:00:18,860 --> 00:00:20,465
+<font color="#FFD23F">Olen kaupassa.</font>
+
+12
+00:00:20,465 --> 00:00:21,465
+I'm at the shop.
+
+13
+00:00:21,465 --> 00:00:23,030
+Same with the library:
+
+14
+00:00:23,030 --> 00:00:24,755
+<font color="#FFD23F">Menen kirjastoon.</font>
+
+15
+00:00:24,755 --> 00:00:26,420
+<font color="#FFD23F">Olen kirjastossa.</font>
+
+16
+00:00:26,420 --> 00:00:29,370
+Quiz time!
+School in Finnish is
+
+17
+00:00:29,370 --> 00:00:30,370
+<font color="#FFD23F">koulu.</font>
+
+18
+00:00:30,370 --> 00:00:32,725
+So how do you say
+"I'm going to school"?
+
+19
+00:00:32,725 --> 00:00:34,165
+Write it in the comments!
+
+20
+00:00:34,165 --> 00:00:36,465
+Follow for daily YKI prep.

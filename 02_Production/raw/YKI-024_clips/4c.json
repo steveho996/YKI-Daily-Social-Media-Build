@@ -1,0 +1,39 @@
+{
+ "meta": {
+  "text": "We cooked and watched a film.",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "We",
+   "s": 0.075,
+   "d": 0.1375
+  },
+  {
+   "text": "cooked",
+   "s": 0.225,
+   "d": 0.45
+  },
+  {
+   "text": "and",
+   "s": 0.7875,
+   "d": 0.225
+  },
+  {
+   "text": "watched",
+   "s": 1.0125,
+   "d": 0.2875
+  },
+  {
+   "text": "a",
+   "s": 1.3125,
+   "d": 0.05
+  },
+  {
+   "text": "film",
+   "s": 1.3625,
+   "d": 0.475
+  }
+ ]
+}

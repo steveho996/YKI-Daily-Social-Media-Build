@@ -1,0 +1,19 @@
+{
+ "meta": {
+  "text": "Menen kauppaan.",
+  "voice": "fi-FI-NooraNeural",
+  "rate": "-15%"
+ },
+ "words": [
+  {
+   "text": "Menen",
+   "s": 0.106625,
+   "d": 0.352958
+  },
+  {
+   "text": "kauppaan",
+   "s": 0.488958,
+   "d": 0.794125
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "meta": {
+  "text": "Step one: say hi and what's happening.",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "Step",
+   "s": 0.0875,
+   "d": 0.35
+  },
+  {
+   "text": "one",
+   "s": 0.4375,
+   "d": 0.2875
+  },
+  {
+   "text": "say",
+   "s": 1.275,
+   "d": 0.25
+  },
+  {
+   "text": "hi",
+   "s": 1.5375,
+   "d": 0.5375
+  },
+  {
+   "text": "and",
+   "s": 2.3375,
+   "d": 0.35
+  },
+  {
+   "text": "what's",
+   "s": 2.8125,
+   "d": 0.175
+  },
+  {
+   "text": "happening",
+   "s": 3.0,
+   "d": 0.4875
+  }
+ ]
+}

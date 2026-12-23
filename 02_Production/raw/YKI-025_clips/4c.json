@@ -1,0 +1,34 @@
+{
+ "meta": {
+  "text": "Is it in good condition?",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "Is",
+   "s": 0.075,
+   "d": 0.1125
+  },
+  {
+   "text": "it",
+   "s": 0.2,
+   "d": 0.0625
+  },
+  {
+   "text": "in",
+   "s": 0.275,
+   "d": 0.0875
+  },
+  {
+   "text": "good",
+   "s": 0.3625,
+   "d": 0.1625
+  },
+  {
+   "text": "condition",
+   "s": 0.5375,
+   "d": 0.5375
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "meta": {
+  "text": "Olen kirjastossa.",
+  "voice": "fi-FI-NooraNeural",
+  "rate": "-15%"
+ },
+ "words": [
+  {
+   "text": "Olen",
+   "s": 0.108833,
+   "d": 0.264708
+  },
+  {
+   "text": "kirjastossa",
+   "s": 0.402958,
+   "d": 1.014708
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "meta": {
+  "text": "Quiz: what does your employer pay you? Answer in Finnish in the comments!",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "Quiz",
+   "s": 0.0875,
+   "d": 0.525
+  },
+  {
+   "text": "what",
+   "s": 1.2625,
+   "d": 0.1125
+  },
+  {
+   "text": "does",
+   "s": 1.3875,
+   "d": 0.1125
+  },
+  {
+   "text": "your",
+   "s": 1.5125,
+   "d": 0.0875
+  },
+  {
+   "text": "employer",
+   "s": 1.6,
+   "d": 0.3875
+  },
+  {
+   "text": "pay",
+   "s": 2.0,
+   "d": 0.2125
+  },
+  {
+   "text": "you",
+   "s": 2.225,
+   "d": 0.3
+  },
+  {
+   "text": "Answer",
+   "s": 2.925,
+   "d": 0.4375
+  },
+  {
+   "text": "in",
+   "s": 3.375,
+   "d": 0.25
+  },
+  {
+   "text": "Finnish",
+   "s": 3.6375,
+   "d": 0.55
+  },
+  {
+   "text": "in",
+   "s": 4.2625,
+   "d": 0.0625
+  },
+  {
+   "text": "the",
+   "s": 4.3375,
+   "d": 0.0625
+  },
+  {
+   "text": "comments",
+   "s": 4.4125,
+   "d": 0.6625
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "meta": {
+  "text": "Second, people and pay. A colleague:",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "Second",
+   "s": 0.0875,
+   "d": 0.5375
+  },
+  {
+   "text": "people",
+   "s": 0.7875,
+   "d": 0.4625
+  },
+  {
+   "text": "and",
+   "s": 1.2625,
+   "d": 0.1625
+  },
+  {
+   "text": "pay",
+   "s": 1.4375,
+   "d": 0.45
+  },
+  {
+   "text": "A",
+   "s": 2.275,
+   "d": 0.05
+  },
+  {
+   "text": "colleague",
+   "s": 2.3375,
+   "d": 0.525
+  }
+ ]
+}

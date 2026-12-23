@@ -1,0 +1,59 @@
+{
+ "meta": {
+  "text": "Talking about hobbies in Finnish? Don't stop after one word.",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "Talking",
+   "s": 0.1,
+   "d": 0.325
+  },
+  {
+   "text": "about",
+   "s": 0.425,
+   "d": 0.1875
+  },
+  {
+   "text": "hobbies",
+   "s": 0.625,
+   "d": 0.4375
+  },
+  {
+   "text": "in",
+   "s": 1.075,
+   "d": 0.1125
+  },
+  {
+   "text": "Finnish",
+   "s": 1.2,
+   "d": 0.5375
+  },
+  {
+   "text": "Don't",
+   "s": 2.1,
+   "d": 0.2
+  },
+  {
+   "text": "stop",
+   "s": 2.3125,
+   "d": 0.4375
+  },
+  {
+   "text": "after",
+   "s": 2.85,
+   "d": 0.325
+  },
+  {
+   "text": "one",
+   "s": 3.1875,
+   "d": 0.2125
+  },
+  {
+   "text": "word",
+   "s": 3.4,
+   "d": 0.425
+  }
+ ]
+}

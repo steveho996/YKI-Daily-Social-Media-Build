@@ -1,0 +1,29 @@
+{
+ "meta": {
+  "text": "Se auttaa minua rentoutumaan.",
+  "voice": "fi-FI-NooraNeural",
+  "rate": "-15%"
+ },
+ "words": [
+  {
+   "text": "Se",
+   "s": 0.106625,
+   "d": 0.16175
+  },
+  {
+   "text": "auttaa",
+   "s": 0.297791,
+   "d": 0.514708
+  },
+  {
+   "text": "minua",
+   "s": 0.841916,
+   "d": 0.426458
+  },
+  {
+   "text": "rentoutumaan",
+   "s": 1.268375,
+   "d": 0.955875
+  }
+ ]
+}

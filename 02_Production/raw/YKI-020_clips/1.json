@@ -1,0 +1,44 @@
+{
+ "meta": {
+  "text": "Birthday soon? Invite your friend in Finnish.",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "Birthday",
+   "s": 0.075,
+   "d": 0.35
+  },
+  {
+   "text": "soon",
+   "s": 0.4375,
+   "d": 0.425
+  },
+  {
+   "text": "Invite",
+   "s": 1.25,
+   "d": 0.3375
+  },
+  {
+   "text": "your",
+   "s": 1.5875,
+   "d": 0.125
+  },
+  {
+   "text": "friend",
+   "s": 1.7125,
+   "d": 0.4125
+  },
+  {
+   "text": "in",
+   "s": 2.1375,
+   "d": 0.125
+  },
+  {
+   "text": "Finnish",
+   "s": 2.275,
+   "d": 0.6
+  }
+ ]
+}

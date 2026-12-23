@@ -1,0 +1,59 @@
+{
+ "meta": {
+  "text": "Buying a used bike? Write to the seller in Finnish.",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "Buying",
+   "s": 0.0875,
+   "d": 0.2875
+  },
+  {
+   "text": "a",
+   "s": 0.375,
+   "d": 0.025
+  },
+  {
+   "text": "used",
+   "s": 0.4125,
+   "d": 0.375
+  },
+  {
+   "text": "bike",
+   "s": 0.8,
+   "d": 0.35
+  },
+  {
+   "text": "Write",
+   "s": 1.525,
+   "d": 0.2875
+  },
+  {
+   "text": "to",
+   "s": 1.825,
+   "d": 0.0875
+  },
+  {
+   "text": "the",
+   "s": 1.925,
+   "d": 0.0875
+  },
+  {
+   "text": "seller",
+   "s": 2.025,
+   "d": 0.3625
+  },
+  {
+   "text": "in",
+   "s": 2.4,
+   "d": 0.125
+  },
+  {
+   "text": "Finnish",
+   "s": 2.525,
+   "d": 0.525
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "meta": {
+  "text": "Speaking practice, Yki style: last weekend.",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "Speaking",
+   "s": 0.0875,
+   "d": 0.4375
+  },
+  {
+   "text": "practice",
+   "s": 0.5375,
+   "d": 0.5125
+  },
+  {
+   "text": "Yki",
+   "s": 1.2875,
+   "d": 0.2625
+  },
+  {
+   "text": "style",
+   "s": 1.5625,
+   "d": 0.45
+  },
+  {
+   "text": "last",
+   "s": 2.25,
+   "d": 0.3125
+  },
+  {
+   "text": "weekend",
+   "s": 2.575,
+   "d": 0.4875
+  }
+ ]
+}

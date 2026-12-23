@@ -1,0 +1,14 @@
+{
+ "meta": {
+  "text": "työaika.",
+  "voice": "fi-FI-NooraNeural",
+  "rate": "-15%"
+ },
+ "words": [
+  {
+   "text": "työaika",
+   "s": 0.108833,
+   "d": 0.75
+  }
+ ]
+}

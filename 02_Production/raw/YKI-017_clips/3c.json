@@ -1,0 +1,24 @@
+{
+ "meta": {
+  "text": "And your salary:",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "And",
+   "s": 0.075,
+   "d": 0.2625
+  },
+  {
+   "text": "your",
+   "s": 0.425,
+   "d": 0.1125
+  },
+  {
+   "text": "salary",
+   "s": 0.5375,
+   "d": 0.6875
+  }
+ ]
+}

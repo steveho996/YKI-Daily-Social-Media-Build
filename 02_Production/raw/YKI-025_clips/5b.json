@@ -1,0 +1,34 @@
+{
+ "meta": {
+  "text": "Voinko tulla katsomaan sitä huomenna?",
+  "voice": "fi-FI-NooraNeural",
+  "rate": "-15%"
+ },
+ "words": [
+  {
+   "text": "Voinko",
+   "s": 0.106625,
+   "d": 0.382333
+  },
+  {
+   "text": "tulla",
+   "s": 0.488958,
+   "d": 0.323541
+  },
+  {
+   "text": "katsomaan",
+   "s": 0.8125,
+   "d": 0.720583
+  },
+  {
+   "text": "sitä",
+   "s": 1.533083,
+   "d": 0.323541
+  },
+  {
+   "text": "huomenna",
+   "s": 1.856625,
+   "d": 0.705875
+  }
+ ]
+}

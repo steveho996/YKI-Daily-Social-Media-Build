@@ -1,0 +1,34 @@
+{
+ "meta": {
+  "text": "Käyn uimahallissa kaksi kertaa viikossa.",
+  "voice": "fi-FI-NooraNeural",
+  "rate": "-15%"
+ },
+ "words": [
+  {
+   "text": "Käyn",
+   "s": 0.108833,
+   "d": 0.264708
+  },
+  {
+   "text": "uimahallissa",
+   "s": 0.417666,
+   "d": 0.838208
+  },
+  {
+   "text": "kaksi",
+   "s": 1.255875,
+   "d": 0.41175
+  },
+  {
+   "text": "kertaa",
+   "s": 1.667666,
+   "d": 0.5735
+  },
+  {
+   "text": "viikossa",
+   "s": 2.241166,
+   "d": 0.779416
+  }
+ ]
+}

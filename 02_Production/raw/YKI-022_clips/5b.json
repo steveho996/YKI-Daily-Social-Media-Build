@@ -1,0 +1,29 @@
+{
+ "meta": {
+  "text": "Anteeksi, missä on pysäkki?",
+  "voice": "fi-FI-NooraNeural",
+  "rate": "-15%"
+ },
+ "words": [
+  {
+   "text": "Anteeksi",
+   "s": 0.106625,
+   "d": 0.691166
+  },
+  {
+   "text": "missä",
+   "s": 0.930166,
+   "d": 0.455875
+  },
+  {
+   "text": "on",
+   "s": 1.40075,
+   "d": 0.176458
+  },
+  {
+   "text": "pysäkki",
+   "s": 1.606625,
+   "d": 0.720583
+  }
+ ]
+}

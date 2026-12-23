@@ -1,0 +1,79 @@
+{
+ "meta": {
+  "text": "Your turn: what did you do last weekend? Answer in Finnish in the comments!",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "Your",
+   "s": 0.05,
+   "d": 0.1375
+  },
+  {
+   "text": "turn",
+   "s": 0.2,
+   "d": 0.45
+  },
+  {
+   "text": "what",
+   "s": 1.25,
+   "d": 0.0875
+  },
+  {
+   "text": "did",
+   "s": 1.35,
+   "d": 0.1125
+  },
+  {
+   "text": "you",
+   "s": 1.475,
+   "d": 0.0875
+  },
+  {
+   "text": "do",
+   "s": 1.575,
+   "d": 0.2
+  },
+  {
+   "text": "last",
+   "s": 1.7875,
+   "d": 0.3125
+  },
+  {
+   "text": "weekend",
+   "s": 2.1125,
+   "d": 0.475
+  },
+  {
+   "text": "Answer",
+   "s": 2.9875,
+   "d": 0.45
+  },
+  {
+   "text": "in",
+   "s": 3.45,
+   "d": 0.2
+  },
+  {
+   "text": "Finnish",
+   "s": 3.65,
+   "d": 0.55
+  },
+  {
+   "text": "in",
+   "s": 4.2875,
+   "d": 0.0625
+  },
+  {
+   "text": "the",
+   "s": 4.3625,
+   "d": 0.05
+  },
+  {
+   "text": "comments",
+   "s": 4.425,
+   "d": 0.675
+  }
+ ]
+}

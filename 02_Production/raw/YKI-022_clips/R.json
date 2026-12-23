@@ -1,0 +1,84 @@
+{
+ "meta": {
+  "text": "Quiz: what do you buy before the train ride? Answer in Finnish in the comments!",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "Quiz",
+   "s": 0.0875,
+   "d": 0.4875
+  },
+  {
+   "text": "what",
+   "s": 1.1625,
+   "d": 0.125
+  },
+  {
+   "text": "do",
+   "s": 1.2875,
+   "d": 0.0375
+  },
+  {
+   "text": "you",
+   "s": 1.325,
+   "d": 0.075
+  },
+  {
+   "text": "buy",
+   "s": 1.4125,
+   "d": 0.2125
+  },
+  {
+   "text": "before",
+   "s": 1.6375,
+   "d": 0.2875
+  },
+  {
+   "text": "the",
+   "s": 1.9375,
+   "d": 0.075
+  },
+  {
+   "text": "train",
+   "s": 2.025,
+   "d": 0.3125
+  },
+  {
+   "text": "ride",
+   "s": 2.35,
+   "d": 0.35
+  },
+  {
+   "text": "Answer",
+   "s": 3.075,
+   "d": 0.4125
+  },
+  {
+   "text": "in",
+   "s": 3.5,
+   "d": 0.1875
+  },
+  {
+   "text": "Finnish",
+   "s": 3.7,
+   "d": 0.4125
+  },
+  {
+   "text": "in",
+   "s": 4.125,
+   "d": 0.0625
+  },
+  {
+   "text": "the",
+   "s": 4.2,
+   "d": 0.075
+  },
+  {
+   "text": "comments",
+   "s": 4.2875,
+   "d": 0.6375
+  }
+ ]
+}

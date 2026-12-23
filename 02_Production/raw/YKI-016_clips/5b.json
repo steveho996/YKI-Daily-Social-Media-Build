@@ -1,0 +1,89 @@
+{
+ "meta": {
+  "text": "The official website has practice tests. They're only for practice, so you won't get a grade.",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "The",
+   "s": 0.075,
+   "d": 0.0625
+  },
+  {
+   "text": "official",
+   "s": 0.15,
+   "d": 0.425
+  },
+  {
+   "text": "website",
+   "s": 0.575,
+   "d": 0.5
+  },
+  {
+   "text": "has",
+   "s": 1.0875,
+   "d": 0.2375
+  },
+  {
+   "text": "practice",
+   "s": 1.3375,
+   "d": 0.3875
+  },
+  {
+   "text": "tests",
+   "s": 1.7375,
+   "d": 0.4875
+  },
+  {
+   "text": "They're",
+   "s": 2.625,
+   "d": 0.1625
+  },
+  {
+   "text": "only",
+   "s": 2.8,
+   "d": 0.25
+  },
+  {
+   "text": "for",
+   "s": 3.0625,
+   "d": 0.15
+  },
+  {
+   "text": "practice",
+   "s": 3.225,
+   "d": 0.5625
+  },
+  {
+   "text": "so",
+   "s": 3.8125,
+   "d": 0.1625
+  },
+  {
+   "text": "you",
+   "s": 3.9875,
+   "d": 0.1875
+  },
+  {
+   "text": "won't",
+   "s": 4.1875,
+   "d": 0.225
+  },
+  {
+   "text": "get",
+   "s": 4.4125,
+   "d": 0.1125
+  },
+  {
+   "text": "a",
+   "s": 4.525,
+   "d": 0.0375
+  },
+  {
+   "text": "grade",
+   "s": 4.5625,
+   "d": 0.4625
+  }
+ ]
+}

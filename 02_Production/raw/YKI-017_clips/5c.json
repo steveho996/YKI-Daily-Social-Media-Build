@@ -1,0 +1,34 @@
+{
+ "meta": {
+  "text": "My colleague is on holiday.",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "My",
+   "s": 0.075,
+   "d": 0.15
+  },
+  {
+   "text": "colleague",
+   "s": 0.2375,
+   "d": 0.5375
+  },
+  {
+   "text": "is",
+   "s": 0.85,
+   "d": 0.1125
+  },
+  {
+   "text": "on",
+   "s": 0.975,
+   "d": 0.125
+  },
+  {
+   "text": "holiday",
+   "s": 1.1,
+   "d": 0.55
+  }
+ ]
+}

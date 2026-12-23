@@ -1,0 +1,74 @@
+{
+ "meta": {
+  "text": "Here's the whole message. Change the day and time, and comment your version!",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "Here's",
+   "s": 0.125,
+   "d": 0.325
+  },
+  {
+   "text": "the",
+   "s": 0.45,
+   "d": 0.075
+  },
+  {
+   "text": "whole",
+   "s": 0.5375,
+   "d": 0.25
+  },
+  {
+   "text": "message",
+   "s": 0.8,
+   "d": 0.575
+  },
+  {
+   "text": "Change",
+   "s": 1.775,
+   "d": 0.3375
+  },
+  {
+   "text": "the",
+   "s": 2.125,
+   "d": 0.1
+  },
+  {
+   "text": "day",
+   "s": 2.2375,
+   "d": 0.325
+  },
+  {
+   "text": "and",
+   "s": 2.575,
+   "d": 0.125
+  },
+  {
+   "text": "time",
+   "s": 2.7,
+   "d": 0.45
+  },
+  {
+   "text": "and",
+   "s": 3.3875,
+   "d": 0.1875
+  },
+  {
+   "text": "comment",
+   "s": 3.5875,
+   "d": 0.4
+  },
+  {
+   "text": "your",
+   "s": 3.9875,
+   "d": 0.1
+  },
+  {
+   "text": "version",
+   "s": 4.1,
+   "d": 0.525
+  }
+ ]
+}

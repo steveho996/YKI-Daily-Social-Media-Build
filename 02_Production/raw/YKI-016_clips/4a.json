@@ -1,0 +1,54 @@
+{
+ "meta": {
+  "text": "Second: the tasks. They're similar to the paper test.",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "Second",
+   "s": 0.05,
+   "d": 0.525
+  },
+  {
+   "text": "the",
+   "s": 1.1125,
+   "d": 0.075
+  },
+  {
+   "text": "tasks",
+   "s": 1.1875,
+   "d": 0.6625
+  },
+  {
+   "text": "They're",
+   "s": 2.2375,
+   "d": 0.175
+  },
+  {
+   "text": "similar",
+   "s": 2.4125,
+   "d": 0.45
+  },
+  {
+   "text": "to",
+   "s": 2.875,
+   "d": 0.075
+  },
+  {
+   "text": "the",
+   "s": 2.95,
+   "d": 0.0875
+  },
+  {
+   "text": "paper",
+   "s": 3.05,
+   "d": 0.3
+  },
+  {
+   "text": "test",
+   "s": 3.35,
+   "d": 0.5375
+  }
+ ]
+}

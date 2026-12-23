@@ -1,0 +1,19 @@
+{
+ "meta": {
+  "text": "Terveisin Mika",
+  "voice": "fi-FI-NooraNeural",
+  "rate": "-15%"
+ },
+ "words": [
+  {
+   "text": "Terveisin",
+   "s": 0.108833,
+   "d": 0.691166
+  },
+  {
+   "text": "Mika",
+   "s": 0.814708,
+   "d": 0.485291
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "meta": {
+  "text": "Is the bike still for sale?",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "Is",
+   "s": 0.075,
+   "d": 0.1125
+  },
+  {
+   "text": "the",
+   "s": 0.2,
+   "d": 0.0875
+  },
+  {
+   "text": "bike",
+   "s": 0.3,
+   "d": 0.2375
+  },
+  {
+   "text": "still",
+   "s": 0.55,
+   "d": 0.2625
+  },
+  {
+   "text": "for",
+   "s": 0.825,
+   "d": 0.125
+  },
+  {
+   "text": "sale",
+   "s": 0.9625,
+   "d": 0.4625
+  }
+ ]
+}

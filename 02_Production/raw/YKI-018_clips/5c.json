@@ -1,0 +1,29 @@
+{
+ "meta": {
+  "text": "It helps me relax.",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "It",
+   "s": 0.0875,
+   "d": 0.0875
+  },
+  {
+   "text": "helps",
+   "s": 0.1875,
+   "d": 0.3625
+  },
+  {
+   "text": "me",
+   "s": 0.5625,
+   "d": 0.1125
+  },
+  {
+   "text": "relax",
+   "s": 0.6875,
+   "d": 0.7
+  }
+ ]
+}

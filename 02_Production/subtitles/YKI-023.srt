@@ -1,0 +1,78 @@
+1
+00:00:00,100 --> 00:00:03,100
+Counting things in Finnish?
+Don't forget this ending.
+
+2
+00:00:03,180 --> 00:00:04,575
+<font color="#FFD23F">kaksi auto.</font>
+
+3
+00:00:04,575 --> 00:00:06,268
+Not quite. After two,
+
+4
+00:00:06,268 --> 00:00:08,677
+three, four and so on,
+
+5
+00:00:08,677 --> 00:00:10,305
+the word needs an ending.
+
+6
+00:00:10,305 --> 00:00:12,690
+Two cars. Add A:
+
+7
+00:00:12,690 --> 00:00:14,320
+<font color="#FFD23F">kaksi autoa.</font>
+
+8
+00:00:14,320 --> 00:00:15,950
+<font color="#FFD23F">kaksi autoa.</font>
+
+9
+00:00:15,950 --> 00:00:18,130
+Same with books and euros:
+
+10
+00:00:18,130 --> 00:00:19,540
+<font color="#FFD23F">kolme kirjaa.</font>
+
+11
+00:00:19,540 --> 00:00:21,015
+<font color="#FFD23F">viisi euroa.</font>
+
+12
+00:00:21,015 --> 00:00:23,650
+But with one,
+there's no ending:
+
+13
+00:00:23,650 --> 00:00:25,000
+<font color="#FFD23F">yksi auto.</font>
+
+14
+00:00:25,000 --> 00:00:26,065
+One car.
+
+15
+00:00:26,065 --> 00:00:28,940
+Quiz time! House in Finnish is
+
+16
+00:00:28,940 --> 00:00:29,940
+<font color="#FFD23F">talo.</font>
+
+17
+00:00:29,940 --> 00:00:32,488
+So how do you say
+"four houses"?
+
+18
+00:00:32,488 --> 00:00:33,905
+Write it in the comments!
+
+19
+00:00:33,905 --> 00:00:36,205
+Follow for daily YKI prep.

@@ -1,0 +1,44 @@
+{
+ "meta": {
+  "text": "Hyvät asiakkaat! Myymälä suljetaan viidentoista minuutin kuluttua.",
+  "voice": "fi-FI-NooraNeural",
+  "rate": "-15%"
+ },
+ "words": [
+  {
+   "text": "Hyvät",
+   "s": 0.106625,
+   "d": 0.382333
+  },
+  {
+   "text": "asiakkaat",
+   "s": 0.5625,
+   "d": 0.91175
+  },
+  {
+   "text": "Myymälä",
+   "s": 2.571333,
+   "d": 0.485291
+  },
+  {
+   "text": "suljetaan",
+   "s": 3.056625,
+   "d": 0.691166
+  },
+  {
+   "text": "viidentoista",
+   "s": 3.7625,
+   "d": 0.823541
+  },
+  {
+   "text": "minuutin",
+   "s": 4.586041,
+   "d": 0.544125
+  },
+  {
+   "text": "kuluttua",
+   "s": 5.144833,
+   "d": 0.852958
+  }
+ ]
+}

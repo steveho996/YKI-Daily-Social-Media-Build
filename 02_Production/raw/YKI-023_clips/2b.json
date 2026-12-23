@@ -1,0 +1,79 @@
+{
+ "meta": {
+  "text": "Not quite. After two, three, four and so on, the word needs an ending.",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "Not",
+   "s": 0.075,
+   "d": 0.325
+  },
+  {
+   "text": "quite",
+   "s": 0.4125,
+   "d": 0.4375
+  },
+  {
+   "text": "After",
+   "s": 1.2375,
+   "d": 0.325
+  },
+  {
+   "text": "two",
+   "s": 1.5625,
+   "d": 0.3875
+  },
+  {
+   "text": "three",
+   "s": 1.9625,
+   "d": 0.4875
+  },
+  {
+   "text": "four",
+   "s": 2.725,
+   "d": 0.4625
+  },
+  {
+   "text": "and",
+   "s": 3.2625,
+   "d": 0.1625
+  },
+  {
+   "text": "so",
+   "s": 3.4375,
+   "d": 0.4
+  },
+  {
+   "text": "on",
+   "s": 3.85,
+   "d": 0.3375
+  },
+  {
+   "text": "the",
+   "s": 4.4125,
+   "d": 0.1125
+  },
+  {
+   "text": "word",
+   "s": 4.5375,
+   "d": 0.325
+  },
+  {
+   "text": "needs",
+   "s": 4.875,
+   "d": 0.2375
+  },
+  {
+   "text": "an",
+   "s": 5.125,
+   "d": 0.0875
+  },
+  {
+   "text": "ending",
+   "s": 5.225,
+   "d": 0.4625
+  }
+ ]
+}

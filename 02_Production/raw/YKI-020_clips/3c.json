@@ -1,0 +1,29 @@
+{
+ "meta": {
+  "text": "Minulla on synttärit lauantaina.",
+  "voice": "fi-FI-NooraNeural",
+  "rate": "-15%"
+ },
+ "words": [
+  {
+   "text": "Minulla",
+   "s": 0.106625,
+   "d": 0.470583
+  },
+  {
+   "text": "on",
+   "s": 0.636041,
+   "d": 0.16175
+  },
+  {
+   "text": "synttärit",
+   "s": 0.797791,
+   "d": 0.647041
+  },
+  {
+   "text": "lauantaina",
+   "s": 1.444833,
+   "d": 0.897041
+  }
+ ]
+}

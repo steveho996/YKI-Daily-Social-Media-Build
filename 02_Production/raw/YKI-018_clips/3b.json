@@ -1,0 +1,24 @@
+{
+ "meta": {
+  "text": "Vapaa-ajalla käyn uimassa.",
+  "voice": "fi-FI-NooraNeural",
+  "rate": "-15%"
+ },
+ "words": [
+  {
+   "text": "Vapaa-ajalla",
+   "s": 0.106625,
+   "d": 0.897041
+  },
+  {
+   "text": "käyn",
+   "s": 1.003666,
+   "d": 0.33825
+  },
+  {
+   "text": "uimassa",
+   "s": 1.40075,
+   "d": 0.705875
+  }
+ ]
+}

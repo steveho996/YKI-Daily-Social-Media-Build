@@ -1,0 +1,44 @@
+{
+ "meta": {
+  "text": "At the weekend, I visited my friend.",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "At",
+   "s": 0.0875,
+   "d": 0.1125
+  },
+  {
+   "text": "the",
+   "s": 0.2125,
+   "d": 0.0875
+  },
+  {
+   "text": "weekend",
+   "s": 0.3125,
+   "d": 0.5375
+  },
+  {
+   "text": "I",
+   "s": 0.8625,
+   "d": 0.1125
+  },
+  {
+   "text": "visited",
+   "s": 0.975,
+   "d": 0.4125
+  },
+  {
+   "text": "my",
+   "s": 1.4,
+   "d": 0.1625
+  },
+  {
+   "text": "friend",
+   "s": 1.5625,
+   "d": 0.525
+  }
+ ]
+}

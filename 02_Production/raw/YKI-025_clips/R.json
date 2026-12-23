@@ -1,0 +1,64 @@
+{
+ "meta": {
+  "text": "Here's the whole message. What would you buy? Comment your version!",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "Here's",
+   "s": 0.125,
+   "d": 0.3125
+  },
+  {
+   "text": "the",
+   "s": 0.45,
+   "d": 0.0625
+  },
+  {
+   "text": "whole",
+   "s": 0.5125,
+   "d": 0.25
+  },
+  {
+   "text": "message",
+   "s": 0.775,
+   "d": 0.6125
+  },
+  {
+   "text": "What",
+   "s": 1.75,
+   "d": 0.125
+  },
+  {
+   "text": "would",
+   "s": 1.8875,
+   "d": 0.125
+  },
+  {
+   "text": "you",
+   "s": 2.025,
+   "d": 0.1
+  },
+  {
+   "text": "buy",
+   "s": 2.1375,
+   "d": 0.425
+  },
+  {
+   "text": "Comment",
+   "s": 2.9625,
+   "d": 0.4375
+  },
+  {
+   "text": "your",
+   "s": 3.4125,
+   "d": 0.1375
+  },
+  {
+   "text": "version",
+   "s": 3.5625,
+   "d": 0.55
+  }
+ ]
+}

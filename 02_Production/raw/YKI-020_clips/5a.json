@@ -1,0 +1,39 @@
+{
+ "meta": {
+  "text": "Step three: ask for an answer.",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "Step",
+   "s": 0.1,
+   "d": 0.3375
+  },
+  {
+   "text": "three",
+   "s": 0.45,
+   "d": 0.3875
+  },
+  {
+   "text": "ask",
+   "s": 1.3625,
+   "d": 0.2625
+  },
+  {
+   "text": "for",
+   "s": 1.625,
+   "d": 0.1125
+  },
+  {
+   "text": "an",
+   "s": 1.75,
+   "d": 0.075
+  },
+  {
+   "text": "answer",
+   "s": 1.8375,
+   "d": 0.4625
+  }
+ ]
+}

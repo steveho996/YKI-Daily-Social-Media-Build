@@ -1,0 +1,29 @@
+{
+ "meta": {
+  "text": "And a train platform:",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "And",
+   "s": 0.05,
+   "d": 0.3875
+  },
+  {
+   "text": "a",
+   "s": 0.5375,
+   "d": 0.05
+  },
+  {
+   "text": "train",
+   "s": 0.5875,
+   "d": 0.4
+  },
+  {
+   "text": "platform",
+   "s": 1.0,
+   "d": 0.6875
+  }
+ ]
+}

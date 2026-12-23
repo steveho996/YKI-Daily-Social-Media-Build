@@ -1,0 +1,24 @@
+{
+ "meta": {
+  "text": "Reply by Friday!",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "Reply",
+   "s": 0.05,
+   "d": 0.4
+  },
+  {
+   "text": "by",
+   "s": 0.4625,
+   "d": 0.225
+  },
+  {
+   "text": "Friday",
+   "s": 0.7,
+   "d": 0.6125
+  }
+ ]
+}

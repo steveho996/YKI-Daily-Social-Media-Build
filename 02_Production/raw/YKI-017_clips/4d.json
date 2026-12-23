@@ -1,0 +1,14 @@
+{
+ "meta": {
+  "text": "sairausloma.",
+  "voice": "fi-FI-NooraNeural",
+  "rate": "-15%"
+ },
+ "words": [
+  {
+   "text": "sairausloma",
+   "s": 0.106625,
+   "d": 1.0
+  }
+ ]
+}

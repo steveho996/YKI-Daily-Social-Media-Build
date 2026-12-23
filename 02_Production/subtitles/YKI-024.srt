@@ -1,0 +1,67 @@
+1
+00:00:00,100 --> 00:00:03,100
+What did you do last
+weekend? Say it in Finnish.
+
+2
+00:00:03,230 --> 00:00:06,230
+Speaking practice,
+YKI style: last weekend.
+
+3
+00:00:06,440 --> 00:00:08,530
+Step one: where were you?
+
+4
+00:00:08,530 --> 00:00:11,420
+<font color="#FFD23F">Viikonloppuna kävin
+ystäväni luona.</font>
+
+5
+00:00:11,420 --> 00:00:13,680
+At the weekend,
+I visited my friend.
+
+6
+00:00:13,680 --> 00:00:15,785
+Step two: what did you do?
+
+7
+00:00:15,785 --> 00:00:18,730
+<font color="#FFD23F">Teimme ruokaa ja
+katsoimme elokuvan.</font>
+
+8
+00:00:18,730 --> 00:00:20,780
+We cooked and
+watched a film.
+
+9
+00:00:20,780 --> 00:00:22,875
+Step three: how was it?
+
+10
+00:00:22,875 --> 00:00:25,280
+<font color="#FFD23F">Meillä oli tosi hauskaa!</font>
+
+11
+00:00:25,280 --> 00:00:27,685
+<font color="#FFD23F">Meillä oli tosi hauskaa!</font>
+
+12
+00:00:27,685 --> 00:00:29,275
+We had a lot of fun!
+
+13
+00:00:29,275 --> 00:00:31,852
+Your turn: what did
+you do last weekend?
+
+14
+00:00:31,852 --> 00:00:34,300
+Answer in Finnish
+in the comments!
+
+15
+00:00:34,300 --> 00:00:36,600
+Follow for daily YKI prep.

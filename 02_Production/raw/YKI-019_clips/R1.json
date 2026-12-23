@@ -1,0 +1,39 @@
+{
+ "meta": {
+  "text": "Quiz time! School in Finnish is",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "Quiz",
+   "s": 0.075,
+   "d": 0.2875
+  },
+  {
+   "text": "time",
+   "s": 0.3625,
+   "d": 0.5125
+  },
+  {
+   "text": "School",
+   "s": 1.225,
+   "d": 0.425
+  },
+  {
+   "text": "in",
+   "s": 1.6625,
+   "d": 0.125
+  },
+  {
+   "text": "Finnish",
+   "s": 1.7875,
+   "d": 0.4125
+  },
+  {
+   "text": "is",
+   "s": 2.275,
+   "d": 0.4875
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "meta": {
+  "text": "Already there? Now use the other ending:",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "Already",
+   "s": 0.0875,
+   "d": 0.3
+  },
+  {
+   "text": "there",
+   "s": 0.4,
+   "d": 0.3375
+  },
+  {
+   "text": "Now",
+   "s": 1.1375,
+   "d": 0.3
+  },
+  {
+   "text": "use",
+   "s": 1.45,
+   "d": 0.2875
+  },
+  {
+   "text": "the",
+   "s": 1.75,
+   "d": 0.1125
+  },
+  {
+   "text": "other",
+   "s": 1.875,
+   "d": 0.2625
+  },
+  {
+   "text": "ending",
+   "s": 2.15,
+   "d": 0.5
+  }
+ ]
+}

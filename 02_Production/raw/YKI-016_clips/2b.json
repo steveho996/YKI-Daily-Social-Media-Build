@@ -1,0 +1,14 @@
+{
+ "meta": {
+  "text": "digitesti.",
+  "voice": "fi-FI-NooraNeural",
+  "rate": "-15%"
+ },
+ "words": [
+  {
+   "text": "digitesti",
+   "s": 0.106625,
+   "d": 0.83825
+  }
+ ]
+}

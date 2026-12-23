@@ -1,0 +1,49 @@
+{
+ "meta": {
+  "text": "Third: try the system before your test day.",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "Third",
+   "s": 0.1625,
+   "d": 0.45
+  },
+  {
+   "text": "try",
+   "s": 1.2125,
+   "d": 0.225
+  },
+  {
+   "text": "the",
+   "s": 1.45,
+   "d": 0.1
+  },
+  {
+   "text": "system",
+   "s": 1.5625,
+   "d": 0.4125
+  },
+  {
+   "text": "before",
+   "s": 1.975,
+   "d": 0.3
+  },
+  {
+   "text": "your",
+   "s": 2.2875,
+   "d": 0.0875
+  },
+  {
+   "text": "test",
+   "s": 2.375,
+   "d": 0.275
+  },
+  {
+   "text": "day",
+   "s": 2.6625,
+   "d": 0.3125
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "meta": {
+  "text": "And working hours:",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "And",
+   "s": 0.0875,
+   "d": 0.275
+  },
+  {
+   "text": "working",
+   "s": 0.45,
+   "d": 0.325
+  },
+  {
+   "text": "hours",
+   "s": 0.7875,
+   "d": 0.5375
+  }
+ ]
+}

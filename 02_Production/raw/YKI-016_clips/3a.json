@@ -1,0 +1,54 @@
+{
+ "meta": {
+  "text": "First: where? You still go to a test centre.",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "First",
+   "s": 0.175,
+   "d": 0.4125
+  },
+  {
+   "text": "where",
+   "s": 0.5875,
+   "d": 0.425
+  },
+  {
+   "text": "You",
+   "s": 1.3625,
+   "d": 0.1125
+  },
+  {
+   "text": "still",
+   "s": 1.4875,
+   "d": 0.2875
+  },
+  {
+   "text": "go",
+   "s": 1.7875,
+   "d": 0.225
+  },
+  {
+   "text": "to",
+   "s": 2.025,
+   "d": 0.1375
+  },
+  {
+   "text": "a",
+   "s": 2.1625,
+   "d": 0.075
+  },
+  {
+   "text": "test",
+   "s": 2.25,
+   "d": 0.3
+  },
+  {
+   "text": "centre",
+   "s": 2.55,
+   "d": 0.4875
+  }
+ ]
+}

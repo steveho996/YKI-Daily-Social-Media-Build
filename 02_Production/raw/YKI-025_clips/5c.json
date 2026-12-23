@@ -1,0 +1,44 @@
+{
+ "meta": {
+  "text": "Can I come and see it tomorrow?",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "Can",
+   "s": 0.075,
+   "d": 0.125
+  },
+  {
+   "text": "I",
+   "s": 0.2125,
+   "d": 0.1
+  },
+  {
+   "text": "come",
+   "s": 0.325,
+   "d": 0.2625
+  },
+  {
+   "text": "and",
+   "s": 0.5875,
+   "d": 0.0875
+  },
+  {
+   "text": "see",
+   "s": 0.6875,
+   "d": 0.1375
+  },
+  {
+   "text": "it",
+   "s": 0.8375,
+   "d": 0.075
+  },
+  {
+   "text": "tomorrow",
+   "s": 0.925,
+   "d": 0.5
+  }
+ ]
+}

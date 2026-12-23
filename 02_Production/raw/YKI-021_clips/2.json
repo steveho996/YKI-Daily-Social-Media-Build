@@ -1,0 +1,49 @@
+{
+ "meta": {
+  "text": "Yki-style listening practice. When does the shop close?",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "Yki-style",
+   "s": 0.0875,
+   "d": 0.7375
+  },
+  {
+   "text": "listening",
+   "s": 0.8375,
+   "d": 0.3875
+  },
+  {
+   "text": "practice",
+   "s": 1.2375,
+   "d": 0.675
+  },
+  {
+   "text": "When",
+   "s": 2.275,
+   "d": 0.15
+  },
+  {
+   "text": "does",
+   "s": 2.4375,
+   "d": 0.15
+  },
+  {
+   "text": "the",
+   "s": 2.6,
+   "d": 0.0875
+  },
+  {
+   "text": "shop",
+   "s": 2.7,
+   "d": 0.3625
+  },
+  {
+   "text": "close",
+   "s": 3.0625,
+   "d": 0.6125
+  }
+ ]
+}

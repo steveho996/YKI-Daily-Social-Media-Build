@@ -1689,6 +1689,242 @@ def s_call_doctor(sc, lt, cues):
     sc.put(health_sign(140), 660, 114)
 
 
+# ---------------------------------------------------------------- YKI-016–020 elements
+# computer (navy screen, light bars, slate stand) = the digital YKI test;  shop (mid-blue, awning) = kauppa
+@lru_cache(maxsize=4)
+def computer(w, bars=3):
+    S = SS
+    h = w * 0.78
+    im = layer(w * S, h * S)
+    d = ImageDraw.Draw(im)
+    d.rounded_rectangle([0, 0, w * S - 1, 0.76 * h * S], radius=0.06 * w * S, fill=PRIMARY)
+    d.rounded_rectangle([0.05 * w * S, 0.05 * w * S, 0.95 * w * S, 0.76 * h * S - 0.05 * w * S], radius=0.03 * w * S, fill=TINT)
+    for k, f in enumerate((0.55, 0.7, 0.4)[:bars]):
+        y = h * (0.18 + 0.15 * k)
+        d.rounded_rectangle([0.13 * w * S, y * S, (0.13 + f) * w * S, (y + 0.06 * h) * S], radius=6, fill=MID)
+    d.rectangle([0.43 * w * S, 0.75 * h * S, 0.57 * w * S, 0.92 * h * S], fill=SLATE)
+    d.rounded_rectangle([0.28 * w * S, 0.90 * h * S, 0.72 * w * S, h * S - 1], radius=0.03 * w * S, fill=SLATE)
+    return im
+
+
+@lru_cache(maxsize=4)
+def shop(w, h):
+    S = SS
+    im = layer(w * S, h * S)
+    d = ImageDraw.Draw(im)
+    d.rounded_rectangle([0.05 * w * S, 0.2 * h * S, 0.95 * w * S, h * S - 1], radius=6 * S, fill=TINT)
+    n = 6
+    for k in range(n):
+        x0, x1 = w * k / n, w * (k + 1) / n
+        d.rounded_rectangle([x0 * S, 0.06 * h * S, x1 * S, 0.40 * h * S], radius=0.05 * h * S, fill=PRIMARY if k % 2 == 0 else MID)
+    d.rectangle([0, 0.02 * h * S, w * S, 0.16 * h * S], fill=PRIMARY)
+    d.rectangle([0.14 * w * S, 0.50 * h * S, 0.50 * w * S, 0.82 * h * S], fill=ICE1)
+    d.rounded_rectangle([0.60 * w * S, 0.50 * h * S, 0.84 * w * S, h * S - 1], radius=4 * S, fill=MID)
+    return im
+
+
+def s_digital_test(sc, lt, cues):
+    """The YKI test on a computer: the learner and a computer."""
+    sc.put(learner("🙂", 140), 140, 140 + 2 * math.sin(BOB * lt))
+    sc.put(computer(260), 500, 116)
+
+
+def s_test_centre(sc, lt, cues):
+    """'You still go to a test centre': a building with the map pin (= this place) and a computer inside the test centre."""
+    sc.put(building(200, 200, floors=3, cols=3), 140, 116)
+    sc.put(pin(130), 330, 110)
+    sc.put(computer(230), 560, 112)
+
+
+def s_same_tasks(sc, lt, cues):
+    """'The tasks are similar to the paper test': the exam sheet, an arrow, the same rows on a computer."""
+    sc.put(exam_paper(150, 200, (1, 1, 1, 1)), 130, 116)
+    sc.put(arrow(120, 22, PRIMARY), 330, 112)
+    sc.put(computer(250), 570, 114)
+
+
+def s_work_hours(sc, lt, cues):
+    """'työaika' (working hours): the clock without digits."""
+    sc.put(clock(102, 0), 150, 110)
+
+
+def s_workplace(sc, lt, cues):
+    """'työpaikka' (workplace): a building with the map pin (= this place)."""
+    sc.put(building(230, 206, floors=3, cols=4), 190, 116)
+    x = prog(lt, 0.35, 0.25)
+    sc.put(pin(150), 460, 116, scale=popc(x), alpha=min(1.0, 3 * x))
+
+
+def s_salary(sc, lt, cues):
+    """'palkka' (salary): banknotes 💶."""
+    sc.put(emoji_img("💶", 180), 160, 105 + 2 * math.sin(BOB * lt))
+
+
+def s_colleagues(sc, lt, cues):
+    """'työkaveri' (colleague): the learner and the second person, both 🙂, side by side with a computer between them."""
+    b = 2 * math.sin(BOB * lt)
+    sc.put(learner("🙂", 116), 110, 116 + b)
+    sc.put(second_person("🙂", 116), 590, 116 - b)
+    sc.put(computer(210), 350, 112)
+
+
+def s_holiday(sc, lt, cues):
+    """'loma' (holiday): the sun and the calm learner 😌."""
+    sc.put(sun(64, 10 * lt), 150, 108)
+    sc.put(learner("😌", 124), 440, 124 + 2 * math.sin(BOB * lt))
+
+
+def s_free_task(sc, lt, cues):
+    """The question about free time: the learner says it aloud; the spoken bubble holds a heart (= what I like)."""
+    sc.put(learner("🙂", 140), 150, 140 + 2 * math.sin(BOB * lt))
+    x = prog(lt, 0.3, 0.25)
+    sc.put(spoken_bubble(240, 150, "left"), 460, 112, scale=popc(x), alpha=min(1.0, 3 * x))
+    sc.put(warm_heart(96), 460, 98, scale=popc(x), alpha=min(1.0, 3 * x))
+
+
+def s_twice_week(sc, lt, cues):
+    """'kaksi kertaa viikossa' (twice a week): the calendar with two dots in one week, popping one by one."""
+    w, h, cx, cy = 390, 204, 220, 115
+    sc.put(calendar_page(w, h), cx + 5, cy + 5)
+    for k, c in enumerate((1, 3)):
+        x = prog(lt, cues.get("two", 0.6) + 0.3 * k, 0.25)
+        if x > 0: cal_dot(sc, w, h, cx, cy, 1, c, min(1.0, 3 * x), popc(x))
+
+
+def s_relax(sc, lt, cues):
+    """'rentoutumaan' (to relax): the calm learner 😌."""
+    sc.put(learner("😌", 150), 170, 150 + 3 * math.sin(BOB * lt))
+
+
+def s_go_shop(sc, lt, cues):
+    """'Menen kauppaan' (movement to): the learner, an arrow and the shop; the learner moves towards the shop once."""
+    e = eio(prog(lt, 0.4, 0.6))
+    sc.put(learner("🙂", 120), 110 + 50 * e, 122)
+    sc.put(arrow(120, 22, PRIMARY), 340, 112)
+    sc.put(shop(230, 200), 560, 114)
+
+
+def s_at_shop(sc, lt, cues):
+    """'Olen kaupassa' (location): the map pin is on the shop (= I am here); no arrow."""
+    sc.put(shop(230, 200), 180, 114)
+    x = prog(lt, 0.3, 0.25)
+    sc.put(pin(150), 420, 110, scale=popc(x), alpha=min(1.0, 3 * x))
+
+
+def s_party_task(sc, lt, cues):
+    """The task: a birthday party invitation (🎂) sent as a private message (phone)."""
+    sc.put(emoji_img("🎂", 170), 180, 116)
+    sc.put(phone(200), 440, 114)
+
+
+def s_six_clock(sc, lt, cues):
+    """'kello kuusi' (at six): the clock without digits, hands at six."""
+    sc.put(clock(102, 480), 150, 110)  # 10:00 + 480 min = 6:00
+
+
+# ---------------------------------------------------------------- YKI-021–025 elements
+@lru_cache(maxsize=4)
+def bus_stop(h):
+    """Bus stop: slate pole, mid-blue sign with a bus emoji."""
+    S, w = SS, h * 0.62
+    im = layer(w * S, h * S)
+    d = ImageDraw.Draw(im)
+    d.rectangle([(w / 2 - 4) * S, 0.4 * h * S, (w / 2 + 4) * S, h * S - 1], fill=SLATE)
+    d.rounded_rectangle([0, 0, w * S - 1, 0.62 * h * S], radius=0.08 * w * S, fill=MID)
+    d.rounded_rectangle([0.09 * w * S, 0.09 * w * S, 0.91 * w * S, 0.62 * h * S - 0.09 * w * S], radius=0.05 * w * S, fill=ICE1)
+    b = emoji_img("🚌", int(0.62 * w))
+    im.alpha_composite(b, (int(w * S / 2 - b.width / 2), int(0.31 * h * S - b.height / 2)))
+    return im
+
+
+def _pops(sc, ch, px, xs, cy, lt, t0=0.15, dt=0.25):
+    for k, x in enumerate(xs):
+        q = prog(lt, t0 + dt * k, 0.25)
+        if q > 0: sc.put(emoji_img(ch, px), x, cy, scale=popc(q), alpha=min(1.0, 3 * q))
+
+
+def s_shop_listen(sc, lt, cues):
+    """Listening in a shop: the loudspeaker sends sound waves to the learner; the shop behind the loudspeaker."""
+    sc.put(shop(200, 176), 116, 122)
+    sc.put(loudspeaker(120), 310, 118)
+    sound_arcs(sc, 390, 118, lt, direction=1, span=140, h=120)
+    sc.put(learner("🙂", 140), 660, 136 + 2 * math.sin(BOB * lt))
+
+
+def s_shop_closes(sc, lt, cues):
+    """'suljetaan' (closes): the shop."""
+    sc.put(shop(240, 206), 150, 114)
+
+
+def s_quarter(sc, lt, cues):
+    """'viidentoista minuutin' (fifteen minutes): the clock without digits; fifteen minutes are shaded."""
+    sc.put(clock(102, 0, 15 * eio(prog(lt, 0.4, 0.6))), 150, 110)
+
+
+def s_stop_sign(sc, lt, cues):
+    """'pysäkki' (stop): a bus-stop sign."""
+    sc.put(bus_stop(210), 120, 114)
+
+
+def s_platform(sc, lt, cues):
+    """'laituri' (platform): the train on its rail and the learner waiting beside it."""
+    rails(sc, 190, 720, 196)
+    sc.put(train(390, 146), 480, 116)
+    sc.put(learner("🙂", 116), 100, 122 + 2 * math.sin(BOB * lt))
+
+
+def s_ticket(sc, lt, cues):
+    """'lippu' (ticket): 🎫."""
+    sc.put(emoji_img("🎫", 170), 150, 106 + 2 * math.sin(BOB * lt))
+
+
+def s_two_cars(sc, lt, cues):
+    """'kaksi autoa' (two cars): two cars 🚗 pop one by one, so the number is seen."""
+    _pops(sc, "🚗", 170, (140, 380), 110, lt)
+
+
+def s_books_euros(sc, lt, cues):
+    """'kolme kirjaa' … 'viisi euroa': three books 📘, then a banknote 💶 on 'euroa'."""
+    _pops(sc, "📘", 130, (90, 235, 380), 108, lt, dt=0.15)
+    x = prog(lt, cues.get("euro", 1.5), 0.25)
+    if x > 0: sc.put(emoji_img("💶", 150), 590, 108, scale=popc(x), alpha=min(1.0, 3 * x))
+
+
+def s_one_car(sc, lt, cues):
+    """'yksi auto' (one car): one car 🚗."""
+    sc.put(emoji_img("🚗", 180), 150, 106)
+
+
+def s_weekend_task(sc, lt, cues):
+    """The question about last weekend: the learner and the calendar with two dots at the end of one week (Saturday and Sunday)."""
+    sc.put(learner("🙂", 140), 130, 140 + 2 * math.sin(BOB * lt))
+    w, h, cx, cy = 390, 204, 480, 118
+    sc.put(calendar_page(w, h), cx + 5, cy + 5)
+    for k, c in enumerate((5, 6)):
+        x = prog(lt, 0.4 + 0.2 * k, 0.25)
+        if x > 0: cal_dot(sc, w, h, cx, cy, 1, c, min(1.0, 3 * x), popc(x))
+
+
+def s_cook_film(sc, lt, cues):
+    """'teimme ruokaa ja katsoimme elokuvan': a pan of food 🍲, then a film clapper 🎬 on 'elokuvan'."""
+    sc.put(emoji_img("🍲", 160), 150, 108)
+    x = prog(lt, cues.get("film", 1.5), 0.25)
+    if x > 0: sc.put(emoji_img("🎬", 150), 430, 108, scale=popc(x), alpha=min(1.0, 3 * x))
+
+
+def s_fun(sc, lt, cues):
+    """'Meillä oli tosi hauskaa' (we had fun): the learner and a friend, both 😄."""
+    b = 2 * math.sin(BOB * lt)
+    sc.put(learner("😄", 130), 130, 130 + b)
+    sc.put(second_person("😄", 130), 400, 130 - b)
+
+
+def s_bike_ad(sc, lt, cues):
+    """The task: ask about a used bike: the bike 🚲 and a phone with the message."""
+    sc.put(emoji_img("🚲", 190), 170, 116)
+    sc.put(phone(200), 450, 114)
+
+
 SCENES = {
     "hook_shiver": s_hook_shiver, "frozen_person": s_frozen_person, "heart_touch": s_heart_touch,
     "feel_cold": s_feel_cold, "at_me": s_at_me, "hot": s_hot, "hungry": s_hungry,
@@ -1708,6 +1944,10 @@ SCENES = {
     "broken_jacket": s_broken_jacket, "shop_talk": s_shop_talk, "swap_jacket": s_swap_jacket, "station_listen": s_station_listen, "late_clock": s_late_clock, "train_leaves": s_train_leaves, "train_track": s_train_track, "coffee_some": s_coffee_some, "water_bread": s_water_bread, "whole_coffee": s_whole_coffee, "cold_radiator": s_cold_radiator, "email_task": s_email_task, "fix_radiator": s_fix_radiator, "city_opinion": s_city_opinion, "city_like": s_city_like, "city_noise": s_city_noise,
     # YKI-011 – YKI-015
     "fever": s_fever, "health_centre": s_health_centre, "booking": s_booking, "prescription": s_prescription, "pharmacy": s_pharmacy, "like_coffee": s_like_coffee, "music_finland": s_music_finland, "class_message": s_class_message, "doctor_reason": s_doctor_reason, "phone_listen": s_phone_listen, "moved": s_moved, "thursday": s_thursday, "nine_clock": s_nine_clock, "call_doctor": s_call_doctor,
+    # YKI-016 – YKI-020
+    "digital_test": s_digital_test, "test_centre": s_test_centre, "same_tasks": s_same_tasks, "work_hours": s_work_hours, "workplace": s_workplace, "salary": s_salary, "colleagues": s_colleagues, "holiday": s_holiday, "free_task": s_free_task, "twice_week": s_twice_week, "relax": s_relax, "go_shop": s_go_shop, "at_shop": s_at_shop, "party_task": s_party_task, "six_clock": s_six_clock,
+    # YKI-021 – YKI-025
+    "shop_listen": s_shop_listen, "shop_closes": s_shop_closes, "quarter": s_quarter, "stop_sign": s_stop_sign, "platform": s_platform, "ticket": s_ticket, "two_cars": s_two_cars, "books_euros": s_books_euros, "one_car": s_one_car, "weekend_task": s_weekend_task, "cook_film": s_cook_film, "fun": s_fun, "bike_ad": s_bike_ad,
 }
 
 

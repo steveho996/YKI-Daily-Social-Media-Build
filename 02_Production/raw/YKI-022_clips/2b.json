@@ -1,0 +1,14 @@
+{
+ "meta": {
+  "text": "pysäkki.",
+  "voice": "fi-FI-NooraNeural",
+  "rate": "-15%"
+ },
+ "words": [
+  {
+   "text": "pysäkki",
+   "s": 0.108833,
+   "d": 0.676458
+  }
+ ]
+}

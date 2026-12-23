@@ -1,0 +1,39 @@
+{
+ "meta": {
+  "text": "Quiz time! House in Finnish is",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "Quiz",
+   "s": 0.0625,
+   "d": 0.2875
+  },
+  {
+   "text": "time",
+   "s": 0.35,
+   "d": 0.4875
+  },
+  {
+   "text": "House",
+   "s": 1.1875,
+   "d": 0.425
+  },
+  {
+   "text": "in",
+   "s": 1.625,
+   "d": 0.125
+  },
+  {
+   "text": "Finnish",
+   "s": 1.7625,
+   "d": 0.4625
+  },
+  {
+   "text": "is",
+   "s": 2.3,
+   "d": 0.375
+  }
+ ]
+}

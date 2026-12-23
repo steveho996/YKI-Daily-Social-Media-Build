@@ -1,0 +1,19 @@
+{
+ "meta": {
+  "text": "kolme kirjaa.",
+  "voice": "fi-FI-NooraNeural",
+  "rate": "-15%"
+ },
+ "words": [
+  {
+   "text": "kolme",
+   "s": 0.108833,
+   "d": 0.367625
+  },
+  {
+   "text": "kirjaa",
+   "s": 0.476458,
+   "d": 0.647041
+  }
+ ]
+}

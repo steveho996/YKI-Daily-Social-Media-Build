@@ -1,0 +1,54 @@
+{
+ "meta": {
+  "text": "Travel words for Yki practice. First, a bus stop:",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "Travel",
+   "s": 0.0875,
+   "d": 0.3875
+  },
+  {
+   "text": "words",
+   "s": 0.4875,
+   "d": 0.3875
+  },
+  {
+   "text": "for",
+   "s": 0.8875,
+   "d": 0.1875
+  },
+  {
+   "text": "Yki",
+   "s": 1.1375,
+   "d": 0.2625
+  },
+  {
+   "text": "practice",
+   "s": 1.4125,
+   "d": 0.675
+  },
+  {
+   "text": "First",
+   "s": 2.5875,
+   "d": 0.4
+  },
+  {
+   "text": "a",
+   "s": 3.2,
+   "d": 0.075
+  },
+  {
+   "text": "bus",
+   "s": 3.275,
+   "d": 0.275
+  },
+  {
+   "text": "stop",
+   "s": 3.5625,
+   "d": 0.475
+  }
+ ]
+}

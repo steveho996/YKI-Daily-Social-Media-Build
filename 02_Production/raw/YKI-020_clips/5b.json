@@ -1,0 +1,24 @@
+{
+ "meta": {
+  "text": "Vastaa perjantaihin mennessä!",
+  "voice": "fi-FI-NooraNeural",
+  "rate": "-15%"
+ },
+ "words": [
+  {
+   "text": "Vastaa",
+   "s": 0.106625,
+   "d": 0.455875
+  },
+  {
+   "text": "perjantaihin",
+   "s": 0.591916,
+   "d": 0.882333
+  },
+  {
+   "text": "mennessä",
+   "s": 1.488958,
+   "d": 0.779416
+  }
+ ]
+}
