@@ -1,0 +1,84 @@
+{
+ "meta": {
+  "text": "Your turn: what's the problem? Tell the doctor in one Finnish sentence in the comments!",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "Your",
+   "s": 0.0625,
+   "d": 0.1375
+  },
+  {
+   "text": "turn",
+   "s": 0.2125,
+   "d": 0.3625
+  },
+  {
+   "text": "what's",
+   "s": 1.1375,
+   "d": 0.2
+  },
+  {
+   "text": "the",
+   "s": 1.35,
+   "d": 0.1
+  },
+  {
+   "text": "problem",
+   "s": 1.4625,
+   "d": 0.6
+  },
+  {
+   "text": "Tell",
+   "s": 2.45,
+   "d": 0.1875
+  },
+  {
+   "text": "the",
+   "s": 2.65,
+   "d": 0.075
+  },
+  {
+   "text": "doctor",
+   "s": 2.7375,
+   "d": 0.4625
+  },
+  {
+   "text": "in",
+   "s": 3.2125,
+   "d": 0.25
+  },
+  {
+   "text": "one",
+   "s": 3.475,
+   "d": 0.2875
+  },
+  {
+   "text": "Finnish",
+   "s": 3.775,
+   "d": 0.325
+  },
+  {
+   "text": "sentence",
+   "s": 4.1125,
+   "d": 0.4625
+  },
+  {
+   "text": "in",
+   "s": 4.5875,
+   "d": 0.1125
+  },
+  {
+   "text": "the",
+   "s": 4.7125,
+   "d": 0.05
+  },
+  {
+   "text": "comments",
+   "s": 4.7625,
+   "d": 0.6125
+  }
+ ]
+}

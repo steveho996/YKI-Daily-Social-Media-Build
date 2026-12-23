@@ -1,0 +1,54 @@
+{
+ "meta": {
+  "text": "Not quite. After \"I drink\", coffee needs an ending.",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "Not",
+   "s": 0.0625,
+   "d": 0.3
+  },
+  {
+   "text": "quite",
+   "s": 0.375,
+   "d": 0.5
+  },
+  {
+   "text": "After",
+   "s": 1.25,
+   "d": 0.475
+  },
+  {
+   "text": "I",
+   "s": 1.7375,
+   "d": 0.1375
+  },
+  {
+   "text": "drink",
+   "s": 1.8875,
+   "d": 0.425
+  },
+  {
+   "text": "coffee",
+   "s": 2.5875,
+   "d": 0.45
+  },
+  {
+   "text": "needs",
+   "s": 3.05,
+   "d": 0.2375
+  },
+  {
+   "text": "an",
+   "s": 3.3,
+   "d": 0.1125
+  },
+  {
+   "text": "ending",
+   "s": 3.425,
+   "d": 0.475
+  }
+ ]
+}

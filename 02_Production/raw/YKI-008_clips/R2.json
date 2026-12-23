@@ -1,0 +1,14 @@
+{
+ "meta": {
+  "text": "maito.",
+  "voice": "fi-FI-NooraNeural",
+  "rate": "-15%"
+ },
+ "words": [
+  {
+   "text": "maito",
+   "s": 0.106625,
+   "d": 0.544125
+  }
+ ]
+}

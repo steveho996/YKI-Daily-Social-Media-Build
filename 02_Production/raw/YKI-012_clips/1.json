@@ -1,0 +1,54 @@
+{
+ "meta": {
+  "text": "Saying \"I like coffee\" in Finnish? Watch the ending.",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "Saying",
+   "s": 0.1,
+   "d": 0.5
+  },
+  {
+   "text": "I",
+   "s": 0.775,
+   "d": 0.1125
+  },
+  {
+   "text": "like",
+   "s": 0.8875,
+   "d": 0.2625
+  },
+  {
+   "text": "coffee",
+   "s": 1.1625,
+   "d": 0.4375
+  },
+  {
+   "text": "in",
+   "s": 1.625,
+   "d": 0.1125
+  },
+  {
+   "text": "Finnish",
+   "s": 1.75,
+   "d": 0.5375
+  },
+  {
+   "text": "Watch",
+   "s": 2.6625,
+   "d": 0.3
+  },
+  {
+   "text": "the",
+   "s": 2.975,
+   "d": 0.05
+  },
+  {
+   "text": "ending",
+   "s": 3.0375,
+   "d": 0.55
+  }
+ ]
+}

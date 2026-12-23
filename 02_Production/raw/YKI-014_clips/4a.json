@@ -1,0 +1,29 @@
+{
+ "meta": {
+  "text": "Three key words. Moved:",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "Three",
+   "s": 0.125,
+   "d": 0.3375
+  },
+  {
+   "text": "key",
+   "s": 0.4625,
+   "d": 0.25
+  },
+  {
+   "text": "words",
+   "s": 0.725,
+   "d": 0.5125
+  },
+  {
+   "text": "Moved",
+   "s": 1.625,
+   "d": 0.475
+  }
+ ]
+}

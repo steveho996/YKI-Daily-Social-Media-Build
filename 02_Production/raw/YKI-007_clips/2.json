@@ -1,0 +1,49 @@
+{
+ "meta": {
+  "text": "Yki-style listening practice. How late, and which track?",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "Yki-style",
+   "s": 0.075,
+   "d": 0.7
+  },
+  {
+   "text": "listening",
+   "s": 0.7875,
+   "d": 0.3625
+  },
+  {
+   "text": "practice",
+   "s": 1.15,
+   "d": 0.6875
+  },
+  {
+   "text": "How",
+   "s": 2.25,
+   "d": 0.1875
+  },
+  {
+   "text": "late",
+   "s": 2.4375,
+   "d": 0.4
+  },
+  {
+   "text": "and",
+   "s": 3.225,
+   "d": 0.125
+  },
+  {
+   "text": "which",
+   "s": 3.3625,
+   "d": 0.25
+  },
+  {
+   "text": "track",
+   "s": 3.6125,
+   "d": 0.4625
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "meta": {
+  "text": "Leaves:",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "Leaves",
+   "s": 0.0625,
+   "d": 0.525
+  }
+ ]
+}

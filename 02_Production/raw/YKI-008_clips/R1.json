@@ -1,0 +1,39 @@
+{
+ "meta": {
+  "text": "Quiz time! Milk in Finnish is",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "Quiz",
+   "s": 0.075,
+   "d": 0.2875
+  },
+  {
+   "text": "time",
+   "s": 0.375,
+   "d": 0.4625
+  },
+  {
+   "text": "Milk",
+   "s": 1.1875,
+   "d": 0.35
+  },
+  {
+   "text": "in",
+   "s": 1.55,
+   "d": 0.1125
+  },
+  {
+   "text": "Finnish",
+   "s": 1.675,
+   "d": 0.4625
+  },
+  {
+   "text": "is",
+   "s": 2.2,
+   "d": 0.3875
+  }
+ ]
+}

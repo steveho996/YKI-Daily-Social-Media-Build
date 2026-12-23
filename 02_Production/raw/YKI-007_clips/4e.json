@@ -1,0 +1,19 @@
+{
+ "meta": {
+  "text": "From track:",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "From",
+   "s": 0.1375,
+   "d": 0.1375
+  },
+  {
+   "text": "track",
+   "s": 0.275,
+   "d": 0.5
+  }
+ ]
+}

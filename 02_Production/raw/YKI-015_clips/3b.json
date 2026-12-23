@@ -1,0 +1,34 @@
+{
+ "meta": {
+  "text": "Hei, haluaisin varata ajan lääkärille.",
+  "voice": "fi-FI-NooraNeural",
+  "rate": "-15%"
+ },
+ "words": [
+  {
+   "text": "Hei",
+   "s": 0.106625,
+   "d": 0.279416
+  },
+  {
+   "text": "haluaisin",
+   "s": 0.533083,
+   "d": 0.705875
+  },
+  {
+   "text": "varata",
+   "s": 1.253666,
+   "d": 0.485291
+  },
+  {
+   "text": "ajan",
+   "s": 1.768375,
+   "d": 0.352958
+  },
+  {
+   "text": "lääkärille",
+   "s": 2.121333,
+   "d": 0.808833
+  }
+ ]
+}

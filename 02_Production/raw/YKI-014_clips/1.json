@@ -1,0 +1,39 @@
+{
+ "meta": {
+  "text": "Can you understand this Finnish voicemail?",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "Can",
+   "s": 0.1,
+   "d": 0.125
+  },
+  {
+   "text": "you",
+   "s": 0.2375,
+   "d": 0.1125
+  },
+  {
+   "text": "understand",
+   "s": 0.3625,
+   "d": 0.4875
+  },
+  {
+   "text": "this",
+   "s": 0.8625,
+   "d": 0.175
+  },
+  {
+   "text": "Finnish",
+   "s": 1.05,
+   "d": 0.2875
+  },
+  {
+   "text": "voicemail",
+   "s": 1.35,
+   "d": 0.6
+  }
+ ]
+}

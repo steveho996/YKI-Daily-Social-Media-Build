@@ -1,0 +1,54 @@
+{
+ "meta": {
+  "text": "Scared of calling the doctor in Finnish? Say this.",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "Scared",
+   "s": 0.0875,
+   "d": 0.3875
+  },
+  {
+   "text": "of",
+   "s": 0.475,
+   "d": 0.0875
+  },
+  {
+   "text": "calling",
+   "s": 0.575,
+   "d": 0.3375
+  },
+  {
+   "text": "the",
+   "s": 0.9125,
+   "d": 0.075
+  },
+  {
+   "text": "doctor",
+   "s": 0.9875,
+   "d": 0.425
+  },
+  {
+   "text": "in",
+   "s": 1.4125,
+   "d": 0.1375
+  },
+  {
+   "text": "Finnish",
+   "s": 1.55,
+   "d": 0.5375
+  },
+  {
+   "text": "Say",
+   "s": 2.45,
+   "d": 0.325
+  },
+  {
+   "text": "this",
+   "s": 2.7875,
+   "d": 0.475
+  }
+ ]
+}

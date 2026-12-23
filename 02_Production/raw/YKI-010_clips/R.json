@@ -1,0 +1,64 @@
+{
+ "meta": {
+  "text": "City or countryside? Give your opinion in Finnish in the comments!",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "City",
+   "s": 0.075,
+   "d": 0.525
+  },
+  {
+   "text": "or",
+   "s": 0.6125,
+   "d": 0.275
+  },
+  {
+   "text": "countryside",
+   "s": 0.9,
+   "d": 0.7875
+  },
+  {
+   "text": "Give",
+   "s": 2.075,
+   "d": 0.1125
+  },
+  {
+   "text": "your",
+   "s": 2.1875,
+   "d": 0.0875
+  },
+  {
+   "text": "opinion",
+   "s": 2.2875,
+   "d": 0.475
+  },
+  {
+   "text": "in",
+   "s": 2.775,
+   "d": 0.15
+  },
+  {
+   "text": "Finnish",
+   "s": 2.925,
+   "d": 0.4125
+  },
+  {
+   "text": "in",
+   "s": 3.35,
+   "d": 0.05
+  },
+  {
+   "text": "the",
+   "s": 3.4,
+   "d": 0.0625
+  },
+  {
+   "text": "comments",
+   "s": 3.475,
+   "d": 0.5875
+  }
+ ]
+}

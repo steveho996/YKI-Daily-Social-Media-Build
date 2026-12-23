@@ -1,0 +1,29 @@
+{
+ "meta": {
+  "text": "Voisitteko lähettää huollon paikalle?",
+  "voice": "fi-FI-NooraNeural",
+  "rate": "-15%"
+ },
+ "words": [
+  {
+   "text": "Voisitteko",
+   "s": 0.106625,
+   "d": 0.720583
+  },
+  {
+   "text": "lähettää",
+   "s": 0.827208,
+   "d": 0.58825
+  },
+  {
+   "text": "huollon",
+   "s": 1.415458,
+   "d": 0.455875
+  },
+  {
+   "text": "paikalle",
+   "s": 1.90075,
+   "d": 0.676458
+  }
+ ]
+}

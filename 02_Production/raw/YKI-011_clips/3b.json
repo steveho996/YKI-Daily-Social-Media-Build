@@ -1,0 +1,14 @@
+{
+ "meta": {
+  "text": "terveyskeskus.",
+  "voice": "fi-FI-NooraNeural",
+  "rate": "-15%"
+ },
+ "words": [
+  {
+   "text": "terveyskeskus",
+   "s": 0.108833,
+   "d": 1.205875
+  }
+ ]
+}

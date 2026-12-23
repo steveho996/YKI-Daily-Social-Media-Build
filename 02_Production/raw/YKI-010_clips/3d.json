@@ -1,0 +1,29 @@
+{
+ "meta": {
+  "text": "To stress \"my\", say:",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "To",
+   "s": 0.0875,
+   "d": 0.0625
+  },
+  {
+   "text": "stress",
+   "s": 0.1625,
+   "d": 0.4375
+  },
+  {
+   "text": "my",
+   "s": 0.625,
+   "d": 0.275
+  },
+  {
+   "text": "say",
+   "s": 0.925,
+   "d": 0.4375
+  }
+ ]
+}

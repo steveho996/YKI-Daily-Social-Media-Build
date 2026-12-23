@@ -1,0 +1,67 @@
+# YKI-014 — Listening challenge: a voicemail from the dentist (LST). VO text = script.
+EPISODE = dict(
+    id="YKI-014", series="LST", slug="dentist-voicemail", tag="LISTENING CHALLENGE #2",
+    title="Listening challenge: a voicemail from the dentist",
+    script_date="2026-12-23", qa="r1",
+    rows=[
+        ("1", "en", "Can you understand this Finnish voicemail?"),
+        ("2", "en", "YKI-style listening practice. When is your new appointment?"),
+        ("3", "fi", "Hei! Hammaslääkäriaikasi on siirretty. Uusi aika on torstaina kello yhdeksän.", {"snap": True, "no_burn": True, "extra_gap": 0.8}),
+        ("4a", "en", "Three key words. Moved:"),
+        ("4b", "fi", "siirretty. … siirretty."),
+        ("4c", "en", "On Thursday:"),
+        ("4d", "fi", "torstaina. … torstaina."),
+        ("4e", "en", "Nine o'clock:"),
+        ("4f", "fi", "kello yhdeksän. … kello yhdeksän."),
+        ("5a", "en", "Now listen again."),
+        ("5b", "fi", "Hei! Hammaslääkäriaikasi on siirretty. Uusi aika on torstaina kello yhdeksän.", {"snap": True, "keep": ["Uusi aika on"]}),
+        ("5c", "en", "It's C: your dentist appointment has moved to Thursday at nine."),
+        ("R", "en", "Did you get it the first time? Tell me in the comments!"),
+        ("C", "en", "Follow for daily YKI prep."),
+    ],
+    hook=dict(row="1", lines=["Understand this", "Finnish voicemail?"]),
+    cards=[
+        dict(id="Q", until="4a", visual="question card with three options; stays up during the first listen; no Finnish text and no subtitle", lines=[
+            dict(s="h", t="Your new appointment?", at="2"),
+            dict(s="q", t="A  Tuesday at 9", at="2+When"),
+            dict(s="q", t="B  Thursday at 8", at="2+When"),
+            dict(s="q", t="C  Thursday at 9", at="2+When"),
+        ]),
+        dict(id="K1", until="4c", visual="key word 1", lines=[
+            dict(s="h", t="1️⃣ KEY WORD", at="4a"),
+            dict(s="fi", t="siirretty", at="4b", sfx="pop"),
+            dict(s="en", t="moved (to a new time)", at="4b"),
+        ]),
+        dict(id="K2", until="4e", visual="key word 2", lines=[
+            dict(s="h", t="2️⃣ KEY WORD", at="4c"),
+            dict(s="fi", t="torstaina", at="4d", sfx="pop"),
+            dict(s="en", t="on Thursday", at="4d"),
+        ]),
+        dict(id="K3", until="5a", visual="key word 3", lines=[
+            dict(s="h", t="3️⃣ KEY WORDS", at="4e"),
+            dict(s="fi", t="kello yhdeksän", at="4f", sfx="pop"),
+            dict(s="en", t="at nine o'clock", at="4f"),
+        ]),
+        dict(id="L2", until="R", pad_y=20, gap=9, visual="second listen with text; EN and answer added at 5c", lines=[
+            dict(s="h", t="Listen again 🎧", at="5a"),
+            dict(s="fi", t="Hei! Hammaslääkäriaikasi", at="5b", sfx="pop"),
+            dict(s="fi", t="on siirretty.", at="5b"),
+            dict(s="fi", t="Uusi aika on torstaina", at="5b+Uusi"),
+            dict(s="fi", t="kello yhdeksän.", at="5b+Uusi"),
+            dict(s="en", t="Your dentist appointment has", at="5c"),
+            dict(s="en", t="moved to Thursday at 9.", at="5c"),
+            dict(s="q", t="✅ Answer: C", at="5c", sfx="ding"),
+        ]),
+        dict(id="RC", until="C", pulse=True, visual="recap card", lines=[
+            dict(s="q", t="Did you get it first time? 🤔", at="R"),
+            dict(s="cp", t="Comment below 👇", at="R"),
+        ]),
+    ],
+    groups=[["Q"], ["K1"], ["K2"], ["K3"], ["L2"], ["RC"]],
+    illustrations=[
+        dict(id="A", scene="phone_listen", under="Q", size=(780, 290), at="3", until="4a"),
+        dict(id="B1", scene="moved", under="K1", size=(450, 240), at="4b", until="4c"),
+        dict(id="B2", scene="thursday", under="K2", size=(450, 240), at="4d", until="4e"),
+        dict(id="B3", scene="nine_clock", under="K3", size=(300, 230), at="4f", until="5a"),
+    ],
+)

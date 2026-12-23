@@ -1,0 +1,14 @@
+{
+ "meta": {
+  "text": "apteekki.",
+  "voice": "fi-FI-NooraNeural",
+  "rate": "-15%"
+ },
+ "words": [
+  {
+   "text": "apteekki",
+   "s": 0.106625,
+   "d": 0.823541
+  }
+ ]
+}

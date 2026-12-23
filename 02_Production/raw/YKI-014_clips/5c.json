@@ -1,0 +1,64 @@
+{
+ "meta": {
+  "text": "It's C: your dentist appointment has moved to Thursday at nine.",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "It's",
+   "s": 0.1,
+   "d": 0.1625
+  },
+  {
+   "text": "C",
+   "s": 0.2625,
+   "d": 0.3375
+  },
+  {
+   "text": "your",
+   "s": 1.1875,
+   "d": 0.125
+  },
+  {
+   "text": "dentist",
+   "s": 1.325,
+   "d": 0.3875
+  },
+  {
+   "text": "appointment",
+   "s": 1.725,
+   "d": 0.4
+  },
+  {
+   "text": "has",
+   "s": 2.1375,
+   "d": 0.2
+  },
+  {
+   "text": "moved",
+   "s": 2.3375,
+   "d": 0.3875
+  },
+  {
+   "text": "to",
+   "s": 2.7375,
+   "d": 0.0625
+  },
+  {
+   "text": "Thursday",
+   "s": 2.8125,
+   "d": 0.6
+  },
+  {
+   "text": "at",
+   "s": 3.425,
+   "d": 0.175
+  },
+  {
+   "text": "nine",
+   "s": 3.6,
+   "d": 0.45
+  }
+ ]
+}

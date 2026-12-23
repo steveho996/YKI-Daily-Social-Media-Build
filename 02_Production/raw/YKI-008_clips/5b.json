@@ -1,0 +1,19 @@
+{
+ "meta": {
+  "text": "Juon kahvin.",
+  "voice": "fi-FI-NooraNeural",
+  "rate": "-15%"
+ },
+ "words": [
+  {
+   "text": "Juon",
+   "s": 0.106625,
+   "d": 0.294125
+  },
+  {
+   "text": "kahvin",
+   "s": 0.430166,
+   "d": 0.676458
+  }
+ ]
+}

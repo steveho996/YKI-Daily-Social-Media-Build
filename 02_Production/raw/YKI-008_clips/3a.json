@@ -1,0 +1,54 @@
+{
+ "meta": {
+  "text": "Some coffee, no exact amount? Add the letter A:",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "Some",
+   "s": 0.0875,
+   "d": 0.2125
+  },
+  {
+   "text": "coffee",
+   "s": 0.3125,
+   "d": 0.4375
+  },
+  {
+   "text": "no",
+   "s": 0.775,
+   "d": 0.2125
+  },
+  {
+   "text": "exact",
+   "s": 1.0,
+   "d": 0.3375
+  },
+  {
+   "text": "amount",
+   "s": 1.3375,
+   "d": 0.3625
+  },
+  {
+   "text": "Add",
+   "s": 2.1,
+   "d": 0.25
+  },
+  {
+   "text": "the",
+   "s": 2.3625,
+   "d": 0.075
+  },
+  {
+   "text": "letter",
+   "s": 2.45,
+   "d": 0.325
+  },
+  {
+   "text": "A",
+   "s": 3.0875,
+   "d": 0.2375
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "meta": {
+  "text": "Stuck on opinion questions? Start with this Finnish word.",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "Stuck",
+   "s": 0.0875,
+   "d": 0.325
+  },
+  {
+   "text": "on",
+   "s": 0.425,
+   "d": 0.1125
+  },
+  {
+   "text": "opinion",
+   "s": 0.5375,
+   "d": 0.375
+  },
+  {
+   "text": "questions",
+   "s": 0.925,
+   "d": 0.6625
+  },
+  {
+   "text": "Start",
+   "s": 1.9625,
+   "d": 0.325
+  },
+  {
+   "text": "with",
+   "s": 2.3,
+   "d": 0.125
+  },
+  {
+   "text": "this",
+   "s": 2.425,
+   "d": 0.25
+  },
+  {
+   "text": "Finnish",
+   "s": 2.6875,
+   "d": 0.3
+  },
+  {
+   "text": "word",
+   "s": 3.0,
+   "d": 0.4
+  }
+ ]
+}

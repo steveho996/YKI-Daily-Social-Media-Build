@@ -1,0 +1,44 @@
+{
+ "meta": {
+  "text": "Bought something broken? Complain politely in Finnish.",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "Bought",
+   "s": 0.0875,
+   "d": 0.2
+  },
+  {
+   "text": "something",
+   "s": 0.3,
+   "d": 0.325
+  },
+  {
+   "text": "broken",
+   "s": 0.625,
+   "d": 0.45
+  },
+  {
+   "text": "Complain",
+   "s": 1.4375,
+   "d": 0.5
+  },
+  {
+   "text": "politely",
+   "s": 1.95,
+   "d": 0.6125
+  },
+  {
+   "text": "in",
+   "s": 2.575,
+   "d": 0.15
+  },
+  {
+   "text": "Finnish",
+   "s": 2.7375,
+   "d": 0.5625
+  }
+ ]
+}

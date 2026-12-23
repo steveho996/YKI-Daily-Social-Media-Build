@@ -1,0 +1,39 @@
+{
+ "meta": {
+  "text": "Step three: ask for the homework.",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "Step",
+   "s": 0.0875,
+   "d": 0.3375
+  },
+  {
+   "text": "three",
+   "s": 0.4375,
+   "d": 0.425
+  },
+  {
+   "text": "ask",
+   "s": 1.3625,
+   "d": 0.2875
+  },
+  {
+   "text": "for",
+   "s": 1.65,
+   "d": 0.0875
+  },
+  {
+   "text": "the",
+   "s": 1.75,
+   "d": 0.05
+  },
+  {
+   "text": "homework",
+   "s": 1.8125,
+   "d": 0.6
+  }
+ ]
+}

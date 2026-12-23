@@ -1,0 +1,19 @@
+{
+ "meta": {
+  "text": "On Thursday:",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "On",
+   "s": 0.075,
+   "d": 0.2
+  },
+  {
+   "text": "Thursday",
+   "s": 0.2875,
+   "d": 0.575
+  }
+ ]
+}

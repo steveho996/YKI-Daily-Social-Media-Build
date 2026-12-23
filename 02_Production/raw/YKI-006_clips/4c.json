@@ -1,0 +1,59 @@
+{
+ "meta": {
+  "text": "I bought this jacket yesterday, but the zip is broken.",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "I",
+   "s": 0.1,
+   "d": 0.175
+  },
+  {
+   "text": "bought",
+   "s": 0.2875,
+   "d": 0.3375
+  },
+  {
+   "text": "this",
+   "s": 0.6375,
+   "d": 0.175
+  },
+  {
+   "text": "jacket",
+   "s": 0.825,
+   "d": 0.3375
+  },
+  {
+   "text": "yesterday",
+   "s": 1.175,
+   "d": 0.5875
+  },
+  {
+   "text": "but",
+   "s": 2.125,
+   "d": 0.15
+  },
+  {
+   "text": "the",
+   "s": 2.2875,
+   "d": 0.1
+  },
+  {
+   "text": "zip",
+   "s": 2.4,
+   "d": 0.25
+  },
+  {
+   "text": "is",
+   "s": 2.6625,
+   "d": 0.1
+  },
+  {
+   "text": "broken",
+   "s": 2.775,
+   "d": 0.525
+  }
+ ]
+}

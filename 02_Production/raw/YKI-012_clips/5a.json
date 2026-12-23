@@ -1,0 +1,39 @@
+{
+ "meta": {
+  "text": "In everyday speech, you'll also hear:",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "In",
+   "s": 0.0875,
+   "d": 0.2
+  },
+  {
+   "text": "everyday",
+   "s": 0.3625,
+   "d": 0.4125
+  },
+  {
+   "text": "speech",
+   "s": 0.7875,
+   "d": 0.55
+  },
+  {
+   "text": "you'll",
+   "s": 1.55,
+   "d": 0.1375
+  },
+  {
+   "text": "also",
+   "s": 1.7,
+   "d": 0.3
+  },
+  {
+   "text": "hear",
+   "s": 2.0,
+   "d": 0.45
+  }
+ ]
+}

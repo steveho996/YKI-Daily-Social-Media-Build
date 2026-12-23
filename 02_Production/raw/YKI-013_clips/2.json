@@ -1,0 +1,49 @@
+{
+ "meta": {
+  "text": "Yki-style writing practice: a message to your teacher.",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "Yki-style",
+   "s": 0.075,
+   "d": 0.7375
+  },
+  {
+   "text": "writing",
+   "s": 0.825,
+   "d": 0.275
+  },
+  {
+   "text": "practice",
+   "s": 1.1125,
+   "d": 0.55
+  },
+  {
+   "text": "a",
+   "s": 2.175,
+   "d": 0.0375
+  },
+  {
+   "text": "message",
+   "s": 2.2125,
+   "d": 0.55
+  },
+  {
+   "text": "to",
+   "s": 2.775,
+   "d": 0.1
+  },
+  {
+   "text": "your",
+   "s": 2.8875,
+   "d": 0.1125
+  },
+  {
+   "text": "teacher",
+   "s": 3.0,
+   "d": 0.45
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "meta": {
+  "text": "Not quite. In Finnish, \"like\" needs a special ending.",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "Not",
+   "s": 0.0625,
+   "d": 0.2625
+  },
+  {
+   "text": "quite",
+   "s": 0.3375,
+   "d": 0.4625
+  },
+  {
+   "text": "In",
+   "s": 1.175,
+   "d": 0.1375
+  },
+  {
+   "text": "Finnish",
+   "s": 1.325,
+   "d": 0.6125
+  },
+  {
+   "text": "like",
+   "s": 2.325,
+   "d": 0.2875
+  },
+  {
+   "text": "needs",
+   "s": 2.7,
+   "d": 0.275
+  },
+  {
+   "text": "a",
+   "s": 2.9875,
+   "d": 0.0625
+  },
+  {
+   "text": "special",
+   "s": 3.0625,
+   "d": 0.575
+  },
+  {
+   "text": "ending",
+   "s": 3.7,
+   "d": 0.475
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "meta": {
+  "text": "But if you mean the whole coffee, say:",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "But",
+   "s": 0.0875,
+   "d": 0.15
+  },
+  {
+   "text": "if",
+   "s": 0.3375,
+   "d": 0.1
+  },
+  {
+   "text": "you",
+   "s": 0.4375,
+   "d": 0.0875
+  },
+  {
+   "text": "mean",
+   "s": 0.5375,
+   "d": 0.1875
+  },
+  {
+   "text": "the",
+   "s": 0.725,
+   "d": 0.0625
+  },
+  {
+   "text": "whole",
+   "s": 0.7875,
+   "d": 0.2
+  },
+  {
+   "text": "coffee",
+   "s": 1.0,
+   "d": 0.4125
+  },
+  {
+   "text": "say",
+   "s": 1.4375,
+   "d": 0.375
+  }
+ ]
+}

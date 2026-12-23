@@ -1,0 +1,29 @@
+{
+ "meta": {
+  "text": "Add S, T, A:",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "Add",
+   "s": 0.075,
+   "d": 0.225
+  },
+  {
+   "text": "S",
+   "s": 0.3125,
+   "d": 0.4
+  },
+  {
+   "text": "T",
+   "s": 1.1125,
+   "d": 0.3875
+  },
+  {
+   "text": "A",
+   "s": 2.0375,
+   "d": 0.2375
+  }
+ ]
+}

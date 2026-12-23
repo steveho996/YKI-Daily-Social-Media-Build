@@ -1,0 +1,44 @@
+{
+ "meta": {
+  "text": "I have a fever and a cough.",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "I",
+   "s": 0.075,
+   "d": 0.05
+  },
+  {
+   "text": "have",
+   "s": 0.125,
+   "d": 0.2125
+  },
+  {
+   "text": "a",
+   "s": 0.3375,
+   "d": 0.075
+  },
+  {
+   "text": "fever",
+   "s": 0.4125,
+   "d": 0.6125
+  },
+  {
+   "text": "and",
+   "s": 1.0375,
+   "d": 0.125
+  },
+  {
+   "text": "a",
+   "s": 1.1625,
+   "d": 0.05
+  },
+  {
+   "text": "cough",
+   "s": 1.2125,
+   "d": 0.4875
+  }
+ ]
+}

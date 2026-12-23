@@ -1,0 +1,59 @@
+{
+ "meta": {
+  "text": "Hei! Hammaslääkäriaikasi on siirretty. Uusi aika on torstaina kello yhdeksän.",
+  "voice": "fi-FI-NooraNeural",
+  "rate": "-15%"
+ },
+ "words": [
+  {
+   "text": "Hei",
+   "s": 0.106625,
+   "d": 0.279416
+  },
+  {
+   "text": "Hammaslääkäriaikasi",
+   "s": 1.60075,
+   "d": 1.485291
+  },
+  {
+   "text": "on",
+   "s": 3.144833,
+   "d": 0.176458
+  },
+  {
+   "text": "siirretty",
+   "s": 3.321333,
+   "d": 0.83825
+  },
+  {
+   "text": "Uusi",
+   "s": 5.220583,
+   "d": 0.352958
+  },
+  {
+   "text": "aika",
+   "s": 5.647041,
+   "d": 0.397041
+  },
+  {
+   "text": "on",
+   "s": 6.058833,
+   "d": 0.176458
+  },
+  {
+   "text": "torstaina",
+   "s": 6.235291,
+   "d": 0.66175
+  },
+  {
+   "text": "kello",
+   "s": 6.897041,
+   "d": 0.455875
+  },
+  {
+   "text": "yhdeksän",
+   "s": 7.41175,
+   "d": 0.823541
+  }
+ ]
+}

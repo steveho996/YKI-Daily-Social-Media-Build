@@ -1,0 +1,39 @@
+{
+ "meta": {
+  "text": "Quiz time! Chocolate in Finnish is",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "Quiz",
+   "s": 0.075,
+   "d": 0.2625
+  },
+  {
+   "text": "time",
+   "s": 0.35,
+   "d": 0.4875
+  },
+  {
+   "text": "Chocolate",
+   "s": 1.2375,
+   "d": 0.4625
+  },
+  {
+   "text": "in",
+   "s": 1.7125,
+   "d": 0.125
+  },
+  {
+   "text": "Finnish",
+   "s": 1.85,
+   "d": 0.475
+  },
+  {
+   "text": "is",
+   "s": 2.425,
+   "d": 0.45
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "meta": {
+  "text": "myöhässä.",
+  "voice": "fi-FI-NooraNeural",
+  "rate": "-15%"
+ },
+ "words": [
+  {
+   "text": "myöhässä",
+   "s": 0.106625,
+   "d": 0.808833
+  }
+ ]
+}

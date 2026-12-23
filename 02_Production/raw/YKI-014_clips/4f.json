@@ -1,0 +1,19 @@
+{
+ "meta": {
+  "text": "kello yhdeksän.",
+  "voice": "fi-FI-NooraNeural",
+  "rate": "-15%"
+ },
+ "words": [
+  {
+   "text": "kello",
+   "s": 0.108833,
+   "d": 0.382333
+  },
+  {
+   "text": "yhdeksän",
+   "s": 0.564708,
+   "d": 0.823541
+  }
+ ]
+}

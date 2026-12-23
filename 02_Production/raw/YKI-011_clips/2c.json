@@ -1,0 +1,24 @@
+{
+ "meta": {
+  "text": "And a cough:",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "And",
+   "s": 0.0875,
+   "d": 0.175
+  },
+  {
+   "text": "a",
+   "s": 0.275,
+   "d": 0.05
+  },
+  {
+   "text": "cough",
+   "s": 0.3375,
+   "d": 0.5375
+  }
+ ]
+}

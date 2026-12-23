@@ -1,0 +1,84 @@
+{
+ "meta": {
+  "text": "I like coffee. This ending often means \"from\", so think: I get joy from coffee.",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "I",
+   "s": 0.0875,
+   "d": 0.0625
+  },
+  {
+   "text": "like",
+   "s": 0.1625,
+   "d": 0.2375
+  },
+  {
+   "text": "coffee",
+   "s": 0.4125,
+   "d": 0.6375
+  },
+  {
+   "text": "This",
+   "s": 1.45,
+   "d": 0.2125
+  },
+  {
+   "text": "ending",
+   "s": 1.725,
+   "d": 0.3125
+  },
+  {
+   "text": "often",
+   "s": 2.05,
+   "d": 0.3
+  },
+  {
+   "text": "means",
+   "s": 2.35,
+   "d": 0.375
+  },
+  {
+   "text": "from",
+   "s": 2.7375,
+   "d": 0.35
+  },
+  {
+   "text": "so",
+   "s": 3.3625,
+   "d": 0.2875
+  },
+  {
+   "text": "think",
+   "s": 3.65,
+   "d": 0.425
+  },
+  {
+   "text": "I",
+   "s": 4.4875,
+   "d": 0.0875
+  },
+  {
+   "text": "get",
+   "s": 4.5875,
+   "d": 0.2
+  },
+  {
+   "text": "joy",
+   "s": 4.7875,
+   "d": 0.4
+  },
+  {
+   "text": "from",
+   "s": 5.2,
+   "d": 0.2125
+  },
+  {
+   "text": "coffee",
+   "s": 5.425,
+   "d": 0.5375
+  }
+ ]
+}

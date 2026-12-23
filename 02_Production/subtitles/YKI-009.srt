@@ -1,0 +1,82 @@
+1
+00:00:00,100 --> 00:00:01,628
+Heating broken? Email your
+
+2
+00:00:01,628 --> 00:00:03,500
+building manager in Finnish.
+
+3
+00:00:03,500 --> 00:00:06,500
+YKI-style writing practice:
+a formal complaint.
+
+4
+00:00:06,725 --> 00:00:09,595
+Step one: greet,
+then name the problem.
+
+5
+00:00:09,595 --> 00:00:11,310
+<font color="#FFD23F">Hyvä isännöitsijä!</font>
+
+6
+00:00:11,310 --> 00:00:12,610
+<font color="#FFD23F">Asuntoni patteri</font>
+
+7
+00:00:12,610 --> 00:00:14,670
+<font color="#FFD23F">on ollut rikki viikon.</font>
+
+8
+00:00:14,670 --> 00:00:17,670
+My flat's radiator has
+been broken for a week.
+
+9
+00:00:17,735 --> 00:00:20,055
+Step two: ask politely.
+
+10
+00:00:20,055 --> 00:00:23,030
+<font color="#FFD23F">Voisitteko lähettää
+huollon paikalle?</font>
+
+11
+00:00:23,030 --> 00:00:26,005
+<font color="#FFD23F">Voisitteko lähettää
+huollon paikalle?</font>
+
+12
+00:00:26,005 --> 00:00:27,407
+Could you send
+maintenance?
+
+13
+00:00:27,407 --> 00:00:29,205
+This is the formal "you".
+
+14
+00:00:29,205 --> 00:00:31,405
+Step three: close formally.
+
+15
+00:00:31,405 --> 00:00:33,465
+<font color="#FFD23F">Ystävällisin terveisin</font>
+
+16
+00:00:33,465 --> 00:00:34,835
+Kind regards.
+
+17
+00:00:34,835 --> 00:00:36,335
+Here's the whole email.
+
+18
+00:00:36,335 --> 00:00:39,335
+What's broken in your flat?
+Comment your version!
+
+19
+00:00:40,780 --> 00:00:43,080
+Follow for daily YKI prep.

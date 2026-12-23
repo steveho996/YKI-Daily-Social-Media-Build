@@ -1,0 +1,19 @@
+{
+ "meta": {
+  "text": "Pidän kahvi.",
+  "voice": "fi-FI-NooraNeural",
+  "rate": "-15%"
+ },
+ "words": [
+  {
+   "text": "Pidän",
+   "s": 0.108833,
+   "d": 0.308833
+  },
+  {
+   "text": "kahvi",
+   "s": 0.447041,
+   "d": 0.617666
+  }
+ ]
+}

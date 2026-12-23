@@ -1,0 +1,34 @@
+{
+ "meta": {
+  "text": "Step three: ask, don't demand.",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "Step",
+   "s": 0.0875,
+   "d": 0.2875
+  },
+  {
+   "text": "three",
+   "s": 0.3875,
+   "d": 0.4375
+  },
+  {
+   "text": "ask",
+   "s": 1.275,
+   "d": 0.4125
+  },
+  {
+   "text": "don't",
+   "s": 1.85,
+   "d": 0.2
+  },
+  {
+   "text": "demand",
+   "s": 2.05,
+   "d": 0.55
+  }
+ ]
+}

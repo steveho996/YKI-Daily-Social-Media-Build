@@ -1,0 +1,29 @@
+{
+ "meta": {
+  "text": "Now use two together:",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "Now",
+   "s": 0.075,
+   "d": 0.3125
+  },
+  {
+   "text": "use",
+   "s": 0.4,
+   "d": 0.325
+  },
+  {
+   "text": "two",
+   "s": 0.7375,
+   "d": 0.1875
+  },
+  {
+   "text": "together",
+   "s": 0.9375,
+   "d": 0.4875
+  }
+ ]
+}

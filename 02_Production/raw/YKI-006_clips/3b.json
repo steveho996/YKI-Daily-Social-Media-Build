@@ -1,0 +1,29 @@
+{
+ "meta": {
+  "text": "Anteeksi, minulla on ongelma.",
+  "voice": "fi-FI-NooraNeural",
+  "rate": "-15%"
+ },
+ "words": [
+  {
+   "text": "Anteeksi",
+   "s": 0.106625,
+   "d": 0.691166
+  },
+  {
+   "text": "minulla",
+   "s": 0.915458,
+   "d": 0.5
+  },
+  {
+   "text": "on",
+   "s": 1.47425,
+   "d": 0.191166
+  },
+  {
+   "text": "ongelma",
+   "s": 1.72425,
+   "d": 0.632333
+  }
+ ]
+}

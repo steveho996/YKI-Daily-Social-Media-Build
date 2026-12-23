@@ -1,0 +1,29 @@
+{
+ "meta": {
+  "text": "Three key words. Late:",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "Three",
+   "s": 0.1,
+   "d": 0.275
+  },
+  {
+   "text": "key",
+   "s": 0.3875,
+   "d": 0.2125
+  },
+  {
+   "text": "words",
+   "s": 0.6,
+   "d": 0.575
+  },
+  {
+   "text": "Late",
+   "s": 1.575,
+   "d": 0.425
+  }
+ ]
+}

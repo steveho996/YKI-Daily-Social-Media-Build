@@ -1,0 +1,19 @@
+{
+ "meta": {
+  "text": "Pidän Suomesta.",
+  "voice": "fi-FI-NooraNeural",
+  "rate": "-15%"
+ },
+ "words": [
+  {
+   "text": "Pidän",
+   "s": 0.108833,
+   "d": 0.352916
+  },
+  {
+   "text": "Suomesta",
+   "s": 0.46175,
+   "d": 0.808833
+  }
+ ]
+}

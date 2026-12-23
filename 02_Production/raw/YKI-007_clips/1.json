@@ -1,0 +1,44 @@
+{
+ "meta": {
+  "text": "Can you understand this Finnish train announcement?",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "Can",
+   "s": 0.075,
+   "d": 0.1375
+  },
+  {
+   "text": "you",
+   "s": 0.225,
+   "d": 0.1375
+  },
+  {
+   "text": "understand",
+   "s": 0.3625,
+   "d": 0.5
+  },
+  {
+   "text": "this",
+   "s": 0.8625,
+   "d": 0.2
+  },
+  {
+   "text": "Finnish",
+   "s": 1.0625,
+   "d": 0.3625
+  },
+  {
+   "text": "train",
+   "s": 1.4375,
+   "d": 0.2625
+  },
+  {
+   "text": "announcement",
+   "s": 1.7125,
+   "d": 0.625
+  }
+ ]
+}

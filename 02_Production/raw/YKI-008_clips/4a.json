@@ -1,0 +1,39 @@
+{
+ "meta": {
+  "text": "Same idea with water and bread:",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "Same",
+   "s": 0.0875,
+   "d": 0.35
+  },
+  {
+   "text": "idea",
+   "s": 0.45,
+   "d": 0.5
+  },
+  {
+   "text": "with",
+   "s": 0.95,
+   "d": 0.175
+  },
+  {
+   "text": "water",
+   "s": 1.1375,
+   "d": 0.6125
+  },
+  {
+   "text": "and",
+   "s": 1.7625,
+   "d": 0.15
+  },
+  {
+   "text": "bread",
+   "s": 1.925,
+   "d": 0.4
+  }
+ ]
+}

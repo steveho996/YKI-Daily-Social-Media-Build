@@ -1,0 +1,54 @@
+{
+ "meta": {
+  "text": "Speaking practice, Yki style: your new jacket is broken.",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "Speaking",
+   "s": 0.1,
+   "d": 0.4375
+  },
+  {
+   "text": "practice",
+   "s": 0.55,
+   "d": 0.575
+  },
+  {
+   "text": "Yki",
+   "s": 1.3625,
+   "d": 0.225
+  },
+  {
+   "text": "style",
+   "s": 1.6,
+   "d": 0.4625
+  },
+  {
+   "text": "your",
+   "s": 2.3125,
+   "d": 0.0875
+  },
+  {
+   "text": "new",
+   "s": 2.4,
+   "d": 0.25
+  },
+  {
+   "text": "jacket",
+   "s": 2.6625,
+   "d": 0.4125
+  },
+  {
+   "text": "is",
+   "s": 3.0875,
+   "d": 0.1125
+  },
+  {
+   "text": "broken",
+   "s": 3.2125,
+   "d": 0.4875
+  }
+ ]
+}

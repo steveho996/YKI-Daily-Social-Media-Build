@@ -1,0 +1,89 @@
+1
+00:00:00,100 --> 00:00:01,783
+Drinking coffee in Finnish?
+
+2
+00:00:01,783 --> 00:00:03,860
+Fix this tiny mistake.
+
+3
+00:00:03,860 --> 00:00:05,190
+<font color="#FFD23F">Juon kahvi.</font>
+
+4
+00:00:05,190 --> 00:00:06,230
+Not quite.
+
+5
+00:00:06,230 --> 00:00:09,230
+After "I drink",
+coffee needs an ending.
+
+6
+00:00:09,230 --> 00:00:11,065
+Some coffee,
+no exact amount?
+
+7
+00:00:11,065 --> 00:00:12,825
+Add the letter A:
+
+8
+00:00:12,825 --> 00:00:15,825
+<font color="#FFD23F">Juon kahvia. … Juon kahvia.</font>
+
+9
+00:00:15,965 --> 00:00:17,788
+I drink coffee, or,
+
+10
+00:00:17,788 --> 00:00:20,505
+I'm drinking coffee.
+This is the partitive.
+
+11
+00:00:20,505 --> 00:00:22,950
+Same idea with
+water and bread:
+
+12
+00:00:22,950 --> 00:00:24,185
+<font color="#FFD23F">Juon vettä.</font>
+
+13
+00:00:24,185 --> 00:00:25,575
+<font color="#FFD23F">Syön leipää.</font>
+
+14
+00:00:25,575 --> 00:00:27,610
+But if you mean the
+whole coffee, say:
+
+15
+00:00:27,610 --> 00:00:29,010
+<font color="#FFD23F">Juon kahvin.</font>
+
+16
+00:00:29,010 --> 00:00:30,595
+I'll drink the whole coffee.
+
+17
+00:00:30,595 --> 00:00:33,380
+Quiz time! Milk in Finnish is
+
+18
+00:00:33,380 --> 00:00:34,380
+<font color="#FFD23F">maito.</font>
+
+19
+00:00:34,380 --> 00:00:36,552
+So how do you say
+"I drink milk"?
+
+20
+00:00:36,552 --> 00:00:37,970
+Write it in the comments!
+
+21
+00:00:37,970 --> 00:00:40,270
+Follow for daily YKI prep.

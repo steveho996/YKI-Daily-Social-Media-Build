@@ -1,0 +1,60 @@
+# YKI-015 — Speaking task: call and book a doctor's appointment (SPK). VO text = script.
+EPISODE = dict(
+    id="YKI-015", series="SPK", slug="book-a-doctor", tag="SPEAKING SIMULATOR #4",
+    title="Speaking task: call and book a doctor's appointment",
+    script_date="2026-12-23", qa="r1",
+    rows=[
+        ("1", "en", "Scared of calling the doctor in Finnish? Say this."),
+        ("2", "en", "Speaking practice, YKI style: book a doctor's appointment.", {"snap": True}),
+        ("3a", "en", "Step one: say why you're calling."),
+        ("3b", "fi", "Hei, haluaisin varata ajan lääkärille.", {"snap": True}),
+        ("3c", "en", "Hello, I'd like to book a doctor's appointment."),
+        ("4a", "en", "Step two: describe the problem."),
+        ("4b", "fi", "Minulla on ollut kuumetta kolme päivää.", {"snap": True}),
+        ("4c", "en", "I've had a fever for three days."),
+        ("5a", "en", "Step three: ask for a time."),
+        ("5b", "fi", "Olisiko teillä aikaa huomenna? … Olisiko teillä aikaa huomenna?", {"snap": True}),
+        ("5c", "en", "Would you have a time tomorrow?"),
+        ("R", "en", "Your turn: what's the problem? Tell the doctor in one Finnish sentence in the comments!"),
+        ("C", "en", "Follow for daily YKI prep."),
+    ],
+    hook=dict(row="1", lines=["Scared of calling", "the doctor", "in Finnish?"]),
+    cards=[
+        dict(id="T", until="3a", visual="task card", lines=[
+            dict(s="h", t="The task: book a", at="2"),
+            dict(s="h", t="doctor's appointment", at="2"),
+        ]),
+        dict(id="S1", until="4a", visual="step counter 1; 'haluaisin' underlined", lines=[
+            dict(s="h", t="1️⃣ WHY YOU'RE CALLING", at="3a"),
+            dict(s="fi", t="Hei, {u:haluaisin} varata", at="3b", sfx="pop"),
+            dict(s="fi", t="ajan lääkärille.", at="3b"),
+            dict(s="en", t="Hello, I'd like to book", at="3c"),
+            dict(s="en", t="a doctor's appointment.", at="3c"),
+        ]),
+        dict(id="S2", until="5a", visual="step counter 2", lines=[
+            dict(s="h", t="2️⃣ THE PROBLEM", at="4a"),
+            dict(s="fi", t="Minulla on ollut kuumetta", at="4b", sfx="pop"),
+            dict(s="fi", t="kolme päivää.", at="4b"),
+            dict(s="en", t="I've had a fever", at="4c"),
+            dict(s="en", t="for three days.", at="4c"),
+        ]),
+        dict(id="S3", until="R", visual="step counter 3; 'Olisiko' underlined", lines=[
+            dict(s="h", t="3️⃣ ASK FOR A TIME", at="5a"),
+            dict(s="fi", t="{u:Olisiko} teillä aikaa", at="5b", sfx="ding"),
+            dict(s="fi", t="huomenna?", at="5b"),
+            dict(s="en", t="Would you have a time", at="5c"),
+            dict(s="en", t="tomorrow?", at="5c"),
+        ]),
+        dict(id="RC", until="C", pulse=True, visual="recap card", lines=[
+            dict(s="q", t="Why · Problem · Time ✅", at="R"),
+            dict(s="cp", t="Your turn: comment below 👇", at="R"),
+            dict(s="keys", items=["1", "2", "3"], at="R"),
+        ]),
+    ],
+    groups=[["T"], ["S1"], ["S2"], ["S3"], ["RC"]],
+    illustrations=[
+        dict(id="A", scene="call_doctor", under="T", size=(780, 280), at="2+book", until="3a"),
+        dict(id="B", scene="fever", under="S2", size=(620, 290), at="4b", until="4c"),
+        dict(id="C", scene="booking", under="S3", size=(450, 240), at="5b", until="5c", cues={"dot": "5b+huomenna"}),
+    ],
+)

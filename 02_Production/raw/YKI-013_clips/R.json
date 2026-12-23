@@ -1,0 +1,64 @@
+{
+ "meta": {
+  "text": "Here's the whole message. Change the reason and comment your version!",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "Here's",
+   "s": 0.1125,
+   "d": 0.3
+  },
+  {
+   "text": "the",
+   "s": 0.4125,
+   "d": 0.0875
+  },
+  {
+   "text": "whole",
+   "s": 0.5125,
+   "d": 0.2875
+  },
+  {
+   "text": "message",
+   "s": 0.8,
+   "d": 0.6125
+  },
+  {
+   "text": "Change",
+   "s": 1.8125,
+   "d": 0.325
+  },
+  {
+   "text": "the",
+   "s": 2.1375,
+   "d": 0.075
+  },
+  {
+   "text": "reason",
+   "s": 2.225,
+   "d": 0.5125
+  },
+  {
+   "text": "and",
+   "s": 2.7875,
+   "d": 0.2
+  },
+  {
+   "text": "comment",
+   "s": 3.0,
+   "d": 0.4375
+  },
+  {
+   "text": "your",
+   "s": 3.4375,
+   "d": 0.1
+  },
+  {
+   "text": "version",
+   "s": 3.5375,
+   "d": 0.4875
+  }
+ ]
+}

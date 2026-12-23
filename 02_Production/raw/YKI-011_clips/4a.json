@@ -1,0 +1,29 @@
+{
+ "meta": {
+  "text": "Third, medicine. A prescription:",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "Third",
+   "s": 0.1875,
+   "d": 0.45
+  },
+  {
+   "text": "medicine",
+   "s": 0.7875,
+   "d": 0.5
+  },
+  {
+   "text": "A",
+   "s": 1.675,
+   "d": 0.0875
+  },
+  {
+   "text": "prescription",
+   "s": 1.775,
+   "d": 0.7625
+  }
+ ]
+}

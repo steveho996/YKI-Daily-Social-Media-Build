@@ -15,7 +15,7 @@ Usage:
   py yki_engine.py YKI-001 --version 1 --dry      (audio/SRT/spec + layout check, no video)
   py yki_engine.py --validate-srt <file.srt>
 """
-import argparse, asyncio, importlib, json, math, pathlib, re, subprocess, sys, wave
+import argparse, asyncio, importlib, json, math, os, pathlib, re, subprocess, sys, wave
 
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont
@@ -518,7 +518,8 @@ async def _tts(text, voice, rate):
     for attempt in range(6):
         try:
             audio, words = b"", []
-            async for ch in __import__("edge_tts").Communicate(text, voice, rate=rate, boundary="WordBoundary").stream():
+            async for ch in __import__("edge_tts").Communicate(text, voice, rate=rate, boundary="WordBoundary",
+                    proxy=os.environ.get("HTTPS_PROXY") or os.environ.get("https_proxy")).stream():
                 if ch["type"] == "audio":
                     audio += ch["data"]
                 elif ch["type"] == "WordBoundary":
@@ -801,7 +802,7 @@ def build_timeline(ep, rows):
             e = (r["start"] + bl[k + 1][1]) if k + 1 < len(bl) else nxt_start
             e = min(e, s + MAX_BLOCK)
             subs.append(dict(row=r["id"], lang=r["lang"], text=txt, s=s, e=e,
-                             burn=r["id"] not in (ep["hook"]["row"], rows[-1]["id"])))
+                             burn=r["id"] not in (ep["hook"]["row"], rows[-1]["id"]) and not r.get("no_burn")))   # no_burn: LST first listen
     return total, subs
 
 
@@ -1786,6 +1787,7 @@ def main():
     if a.out_root:
         RAW, SUBS, SPECS, EXPORTS = (pathlib.Path(a.out_root) / d for d in ("raw", "subtitles", "edit-specs", "exports"))
         for d in (RAW, SUBS, SPECS, EXPORTS): d.mkdir(parents=True, exist_ok=True)
+    (EXPORTS / "frames").mkdir(parents=True, exist_ok=True)      # exports/ is not in git: missing in a fresh clone
     sys.path.insert(0, str(pathlib.Path(__file__).parent))
     if a.validate_srt:
         n, errs = validate_srt(a.validate_srt)

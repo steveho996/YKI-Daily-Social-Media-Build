@@ -1,0 +1,29 @@
+{
+ "meta": {
+  "text": "Voisitko lähettää läksyt sähköpostilla?",
+  "voice": "fi-FI-NooraNeural",
+  "rate": "-15%"
+ },
+ "words": [
+  {
+   "text": "Voisitko",
+   "s": 0.106625,
+   "d": 0.558833
+  },
+  {
+   "text": "lähettää",
+   "s": 0.665458,
+   "d": 0.588208
+  },
+  {
+   "text": "läksyt",
+   "s": 1.253666,
+   "d": 0.470583
+  },
+  {
+   "text": "sähköpostilla",
+   "s": 1.72425,
+   "d": 1.147041
+  }
+ ]
+}

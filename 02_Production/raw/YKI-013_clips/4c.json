@@ -1,0 +1,39 @@
+{
+ "meta": {
+  "text": "because I have a doctor's appointment.",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "because",
+   "s": 0.0875,
+   "d": 0.4875
+  },
+  {
+   "text": "I",
+   "s": 0.5875,
+   "d": 0.0875
+  },
+  {
+   "text": "have",
+   "s": 0.6875,
+   "d": 0.1375
+  },
+  {
+   "text": "a",
+   "s": 0.8375,
+   "d": 0.0625
+  },
+  {
+   "text": "doctor's",
+   "s": 0.9125,
+   "d": 0.375
+  },
+  {
+   "text": "appointment",
+   "s": 1.3,
+   "d": 0.6125
+  }
+ ]
+}

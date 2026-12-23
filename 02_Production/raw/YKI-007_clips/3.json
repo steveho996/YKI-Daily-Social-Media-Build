@@ -1,0 +1,69 @@
+{
+ "meta": {
+  "text": "Hyvät matkustajat! Juna Tampereelle on kymmenen minuuttia myöhässä. Juna lähtee raiteelta kuusi.",
+  "voice": "fi-FI-NooraNeural",
+  "rate": "-15%"
+ },
+ "words": [
+  {
+   "text": "Hyvät",
+   "s": 0.106625,
+   "d": 0.352958
+  },
+  {
+   "text": "matkustajat",
+   "s": 0.47425,
+   "d": 0.955875
+  },
+  {
+   "text": "Juna",
+   "s": 2.527208,
+   "d": 0.264708
+  },
+  {
+   "text": "Tampereelle",
+   "s": 2.806625,
+   "d": 0.764708
+  },
+  {
+   "text": "on",
+   "s": 3.659541,
+   "d": 0.16175
+  },
+  {
+   "text": "kymmenen",
+   "s": 3.865458,
+   "d": 0.602916
+  },
+  {
+   "text": "minuuttia",
+   "s": 4.468375,
+   "d": 0.66175
+  },
+  {
+   "text": "myöhässä",
+   "s": 5.130166,
+   "d": 0.83825
+  },
+  {
+   "text": "Juna",
+   "s": 6.997791,
+   "d": 0.294125
+  },
+  {
+   "text": "lähtee",
+   "s": 7.291916,
+   "d": 0.544125
+  },
+  {
+   "text": "raiteelta",
+   "s": 7.865458,
+   "d": 0.691166
+  },
+  {
+   "text": "kuusi",
+   "s": 8.556625,
+   "d": 0.544125
+  }
+ ]
+}

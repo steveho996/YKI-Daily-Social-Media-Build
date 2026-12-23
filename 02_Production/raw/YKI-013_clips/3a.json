@@ -1,0 +1,44 @@
+{
+ "meta": {
+  "text": "Step one: greet and give the news.",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "Step",
+   "s": 0.0875,
+   "d": 0.3375
+  },
+  {
+   "text": "one",
+   "s": 0.425,
+   "d": 0.3
+  },
+  {
+   "text": "greet",
+   "s": 0.825,
+   "d": 0.325
+  },
+  {
+   "text": "and",
+   "s": 1.2625,
+   "d": 0.125
+  },
+  {
+   "text": "give",
+   "s": 1.4,
+   "d": 0.15
+  },
+  {
+   "text": "the",
+   "s": 1.55,
+   "d": 0.05
+  },
+  {
+   "text": "news",
+   "s": 1.6,
+   "d": 0.5625
+  }
+ ]
+}

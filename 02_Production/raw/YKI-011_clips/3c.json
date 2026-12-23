@@ -1,0 +1,29 @@
+{
+ "meta": {
+  "text": "And booking an appointment:",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "And",
+   "s": 0.0875,
+   "d": 0.2875
+  },
+  {
+   "text": "booking",
+   "s": 0.375,
+   "d": 0.35
+  },
+  {
+   "text": "an",
+   "s": 0.725,
+   "d": 0.05
+  },
+  {
+   "text": "appointment",
+   "s": 0.7875,
+   "d": 0.6625
+  }
+ ]
+}

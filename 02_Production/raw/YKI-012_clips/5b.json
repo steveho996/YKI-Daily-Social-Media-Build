@@ -1,0 +1,19 @@
+{
+ "meta": {
+  "text": "Tykkään kahvista.",
+  "voice": "fi-FI-NooraNeural",
+  "rate": "-15%"
+ },
+ "words": [
+  {
+   "text": "Tykkään",
+   "s": 0.108833,
+   "d": 0.5
+  },
+  {
+   "text": "kahvista",
+   "s": 0.608833,
+   "d": 0.83825
+  }
+ ]
+}

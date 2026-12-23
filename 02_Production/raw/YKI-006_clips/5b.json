@@ -1,0 +1,29 @@
+{
+ "meta": {
+  "text": "Voisinko vaihtaa sen uuteen?",
+  "voice": "fi-FI-NooraNeural",
+  "rate": "-15%"
+ },
+ "words": [
+  {
+   "text": "Voisinko",
+   "s": 0.106625,
+   "d": 0.588208
+  },
+  {
+   "text": "vaihtaa",
+   "s": 0.694833,
+   "d": 0.573541
+  },
+  {
+   "text": "sen",
+   "s": 1.268375,
+   "d": 0.205875
+  },
+  {
+   "text": "uuteen",
+   "s": 1.547791,
+   "d": 0.647041
+  }
+ ]
+}

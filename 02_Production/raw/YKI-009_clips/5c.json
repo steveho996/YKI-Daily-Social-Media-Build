@@ -1,0 +1,19 @@
+{
+ "meta": {
+  "text": "Kind regards.",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "Kind",
+   "s": 0.0875,
+   "d": 0.4
+  },
+  {
+   "text": "regards",
+   "s": 0.5,
+   "d": 0.7125
+  }
+ ]
+}

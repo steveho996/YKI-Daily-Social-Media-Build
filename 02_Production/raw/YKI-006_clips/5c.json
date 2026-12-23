@@ -1,0 +1,49 @@
+{
+ "meta": {
+  "text": "Could I exchange it for a new one?",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "Could",
+   "s": 0.075,
+   "d": 0.125
+  },
+  {
+   "text": "I",
+   "s": 0.2125,
+   "d": 0.1625
+  },
+  {
+   "text": "exchange",
+   "s": 0.3875,
+   "d": 0.4625
+  },
+  {
+   "text": "it",
+   "s": 0.8625,
+   "d": 0.1125
+  },
+  {
+   "text": "for",
+   "s": 0.9875,
+   "d": 0.1375
+  },
+  {
+   "text": "a",
+   "s": 1.1375,
+   "d": 0.025
+  },
+  {
+   "text": "new",
+   "s": 1.175,
+   "d": 0.225
+  },
+  {
+   "text": "one",
+   "s": 1.4,
+   "d": 0.275
+  }
+ ]
+}

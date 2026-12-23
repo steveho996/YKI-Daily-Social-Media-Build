@@ -1,0 +1,69 @@
+{
+ "meta": {
+  "text": "Quiz: where do you buy medicine? Answer in Finnish in the comments!",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "Quiz",
+   "s": 0.1,
+   "d": 0.5125
+  },
+  {
+   "text": "where",
+   "s": 1.2625,
+   "d": 0.1375
+  },
+  {
+   "text": "do",
+   "s": 1.4125,
+   "d": 0.0375
+  },
+  {
+   "text": "you",
+   "s": 1.4625,
+   "d": 0.075
+  },
+  {
+   "text": "buy",
+   "s": 1.5375,
+   "d": 0.15
+  },
+  {
+   "text": "medicine",
+   "s": 1.7,
+   "d": 0.6
+  },
+  {
+   "text": "Answer",
+   "s": 2.675,
+   "d": 0.4
+  },
+  {
+   "text": "in",
+   "s": 3.075,
+   "d": 0.2625
+  },
+  {
+   "text": "Finnish",
+   "s": 3.3375,
+   "d": 0.4375
+  },
+  {
+   "text": "in",
+   "s": 3.8375,
+   "d": 0.0625
+  },
+  {
+   "text": "the",
+   "s": 3.9125,
+   "d": 0.05
+  },
+  {
+   "text": "comments",
+   "s": 3.975,
+   "d": 0.675
+  }
+ ]
+}

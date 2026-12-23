@@ -1,0 +1,39 @@
+{
+ "meta": {
+  "text": "Would you have a time tomorrow?",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "Would",
+   "s": 0.05,
+   "d": 0.1125
+  },
+  {
+   "text": "you",
+   "s": 0.175,
+   "d": 0.075
+  },
+  {
+   "text": "have",
+   "s": 0.2625,
+   "d": 0.1375
+  },
+  {
+   "text": "a",
+   "s": 0.4,
+   "d": 0.05
+  },
+  {
+   "text": "time",
+   "s": 0.45,
+   "d": 0.3125
+  },
+  {
+   "text": "tomorrow",
+   "s": 0.775,
+   "d": 0.4875
+  }
+ ]
+}

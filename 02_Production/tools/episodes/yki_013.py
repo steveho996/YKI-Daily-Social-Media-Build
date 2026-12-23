@@ -1,0 +1,65 @@
+# YKI-013 — Message template: tell your teacher you can't come to class (WRT). VO text = script.
+EPISODE = dict(
+    id="YKI-013", series="WRT", slug="message-to-teacher", tag="WRITING TEMPLATES #3",
+    title="Message template: tell your teacher you can't come to class",
+    script_date="2026-12-23", qa="r1",
+    rows=[
+        ("1", "en", "Missing class? Send your teacher this Finnish message."),
+        ("2", "en", "YKI-style writing practice: a message to your teacher.", {"snap": True}),
+        ("3a", "en", "Step one: greet and give the news."),
+        ("3b", "fi", "Hei Liisa!"),
+        ("3c", "fi", "En valitettavasti pääse huomenna kurssille,", {"snap": True, "keep": ["En valitettavasti pääse"]}),
+        ("3d", "en", "Unfortunately, I can't come to class tomorrow,"),
+        ("4a", "en", "Step two: the reason."),
+        ("4b", "fi", "koska minulla on lääkäriaika.", {"snap": True}),
+        ("4c", "en", "because I have a doctor's appointment."),
+        ("5a", "en", "Step three: ask for the homework."),
+        ("5b", "fi", "Voisitko lähettää läksyt sähköpostilla?", {"snap": True}),
+        ("5c", "en", "Could you send the homework by email?"),
+        ("5d", "fi", "Terveisin Mika"),
+        ("R", "en", "Here's the whole message. Change the reason and comment your version!", {"extra_gap": 1.8}),
+        ("C", "en", "Follow for daily YKI prep."),
+    ],
+    hook=dict(row="1", lines=["Missing class?", "Write this", "in Finnish"]),
+    cards=[
+        dict(id="T", until="3a", visual="task card", lines=[
+            dict(s="h", t="The task: a message", at="2"),
+            dict(s="h", t="to your teacher", at="2"),
+        ]),
+        dict(id="S1", until="4a", visual="step counter 1", lines=[
+            dict(s="h", t="1️⃣ HI + THE NEWS", at="3a"),
+            dict(s="fi", t="Hei Liisa!", at="3b", sfx="pop"),
+            dict(s="en", t="Hi Liisa!", at="3b"),
+            dict(s="fi", t="En valitettavasti pääse", at="3c", sfx="pop"),
+            dict(s="fi", t="huomenna kurssille,", at="3c"),
+            dict(s="en", t="Unfortunately, I can't", at="3d"),
+            dict(s="en", t="come to class tomorrow,", at="3d"),
+        ]),
+        dict(id="S2", until="5a", visual="step counter 2; 'koska' underlined", lines=[
+            dict(s="h", t="2️⃣ THE REASON", at="4a"),
+            dict(s="fi", t="{u:koska} minulla on", at="4b", sfx="pop"),
+            dict(s="fi", t="lääkäriaika.", at="4b"),
+            dict(s="en", t="because I have a", at="4c"),
+            dict(s="en", t="doctor's appointment.", at="4c"),
+        ]),
+        dict(id="S3", until="R", visual="step counter 3; 'Voisitko' underlined", lines=[
+            dict(s="h", t="3️⃣ ASK + CLOSE", at="5a"),
+            dict(s="fi", t="{u:Voisitko} lähettää läksyt", at="5b", sfx="pop"),
+            dict(s="fi", t="sähköpostilla?", at="5b"),
+            dict(s="en", t="Could you send the", at="5c"),
+            dict(s="en", t="homework by email?", at="5c"),
+            dict(s="fi", t="Terveisin Mika", at="5d", sfx="pop"),
+            dict(s="en", t="Regards, Mika", at="5d"),
+        ]),
+        dict(id="RC", until="C", visual="full message, Finnish only; held still, no pulse", lines=[
+            dict(s="fi_block", t="Hei Liisa!\nEn valitettavasti pääse\nhuomenna kurssille, koska\nminulla on lääkäriaika.\n"
+                                 "{u:Voisitko} lähettää läksyt\nsähköpostilla?\nTerveisin Mika", at="R", sfx="ding"),
+            dict(s="cp", t="Your turn: comment below 👇", at="R"),
+        ]),
+    ],
+    groups=[["T"], ["S1"], ["S2"], ["S3"], ["RC"]],
+    illustrations=[
+        dict(id="A", scene="class_message", under="T", size=(640, 280), at="2+message", until="3a"),
+        dict(id="B", scene="doctor_reason", under="S2", size=(720, 240), at="4b", until="4c", cues={"dot": "4b+lääkäriaika"}),
+    ],
+)

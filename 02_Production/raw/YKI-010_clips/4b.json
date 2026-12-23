@@ -1,0 +1,29 @@
+{
+ "meta": {
+  "text": "koska palvelut ovat lähellä.",
+  "voice": "fi-FI-NooraNeural",
+  "rate": "-15%"
+ },
+ "words": [
+  {
+   "text": "koska",
+   "s": 0.108833,
+   "d": 0.323541
+  },
+  {
+   "text": "palvelut",
+   "s": 0.447041,
+   "d": 0.617666
+  },
+  {
+   "text": "ovat",
+   "s": 1.123541,
+   "d": 0.338208
+  },
+  {
+   "text": "lähellä",
+   "s": 1.46175,
+   "d": 0.66175
+  }
+ ]
+}

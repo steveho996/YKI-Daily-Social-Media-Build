@@ -1,0 +1,39 @@
+{
+ "meta": {
+  "text": "Step one: say why you're calling.",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "Step",
+   "s": 0.075,
+   "d": 0.325
+  },
+  {
+   "text": "one",
+   "s": 0.4125,
+   "d": 0.2875
+  },
+  {
+   "text": "say",
+   "s": 1.275,
+   "d": 0.2875
+  },
+  {
+   "text": "why",
+   "s": 1.575,
+   "d": 0.1875
+  },
+  {
+   "text": "you're",
+   "s": 1.7625,
+   "d": 0.1
+  },
+  {
+   "text": "calling",
+   "s": 1.875,
+   "d": 0.5125
+  }
+ ]
+}

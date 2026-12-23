@@ -1,0 +1,65 @@
+# YKI-008 — Juon kahvi vs Juon kahvia (MST). VO text = script.
+EPISODE = dict(
+    id="YKI-008", series="MST", slug="juon-kahvia", tag="COMMON MISTAKES #2",
+    title="Partitive mistake: Juon kahvi vs Juon kahvia",
+    script_date="2026-12-23", qa="r1",
+    rows=[
+        ("1", "en", "Drinking coffee in Finnish? Fix this tiny mistake."),
+        ("2a", "fi", "Juon kahvi."),
+        ("2b", "en", "Not quite. After \"I drink\", coffee needs an ending."),
+        ("3a", "en", "Some coffee, no exact amount? Add the letter A:"),
+        ("3b", "fi", "Juon kahvia. … Juon kahvia."),
+        ("3c", "en", "I drink coffee, or, I'm drinking coffee. This is the partitive."),
+        ("4a", "en", "Same idea with water and bread:"),
+        ("4b", "fi", "Juon vettä."),
+        ("4c", "fi", "Syön leipää."),
+        ("5a", "en", "But if you mean the whole coffee, say:"),
+        ("5b", "fi", "Juon kahvin."),
+        ("5c", "en", "I'll drink the whole coffee."),
+        ("R1", "en", "Quiz time! Milk in Finnish is"),
+        ("R2", "fi", "maito."),
+        ("R3", "en", "So how do you say \"I drink milk\"? Write it in the comments!"),
+        ("C", "en", "Follow for daily YKI prep."),
+    ],
+    hook=dict(row="1", lines=["Drinking coffee", "in Finnish?", "Fix this mistake"]),
+    cards=[
+        dict(id="W", until="3a", visual="wrong sentence: red strike-through + ❌", lines=[
+            dict(s="fi_wrong", t="Juon kahvi.", at="2a", sfx="buzz"),
+            dict(s="en", t="I drink coffee: ending missing", at="2b"),
+        ]),
+        dict(id="H", until="4a", anim="slide", visual="right sentence; partitive note added at 3c", lines=[
+            dict(s="mix", t="Some coffee: add {y:-a}", at="3a"),
+            dict(s="fi_right", t="Juon kahvia.", at="3b", sfx="ding"),
+            dict(s="en", t="I drink / I'm drinking coffee", at="3b"),
+            dict(s="mix", t="{y:kahvi} → {y:kahvi[a]}", at="3c"),
+            dict(s="h", t="= the partitive", at="3c+partitive"),
+        ]),
+        dict(id="K", until="5a", visual="two more examples", lines=[
+            dict(s="h", t="Same idea 👇", at="4a"),
+            dict(s="fi", t="Juon vettä.", at="4b", sfx="pop"),
+            dict(s="en", t="I drink water. (vesi)", at="4b"),
+            dict(s="fi", t="Syön leipää.", at="4c", sfx="pop"),
+            dict(s="en", t="I eat bread. (leipä)", at="4c"),
+        ]),
+        dict(id="N", until="R1", visual="contrast card: total object", lines=[
+            dict(s="h", t="But: the whole coffee", at="5a"),
+            dict(s="fi", t="Juon kahvi{u:n}.", at="5b", sfx="pop"),
+            dict(s="en", t="I'll drink the whole coffee.", at="5c"),
+        ]),
+        dict(id="Q", until="C", visual="quiz card", lines=[
+            dict(s="h", t="Quiz 🤔 milk =", at="R1"),
+            dict(s="mix", t="{y:maito} = milk", at="R2", sfx="pop"),
+        ]),
+        dict(id="Q2", until="C", visual="blank sentence card", lines=[
+            dict(s="q", t='How do you say "I drink milk"?', at="R3"),
+            dict(s="cp", t="Comment below 👇", at="R3"),
+            dict(s="fi", t="Juon _____.", at="R3"),
+        ]),
+    ],
+    groups=[["W"], ["H"], ["K"], ["N"], ["Q", "Q2"]],
+    illustrations=[
+        dict(id="A", scene="coffee_some", under="H", size=(460, 280), at="3b", until="3c"),
+        dict(id="B", scene="water_bread", under="K", size=(720, 230), at="4b", until="5a", cues={"bread": "4c+leipää"}),
+        dict(id="C", scene="whole_coffee", under="N", size=(460, 280), at="5b", until="R1", cues={"drink": "5c"}),
+    ],
+)

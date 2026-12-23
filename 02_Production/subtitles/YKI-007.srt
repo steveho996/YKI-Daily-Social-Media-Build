@@ -1,0 +1,89 @@
+1
+00:00:00,100 --> 00:00:01,402
+Can you understand
+this Finnish
+
+2
+00:00:01,402 --> 00:00:02,625
+train announcement?
+
+3
+00:00:02,625 --> 00:00:04,640
+YKI-style listening practice.
+
+4
+00:00:04,640 --> 00:00:06,785
+How late, and which track?
+
+5
+00:00:06,785 --> 00:00:09,615
+<font color="#FFD23F">Hyvät matkustajat!
+Juna Tampereelle</font>
+
+6
+00:00:09,615 --> 00:00:12,275
+<font color="#FFD23F">on kymmenen
+minuuttia myöhässä.</font>
+
+7
+00:00:12,275 --> 00:00:15,275
+<font color="#FFD23F">Juna lähtee raiteelta kuusi.</font>
+
+8
+00:00:15,540 --> 00:00:17,770
+Three key words. Late:
+
+9
+00:00:17,770 --> 00:00:20,360
+<font color="#FFD23F">myöhässä. … myöhässä.</font>
+
+10
+00:00:20,360 --> 00:00:21,360
+Leaves:
+
+11
+00:00:21,360 --> 00:00:23,820
+<font color="#FFD23F">lähtee. … lähtee.</font>
+
+12
+00:00:23,820 --> 00:00:24,855
+From track:
+
+13
+00:00:24,855 --> 00:00:27,535
+<font color="#FFD23F">raiteelta. … raiteelta.</font>
+
+14
+00:00:27,535 --> 00:00:28,890
+Now listen again.
+
+15
+00:00:28,890 --> 00:00:31,720
+<font color="#FFD23F">Hyvät matkustajat!
+Juna Tampereelle</font>
+
+16
+00:00:31,720 --> 00:00:34,380
+<font color="#FFD23F">on kymmenen
+minuuttia myöhässä.</font>
+
+17
+00:00:34,380 --> 00:00:36,850
+<font color="#FFD23F">Juna lähtee raiteelta kuusi.</font>
+
+18
+00:00:36,850 --> 00:00:38,850
+It's B: ten minutes late,
+
+19
+00:00:38,850 --> 00:00:40,280
+from track six.
+
+20
+00:00:40,280 --> 00:00:43,280
+Did you get it the first time?
+Tell me in the comments!
+
+21
+00:00:43,490 --> 00:00:45,790
+Follow for daily YKI prep.

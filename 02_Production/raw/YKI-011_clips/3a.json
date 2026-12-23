@@ -1,0 +1,39 @@
+{
+ "meta": {
+  "text": "Second, getting help. A health centre:",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "Second",
+   "s": 0.0875,
+   "d": 0.4875
+  },
+  {
+   "text": "getting",
+   "s": 0.6875,
+   "d": 0.25
+  },
+  {
+   "text": "help",
+   "s": 0.95,
+   "d": 0.375
+  },
+  {
+   "text": "A",
+   "s": 1.7,
+   "d": 0.0625
+  },
+  {
+   "text": "health",
+   "s": 1.7625,
+   "d": 0.3375
+  },
+  {
+   "text": "centre",
+   "s": 2.1,
+   "d": 0.55
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "meta": {
+  "text": "Yki-style writing practice: a formal complaint.",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "Yki-style",
+   "s": 0.0875,
+   "d": 0.7125
+  },
+  {
+   "text": "writing",
+   "s": 0.8,
+   "d": 0.2625
+  },
+  {
+   "text": "practice",
+   "s": 1.075,
+   "d": 0.5875
+  },
+  {
+   "text": "a",
+   "s": 2.075,
+   "d": 0.0625
+  },
+  {
+   "text": "formal",
+   "s": 2.1375,
+   "d": 0.4
+  },
+  {
+   "text": "complaint",
+   "s": 2.55,
+   "d": 0.525
+  }
+ ]
+}

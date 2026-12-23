@@ -1,0 +1,29 @@
+{
+ "meta": {
+  "text": "Same meaning, same ending.",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "Same",
+   "s": 0.075,
+   "d": 0.3125
+  },
+  {
+   "text": "meaning",
+   "s": 0.4,
+   "d": 0.35
+  },
+  {
+   "text": "same",
+   "s": 0.775,
+   "d": 0.3625
+  },
+  {
+   "text": "ending",
+   "s": 1.2,
+   "d": 0.5
+  }
+ ]
+}

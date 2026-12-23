@@ -1,0 +1,49 @@
+{
+ "meta": {
+  "text": "It's B: ten minutes late, from track six.",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "It's",
+   "s": 0.0875,
+   "d": 0.1875
+  },
+  {
+   "text": "B",
+   "s": 0.2875,
+   "d": 0.35
+  },
+  {
+   "text": "ten",
+   "s": 0.9125,
+   "d": 0.3
+  },
+  {
+   "text": "minutes",
+   "s": 1.225,
+   "d": 0.2875
+  },
+  {
+   "text": "late",
+   "s": 1.525,
+   "d": 0.35
+  },
+  {
+   "text": "from",
+   "s": 2.15,
+   "d": 0.1875
+  },
+  {
+   "text": "track",
+   "s": 2.35,
+   "d": 0.325
+  },
+  {
+   "text": "six",
+   "s": 2.675,
+   "d": 0.575
+  }
+ ]
+}

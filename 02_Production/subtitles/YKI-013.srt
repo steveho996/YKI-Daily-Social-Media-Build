@@ -1,0 +1,83 @@
+1
+00:00:00,100 --> 00:00:01,255
+Missing class?
+
+2
+00:00:01,255 --> 00:00:03,625
+Send your teacher
+this Finnish message.
+
+3
+00:00:03,625 --> 00:00:05,675
+YKI-style writing practice:
+
+4
+00:00:05,675 --> 00:00:07,285
+a message to your teacher.
+
+5
+00:00:07,285 --> 00:00:09,615
+Step one: greet
+and give the news.
+
+6
+00:00:09,615 --> 00:00:10,770
+<font color="#FFD23F">Hei Liisa!</font>
+
+7
+00:00:10,770 --> 00:00:12,235
+<font color="#FFD23F">En valitettavasti pääse</font>
+
+8
+00:00:12,235 --> 00:00:14,030
+<font color="#FFD23F">huomenna kurssille,</font>
+
+9
+00:00:14,030 --> 00:00:16,865
+Unfortunately, I can't
+come to class tomorrow,
+
+10
+00:00:16,865 --> 00:00:18,790
+Step two: the reason.
+
+11
+00:00:18,790 --> 00:00:21,295
+<font color="#FFD23F">koska minulla on lääkäriaika.</font>
+
+12
+00:00:21,295 --> 00:00:23,375
+because I have
+a doctor's appointment.
+
+13
+00:00:23,375 --> 00:00:25,820
+Step three:
+ask for the homework.
+
+14
+00:00:25,820 --> 00:00:28,820
+<font color="#FFD23F">Voisitko lähettää
+läksyt sähköpostilla?</font>
+
+15
+00:00:28,945 --> 00:00:31,155
+Could you send the
+homework by email?
+
+16
+00:00:31,155 --> 00:00:32,690
+<font color="#FFD23F">Terveisin Mika</font>
+
+17
+00:00:32,690 --> 00:00:34,252
+Here's the whole message.
+
+18
+00:00:34,252 --> 00:00:37,252
+Change the reason and
+comment your version!
+
+19
+00:00:38,610 --> 00:00:40,910
+Follow for daily YKI prep.

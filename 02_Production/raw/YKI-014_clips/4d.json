@@ -1,0 +1,14 @@
+{
+ "meta": {
+  "text": "torstaina.",
+  "voice": "fi-FI-NooraNeural",
+  "rate": "-15%"
+ },
+ "words": [
+  {
+   "text": "torstaina",
+   "s": 0.108833,
+   "d": 0.764708
+  }
+ ]
+}

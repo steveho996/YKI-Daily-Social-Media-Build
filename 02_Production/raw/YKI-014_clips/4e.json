@@ -1,0 +1,19 @@
+{
+ "meta": {
+  "text": "Nine o'clock:",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "Nine",
+   "s": 0.0875,
+   "d": 0.35
+  },
+  {
+   "text": "o'clock",
+   "s": 0.45,
+   "d": 0.525
+  }
+ ]
+}

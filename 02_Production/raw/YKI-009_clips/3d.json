@@ -1,0 +1,54 @@
+{
+ "meta": {
+  "text": "My flat's radiator has been broken for a week.",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "My",
+   "s": 0.0875,
+   "d": 0.225
+  },
+  {
+   "text": "flat's",
+   "s": 0.325,
+   "d": 0.575
+  },
+  {
+   "text": "radiator",
+   "s": 1.0125,
+   "d": 0.5625
+  },
+  {
+   "text": "has",
+   "s": 1.575,
+   "d": 0.15
+  },
+  {
+   "text": "been",
+   "s": 1.725,
+   "d": 0.1625
+  },
+  {
+   "text": "broken",
+   "s": 1.9,
+   "d": 0.3875
+  },
+  {
+   "text": "for",
+   "s": 2.3,
+   "d": 0.125
+  },
+  {
+   "text": "a",
+   "s": 2.4375,
+   "d": 0.05
+  },
+  {
+   "text": "week",
+   "s": 2.5,
+   "d": 0.4
+  }
+ ]
+}

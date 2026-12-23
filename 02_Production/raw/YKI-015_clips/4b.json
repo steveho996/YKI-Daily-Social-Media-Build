@@ -1,0 +1,39 @@
+{
+ "meta": {
+  "text": "Minulla on ollut kuumetta kolme päivää.",
+  "voice": "fi-FI-NooraNeural",
+  "rate": "-15%"
+ },
+ "words": [
+  {
+   "text": "Minulla",
+   "s": 0.106625,
+   "d": 0.455875
+  },
+  {
+   "text": "on",
+   "s": 0.606625,
+   "d": 0.16175
+  },
+  {
+   "text": "ollut",
+   "s": 0.797791,
+   "d": 0.352958
+  },
+  {
+   "text": "kuumetta",
+   "s": 1.180166,
+   "d": 0.558791
+  },
+  {
+   "text": "kolme",
+   "s": 1.738958,
+   "d": 0.426458
+  },
+  {
+   "text": "päivää",
+   "s": 2.180166,
+   "d": 0.676458
+  }
+ ]
+}

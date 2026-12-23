@@ -1,0 +1,49 @@
+{
+ "meta": {
+  "text": "Health words for Yki practice. First, a fever:",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "Health",
+   "s": 0.1,
+   "d": 0.2625
+  },
+  {
+   "text": "words",
+   "s": 0.3625,
+   "d": 0.3375
+  },
+  {
+   "text": "for",
+   "s": 0.7125,
+   "d": 0.2
+  },
+  {
+   "text": "Yki",
+   "s": 0.975,
+   "d": 0.2875
+  },
+  {
+   "text": "practice",
+   "s": 1.2625,
+   "d": 0.6875
+  },
+  {
+   "text": "First",
+   "s": 2.45,
+   "d": 0.375
+  },
+  {
+   "text": "a",
+   "s": 2.8375,
+   "d": 0.05
+  },
+  {
+   "text": "fever",
+   "s": 2.9,
+   "d": 0.5125
+  }
+ ]
+}

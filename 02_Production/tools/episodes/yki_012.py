@@ -1,0 +1,65 @@
+# YKI-012 — Pidän kahvi vs Pidän kahvista (I like coffee) (MST). VO text = script.
+EPISODE = dict(
+    id="YKI-012", series="MST", slug="pidan-kahvista", tag="COMMON MISTAKES #3",
+    title="Pidän kahvi vs Pidän kahvista (I like coffee)",
+    script_date="2026-12-23", qa="r1",
+    rows=[
+        ("1", "en", "Saying \"I like coffee\" in Finnish? Watch the ending."),
+        ("2a", "fi", "Pidän kahvi."),
+        ("2b", "en", "Not quite. In Finnish, \"like\" needs a special ending."),
+        ("3a", "en", "Add S, T, A:", {"keep": ["S, T, A:"]}),
+        ("3b", "fi", "Pidän kahvista. … Pidän kahvista."),
+        ("3c", "en", "I like coffee. This ending often means \"from\", so think: I get joy from coffee."),
+        ("4a", "en", "Same with music and Finland:"),
+        ("4b", "fi", "Pidän musiikista."),
+        ("4c", "fi", "Pidän Suomesta."),
+        ("5a", "en", "In everyday speech, you'll also hear:"),
+        ("5b", "fi", "Tykkään kahvista."),
+        ("5c", "en", "Same meaning, same ending."),
+        ("R1", "en", "Quiz time! Chocolate in Finnish is"),
+        ("R2", "fi", "suklaa."),
+        ("R3", "en", "So how do you say \"I like chocolate\"? Write it in the comments!"),
+        ("C", "en", "Follow for daily YKI prep."),
+    ],
+    hook=dict(row="1", lines=['"I like coffee"', "in Finnish?", "Fix the ending"]),
+    cards=[
+        dict(id="W", until="3a", visual="wrong sentence: red strike-through + ❌", lines=[
+            dict(s="fi_wrong", t="Pidän kahvi.", at="2a", sfx="buzz"),
+            dict(s="en", t="I like coffee: ending missing", at="2b"),
+        ]),
+        dict(id="H", until="4a", anim="slide", visual="right sentence; memory tip added at 3c", lines=[
+            dict(s="mix", t="like + {y:-sta / -stä}", at="3a"),
+            dict(s="fi_right", t="Pidän kahvista.", at="3b", sfx="ding"),
+            dict(s="en", t="I like coffee.", at="3b"),
+            dict(s="mix", t="{y:kahvi} → {y:kahvi[sta]}", at="3c"),
+            dict(s="q", t='Think: joy "from" coffee', at="3c+think"),
+        ]),
+        dict(id="K", until="5a", visual="two more examples", lines=[
+            dict(s="h", t="Same ending 👇", at="4a"),
+            dict(s="fi", t="Pidän musiikista.", at="4b", sfx="pop"),
+            dict(s="en", t="I like music.", at="4b"),
+            dict(s="fi", t="Pidän Suomesta.", at="4c", sfx="pop"),
+            dict(s="en", t="I like Finland. (Suomi)", at="4c"),
+        ]),
+        dict(id="N", until="R1", visual="spoken-language variant", lines=[
+            dict(s="h", t="In everyday speech", at="5a"),
+            dict(s="fi", t="Tykkään kahvi{u:sta}.", at="5b", sfx="pop"),
+            dict(s="en", t="I like coffee. (casual)", at="5b"),
+        ]),
+        dict(id="Q", until="C", visual="quiz card", lines=[
+            dict(s="h", t="Quiz 🤔 chocolate =", at="R1"),
+            dict(s="mix", t="{y:suklaa} = chocolate", at="R2", sfx="pop"),
+        ]),
+        dict(id="Q2", until="C", visual="blank sentence card", lines=[
+            dict(s="q", t='Say "I like chocolate"', at="R3"),
+            dict(s="cp", t="Comment below 👇", at="R3"),
+            dict(s="fi", t="Pidän _____.", at="R3"),
+        ]),
+    ],
+    groups=[["W"], ["H"], ["K"], ["N"], ["Q", "Q2"]],
+    illustrations=[
+        dict(id="A", scene="like_coffee", under="H", size=(620, 270), at="3b", until="3c"),
+        dict(id="B", scene="music_finland", under="K", size=(660, 230), at="4b", until="5a", cues={"fi": "4c+Suomesta"}),
+        dict(id="C", scene="like_coffee", under="N", size=(620, 270), at="5b", until="R1"),
+    ],
+)

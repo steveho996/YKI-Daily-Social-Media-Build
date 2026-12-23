@@ -1,0 +1,61 @@
+# YKI-010 — Giving your opinion: Mielestäni... / Minun mielestäni... (SPK). VO text = script.
+EPISODE = dict(
+    id="YKI-010", series="SPK", slug="mielestani", tag="SPEAKING SIMULATOR #3",
+    title="Giving your opinion: Mielestäni / Minun mielestäni",
+    script_date="2026-12-23", qa="r1",
+    rows=[
+        ("1", "en", "Stuck on opinion questions? Start with this Finnish word."),
+        ("2", "en", "Speaking practice, YKI style. The question: is city life good?", {"snap": True}),
+        ("3a", "en", "Step one: in my opinion."),
+        ("3b", "fi", "Mielestäni kaupungissa on hyvä asua,", {"snap": True}),
+        ("3c", "en", "In my opinion, it's good to live in a city."),
+        ("3d", "en", "To stress \"my\", say:"),
+        ("3e", "fi", "Minun mielestäni. … Minun mielestäni."),
+        ("4a", "en", "Step two: a reason."),
+        ("4b", "fi", "koska palvelut ovat lähellä.", {"snap": True}),
+        ("4c", "en", "because services are close."),
+        ("5a", "en", "Step three: the other side."),
+        ("5b", "fi", "Toisaalta kaupungissa on melua.", {"snap": True}),
+        ("5c", "en", "On the other hand, there's noise in the city."),
+        ("R", "en", "City or countryside? Give your opinion in Finnish in the comments!"),
+        ("C", "en", "Follow for daily YKI prep."),
+    ],
+    hook=dict(row="1", lines=["Stuck on opinion", "questions? Start", "with this word"]),
+    cards=[
+        dict(id="T", until="3a", visual="question card", lines=[
+            dict(s="h", t="The question:", at="2"),
+            dict(s="h", t="is city life good?", at="2"),
+        ]),
+        dict(id="S1", until="4a", visual="step counter 1; the stressed form is added at 3e", lines=[
+            dict(s="h", t="1️⃣ YOUR OPINION", at="3a"),
+            dict(s="fi", t="{u:Mielestäni} kaupungissa", at="3b", sfx="pop"),
+            dict(s="fi", t="on hyvä asua,", at="3b"),
+            dict(s="en", t="In my opinion, it's good", at="3c"),
+            dict(s="en", t="to live in a city.", at="3c"),
+            dict(s="fi", t="Minun mielestäni", at="3e", sfx="pop"),
+            dict(s="en", t="In MY opinion (stress)", at="3e"),
+        ]),
+        dict(id="S2", until="5a", visual="step counter 2; 'koska' underlined", lines=[
+            dict(s="h", t="2️⃣ A REASON", at="4a"),
+            dict(s="fi", t="{u:koska} palvelut ovat lähellä.", at="4b", sfx="pop"),
+            dict(s="en", t="because services are close.", at="4c"),
+        ]),
+        dict(id="S3", until="R", visual="step counter 3; 'Toisaalta' underlined", lines=[
+            dict(s="h", t="3️⃣ THE OTHER SIDE", at="5a"),
+            dict(s="fi", t="{u:Toisaalta} kaupungissa", at="5b", sfx="pop"),
+            dict(s="fi", t="on melua.", at="5b"),
+            dict(s="en", t="On the other hand, there's", at="5c"),
+            dict(s="en", t="noise in the city.", at="5c"),
+        ]),
+        dict(id="RC", until="C", pulse=True, visual="recap card", lines=[
+            dict(s="q", t="City or countryside? 🤔", at="R"),
+            dict(s="cp", t="Your turn: comment below 👇", at="R"),
+        ]),
+    ],
+    groups=[["T"], ["S1"], ["S2"], ["S3"], ["RC"]],
+    illustrations=[
+        dict(id="A", scene="city_opinion", under="T", size=(780, 280), at="2+city", until="3a"),
+        dict(id="B", scene="koska_link", under="S2", size=(780, 260), at="4a", until="5a", cues={"koska": "4b"}),
+        dict(id="C", scene="city_noise", under="S3", size=(790, 260), at="5b", until="5c"),
+    ],
+)

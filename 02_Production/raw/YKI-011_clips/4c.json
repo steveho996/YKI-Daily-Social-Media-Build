@@ -1,0 +1,24 @@
+{
+ "meta": {
+  "text": "And the pharmacy:",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "And",
+   "s": 0.1,
+   "d": 0.2625
+  },
+  {
+   "text": "the",
+   "s": 0.375,
+   "d": 0.075
+  },
+  {
+   "text": "pharmacy",
+   "s": 0.4625,
+   "d": 0.7625
+  }
+ ]
+}

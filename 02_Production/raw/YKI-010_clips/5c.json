@@ -1,0 +1,54 @@
+{
+ "meta": {
+  "text": "On the other hand, there's noise in the city.",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "On",
+   "s": 0.075,
+   "d": 0.1125
+  },
+  {
+   "text": "the",
+   "s": 0.2,
+   "d": 0.075
+  },
+  {
+   "text": "other",
+   "s": 0.2875,
+   "d": 0.2375
+  },
+  {
+   "text": "hand",
+   "s": 0.5375,
+   "d": 0.475
+  },
+  {
+   "text": "there's",
+   "s": 1.4625,
+   "d": 0.2125
+  },
+  {
+   "text": "noise",
+   "s": 1.675,
+   "d": 0.4375
+  },
+  {
+   "text": "in",
+   "s": 2.125,
+   "d": 0.0625
+  },
+  {
+   "text": "the",
+   "s": 2.1875,
+   "d": 0.075
+  },
+  {
+   "text": "city",
+   "s": 2.2625,
+   "d": 0.425
+  }
+ ]
+}

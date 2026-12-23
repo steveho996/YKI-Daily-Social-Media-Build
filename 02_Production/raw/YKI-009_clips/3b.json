@@ -1,0 +1,19 @@
+{
+ "meta": {
+  "text": "Hyvä isännöitsijä!",
+  "voice": "fi-FI-NooraNeural",
+  "rate": "-15%"
+ },
+ "words": [
+  {
+   "text": "Hyvä",
+   "s": 0.106625,
+   "d": 0.33825
+  },
+  {
+   "text": "isännöitsijä",
+   "s": 0.518375,
+   "d": 1.0
+  }
+ ]
+}

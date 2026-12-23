@@ -1,0 +1,34 @@
+{
+ "meta": {
+  "text": "En valitettavasti pääse huomenna kurssille,",
+  "voice": "fi-FI-NooraNeural",
+  "rate": "-15%"
+ },
+ "words": [
+  {
+   "text": "En",
+   "s": 0.106625,
+   "d": 0.132333
+  },
+  {
+   "text": "valitettavasti",
+   "s": 0.253666,
+   "d": 0.941166
+  },
+  {
+   "text": "pääse",
+   "s": 1.209541,
+   "d": 0.455875
+  },
+  {
+   "text": "huomenna",
+   "s": 1.665458,
+   "d": 0.529416
+  },
+  {
+   "text": "kurssille",
+   "s": 2.209541,
+   "d": 0.794125
+  }
+ ]
+}

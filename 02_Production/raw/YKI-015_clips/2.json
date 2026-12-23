@@ -1,0 +1,49 @@
+{
+ "meta": {
+  "text": "Speaking practice, Yki style: book a doctor's appointment.",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "Speaking",
+   "s": 0.1,
+   "d": 0.45
+  },
+  {
+   "text": "practice",
+   "s": 0.5625,
+   "d": 0.5625
+  },
+  {
+   "text": "Yki",
+   "s": 1.35,
+   "d": 0.2375
+  },
+  {
+   "text": "style",
+   "s": 1.5875,
+   "d": 0.5
+  },
+  {
+   "text": "book",
+   "s": 2.625,
+   "d": 0.1625
+  },
+  {
+   "text": "a",
+   "s": 2.7875,
+   "d": 0.075
+  },
+  {
+   "text": "doctor's",
+   "s": 2.875,
+   "d": 0.3875
+  },
+  {
+   "text": "appointment",
+   "s": 3.2625,
+   "d": 0.5625
+  }
+ ]
+}

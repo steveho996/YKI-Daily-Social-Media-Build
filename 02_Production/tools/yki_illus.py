@@ -1278,6 +1278,417 @@ def s_coffee_friends(sc, lt, cues):
     steam(sc, 391, 62, 56, lt, gap=24)
 
 
+# ---------------------------------------------------------------- YKI-006–010 elements (fixed meanings, consistency log 2026-12-23)
+# jacket (mid-blue; navy zip, slate gap = broken zip) = the bought item;  loudspeaker (slate) + waves = public announcement
+# clock (navy rim, no digits) = time;  train (mid-blue) = train;  radiator (tint ribs, slate valve) = heating
+# envelope (tint, navy flap line) = formal email / letter
+
+
+@lru_cache(maxsize=8)
+def jacket(h, broken=False):
+    """Zip-up jacket, mid-blue. broken=True: the lower half of the zip gapes open and the slider hangs loose."""
+    S = SS
+    w = h * 1.12
+    im = layer(w * S, h * S)
+    d = ImageDraw.Draw(im)
+    P = lambda *xy: [(x * w * S, y * h * S) for x, y in xy]
+    dark = (0x2B, 0x4C, 0x8F)
+    d.polygon(P((0.27, 0.10), (0.10, 0.22), (0.0, 0.80), (0.15, 0.84), (0.27, 0.42)), fill=dark)
+    d.polygon(P((0.73, 0.10), (0.90, 0.22), (1.0, 0.80), (0.85, 0.84), (0.73, 0.42)), fill=dark)
+    d.rounded_rectangle([0.22 * w * S, 0.08 * h * S, 0.78 * w * S, 0.99 * h * S], radius=0.05 * h * S, fill=MID)
+    d.rounded_rectangle([0.36 * w * S, 0.0, 0.64 * w * S, 0.15 * h * S], radius=0.05 * h * S, fill=PRIMARY)
+    zw = int(0.035 * h * S)
+    if broken:
+        d.line(P((0.5, 0.04), (0.5, 0.45)), fill=GREY1, width=zw)
+        d.polygon(P((0.5, 0.42), (0.60, 0.99), (0.40, 0.99)), fill=WHITE)
+        for sx in (-1, 1):
+            d.line(P((0.5, 0.42), (0.5 + sx * 0.10, 0.99)), fill=SLATE, width=zw)
+        d.rounded_rectangle([0.455 * w * S, 0.40 * h * S, 0.545 * w * S, 0.52 * h * S], radius=0.02 * h * S, fill=SLATE_D)
+    else:
+        d.line(P((0.5, 0.04), (0.5, 0.97)), fill=GREY1, width=zw)
+        d.rounded_rectangle([0.46 * w * S, 0.13 * h * S, 0.54 * w * S, 0.24 * h * S], radius=0.02 * h * S, fill=SLATE_D)
+    for sx in (0.29, 0.60):
+        d.rounded_rectangle([sx * w * S, 0.64 * h * S, (sx + 0.10) * w * S, 0.67 * h * S], radius=4, fill=dark)
+    return im
+
+
+@lru_cache(maxsize=8)
+def loudspeaker(h):
+    """Station loudspeaker, slate horn opening to the right."""
+    S = SS
+    w = h * 1.15
+    im = layer(w * S, h * S)
+    d = ImageDraw.Draw(im)
+    d.rounded_rectangle([0, 0.32 * h * S, 0.36 * w * S, 0.68 * h * S], radius=0.06 * h * S, fill=SLATE_D)
+    d.polygon([(0.28 * w * S, 0.34 * h * S), (0.86 * w * S, 0.02 * h * S), (0.86 * w * S, 0.98 * h * S), (0.28 * w * S, 0.66 * h * S)], fill=SLATE)
+    d.rounded_rectangle([0.82 * w * S, 0, 0.94 * w * S, h * S - 1], radius=0.05 * h * S, fill=SLATE_D)
+    return im
+
+
+def clock(r, minutes, late=0.0):
+    """Round clock, navy rim, 12 plain ticks, no digits; `late` minutes after `minutes` are shaded with the tint."""
+    S = SS
+    im = layer(2 * r * S, 2 * r * S)
+    d = ImageDraw.Draw(im)
+    c = r * S
+    d.ellipse([0, 0, 2 * c - 1, 2 * c - 1], fill=PRIMARY)
+    q = r * 0.86 * S
+    d.ellipse([c - q, c - q, c + q, c + q], fill=WHITE)
+    if late > 0.05:
+        a0 = -90 + minutes * 6
+        d.pieslice([c - q, c - q, c + q, c + q], a0, a0 + late * 6, fill=PAINT)
+    for k in range(12):
+        a = math.radians(30 * k)
+        d.line([(c + r * 0.72 * S * math.cos(a), c + r * 0.72 * S * math.sin(a)), (c + r * 0.80 * S * math.cos(a), c + r * 0.80 * S * math.sin(a))],
+               fill=SLATE, width=int(r * 0.05 * S))
+    m = minutes + late
+    for ang, ln, wd in ((math.radians(-90 + (10 + m / 60) * 30), 0.42, 0.10), (math.radians(-90 + m * 6), 0.64, 0.07)):
+        d.line([(c, c), (c + r * ln * S * math.cos(ang), c + r * ln * S * math.sin(ang))], fill=TEXT, width=int(r * wd * S))
+    d.ellipse([c - r * 0.08 * S, c - r * 0.08 * S, c + r * 0.08 * S, c + r * 0.08 * S], fill=TEXT)
+    return im
+
+
+@lru_cache(maxsize=8)
+def train(w, h):
+    """Train carriage from the side, mid-blue, nose to the right, three windows, slate wheels."""
+    S = SS
+    im = layer(w * S, h * S)
+    d = ImageDraw.Draw(im)
+    b = 0.84 * h
+    d.rounded_rectangle([0, 0, 0.8 * w * S, b * S], radius=0.1 * h * S, fill=MID)
+    d.polygon([(0.7 * w * S, 0), (0.84 * w * S, 0), (0.99 * w * S, 0.55 * h * S), (0.99 * w * S, b * S), (0.7 * w * S, b * S)], fill=MID)
+    d.rectangle([0, 0.60 * h * S, 0.99 * w * S, 0.69 * h * S], fill=PRIMARY)
+    for x in (0.06, 0.26, 0.46):
+        d.rounded_rectangle([x * w * S, 0.17 * h * S, (x + 0.15) * w * S, 0.48 * h * S], radius=0.05 * h * S, fill=TINT)
+    d.polygon([(0.72 * w * S, 0.17 * h * S), (0.82 * w * S, 0.17 * h * S), (0.91 * w * S, 0.48 * h * S), (0.72 * w * S, 0.48 * h * S)], fill=TINT)
+    for x in (0.14, 0.32, 0.62, 0.80):
+        r = 0.12 * h
+        d.ellipse([(x * w - r) * S, (h - 2 * r - 1) * S, (x * w + r) * S, (h - 1) * S], fill=SLATE_D)
+    return im
+
+
+@lru_cache(maxsize=4)
+def radiator(w, h):
+    """Wall radiator: seven light ribs, slate frame bars and valve."""
+    S = SS
+    im = layer(w * S, h * S)
+    d = ImageDraw.Draw(im)
+    d.rounded_rectangle([0.02 * w * S, 0.16 * h * S, 0.98 * w * S, 0.24 * h * S], radius=6, fill=SLATE)
+    d.rounded_rectangle([0.02 * w * S, 0.76 * h * S, 0.98 * w * S, 0.84 * h * S], radius=6, fill=SLATE)
+    for k in range(7):
+        x = (0.07 + 0.118 * k) * w
+        d.rounded_rectangle([x * S, 0, (x + 0.09 * w) * S, (h - 1) * S], radius=0.04 * w * S, fill=GREY2)
+        d.rounded_rectangle([(x + 0.015 * w) * S, 0.05 * h * S, (x + 0.05 * w) * S, 0.95 * h * S], radius=0.02 * w * S, fill=TINT)
+    d.rounded_rectangle([0.90 * w * S, 0.08 * h * S, (w - 1) * S, 0.32 * h * S], radius=0.03 * w * S, fill=SLATE_D)
+    return im
+
+
+@lru_cache(maxsize=4)
+def envelope(w, h):
+    S = SS
+    im = layer(w * S, h * S)
+    d = ImageDraw.Draw(im)
+    d.rounded_rectangle([0, 0, w * S - 1, h * S - 1], radius=0.08 * h * S, fill=TINT)
+    lw = int(0.045 * h * S)
+    d.line([(0.04 * w * S, 0.08 * h * S), (0.5 * w * S, 0.58 * h * S), (0.96 * w * S, 0.08 * h * S)], fill=PRIMARY, width=lw, joint="curve")
+    d.rounded_rectangle([0, 0, w * S - 1, h * S - 1], radius=0.08 * h * S, outline=PRIMARY, width=lw)
+    return im
+
+
+def rails(sc, x0, x1, y):
+    im = layer((x1 - x0) * SS, 10 * SS)
+    ImageDraw.Draw(im).rounded_rectangle([0, 0, im.width - 1, im.height - 1], radius=5 * SS, fill=SLATE)
+    sc.put(im, (x0 + x1) / 2, y)
+
+
+# ---------------------------------------------------------------- YKI-006 scenes
+def s_broken_jacket(sc, lt, cues):
+    """The new jacket with a broken zip (the zip gapes open), beside the learner 😕."""
+    sc.put(learner("😕", 130), 170, 130 + 2 * math.sin(BOB * lt))
+    sc.put(jacket(205, True), 500, 118)
+
+
+def s_shop_talk(sc, lt, cues):
+    """'Anteeksi, minulla on ongelma': the learner speaks (sound waves going out) to the shop assistant (second person)."""
+    b = 2 * math.sin(BOB * lt)
+    sc.put(learner("🙂", 130), 130, 130 + b)
+    sound_arcs(sc, 236, 96, lt, direction=1, span=170, h=120)
+    sc.put(second_person("🙂", 130), 620, 130 - b)
+
+
+def s_swap_jacket(sc, lt, cues):
+    """'Voisinko vaihtaa sen uuteen?': the broken jacket, an arrow, and a new jacket with a whole zip, popping on 'uuteen'."""
+    sc.put(jacket(196, True), 150, 112)
+    sc.put(arrow(130, 22, PRIMARY), 370, 112, alpha=prog(lt, cues.get("swap", 0.6), 0.25))
+    x = prog(lt, cues.get("new", 1.2), 0.25)
+    sc.put(jacket(196, False), 590, 112, scale=popc(x), alpha=min(1.0, 3 * x))
+
+
+# ---------------------------------------------------------------- YKI-007 scenes
+def s_station_listen(sc, lt, cues):
+    """Listening: the station loudspeaker sends sound waves to the learner (waves going in = listening)."""
+    sc.put(loudspeaker(170), 130, 118)
+    sound_arcs(sc, 240, 118, lt, direction=1, span=200, h=150)
+    sc.put(learner("🙂", 140), 640, 136 + 2 * math.sin(BOB * lt))
+
+
+def s_late_clock(sc, lt, cues):
+    """'myöhässä' (late): a clock without digits; the minute hand moves on by ten minutes and the lateness is shaded."""
+    e = eio(prog(lt, 0.4, 0.6))
+    sc.put(clock(102, 0, 10 * e), 150, 110)
+
+
+def s_train_leaves(sc, lt, cues):
+    """'lähtee' (leaves): the train rolls forward along the track once, then rests."""
+    e = eio(prog(lt, 0.35, 0.6))
+    rails(sc, 40, 740, 196)
+    sc.put(train(400, 150), 255 + 250 * e, 116)
+
+
+def s_train_track(sc, lt, cues):
+    """'raiteelta' (from the track): the train stands on its track and a map pin marks the track (this place)."""
+    rails(sc, 40, 740, 214)
+    sc.put(train(330, 124), 230, 148)
+    x = prog(lt, 0.3, 0.25)
+    sc.put(pin(150), 580, 130, scale=popc(x), alpha=min(1.0, 3 * x))
+
+
+# ---------------------------------------------------------------- YKI-008 scenes
+def s_coffee_some(sc, lt, cues):
+    """'Juon kahvia' (some coffee, no exact amount): one steaming coffee cup."""
+    sc.put(coffee_cup(170), 220, 170)
+    steam(sc, 211, 22, 62, lt)
+
+
+def s_water_bread(sc, lt, cues):
+    """'Juon vettä' … 'Syön leipää': a glass of water; the bread pops on 'leipää'."""
+    sc.put(glass(130, 176, 0.72, 2 * math.pi * 0.7 * lt), 230, 108)
+    x = prog(lt, cues.get("bread", 2.0), 0.25)
+    sc.put(emoji_img("🍞", 172), 500, 110, scale=popc(x), alpha=min(1.0, 3 * x))
+
+
+def s_whole_coffee(sc, lt, cues):
+    """'Juon kahvin' (the whole coffee): the same coffee cup; the steam stops and the cup is empty at the end (all of it is drunk)."""
+    e = eio(prog(lt, cues.get("drink", 0.5), 0.9))
+    h = 170
+    sc.put(coffee_cup(h), 220, 170)
+    if e < 1: steam(sc, 211, 22 + 20 * e, max(8, 62 * (1 - e)), lt)
+    if e > 0:                                             # the coffee in the opening gives way to the empty cup
+        cx, bw, S = h * 1.5 * 0.45, h * 0.98, SS
+        im = layer(h * 1.5 * S, h * S)
+        ImageDraw.Draw(im).ellipse([(cx - bw / 2 + h * 0.06) * S, h * 0.06 * S, (cx + bw / 2 - h * 0.06) * S, h * 0.22 * S], fill=WHITE)
+        sc.put(im, 220, 170, alpha=e)
+
+
+# ---------------------------------------------------------------- YKI-009 scenes
+def s_cold_radiator(sc, lt, cues):
+    """'patteri on ollut rikki' (the radiator is broken): a radiator with one ice-blue snowflake (= cold)."""
+    sc.put(radiator(290, 180), 220, 110)
+    sc.put(flake(120), 510, 110, angle=8 * math.sin(2 * math.pi * 0.7 * lt))
+
+
+def s_email_task(sc, lt, cues):
+    """'a formal complaint': the learner 😕 and an envelope (= formal email)."""
+    sc.put(learner("😕", 140), 160, 140 + 2 * math.sin(BOB * lt))
+    sc.put(envelope(240, 160), 500, 130)
+
+
+def s_fix_radiator(sc, lt, cues):
+    """'Voisitteko lähettää huollon paikalle?': the wrench (= huolto, maintenance) beside the radiator; it turns its nut once."""
+    e = eio(prog(lt, cues.get("fix", 0.6), 0.6))
+    sc.put(radiator(290, 180), 220, 112)
+    a = 62 - 34 * e
+    sc.put(wrench(270), 470, 88, angle=a)
+    sc.put(hex_nut(26), 470, 88, angle=a + 30)
+
+
+# ---------------------------------------------------------------- YKI-010 scenes
+def city(sc, x, y, k=1.0):
+    """City = a group of buildings on a ground line."""
+    for dx, w, h, fl, co in ((-150, 110, 150, 3, 2), (0, 140, 200, 4, 3), (145, 110, 128, 3, 2)):
+        sc.put(building(int(w * k), int(h * k), floors=fl, cols=co), x + dx * k, y - h * k / 2)
+    rails(sc, x - 225 * k, x + 225 * k, y)
+
+
+def s_city_opinion(sc, lt, cues):
+    """The question about city life: the learner beside a city (a group of buildings)."""
+    sc.put(learner("🙂", 140), 130, 140 + 2 * math.sin(BOB * lt))
+    city(sc, 520, 226)
+
+
+def s_city_like(sc, lt, cues):
+    """'Mielestäni kaupungissa on hyvä asua': the city and a warm heart (= I like it), popping on 'hyvä'."""
+    city(sc, 300, 216)
+    x = prog(lt, cues.get("good", 1.2), 0.25)
+    sc.put(warm_heart(140), 640, 110 + 2 * math.sin(BOB * lt), scale=popc(x), alpha=min(1.0, 3 * x))
+
+
+def s_city_noise(sc, lt, cues):
+    """'kaupungissa on melua' (there is noise in the city): sound waves leave the city and reach the learner 😣."""
+    city(sc, 225, 216, 0.95)
+    sound_arcs(sc, 440, 110, lt, direction=1, span=130, h=140)
+    sc.put(learner("😣", 130), 670, 130 + 2 * math.sin(BOB * lt))
+
+
+# ---------------------------------------------------------------- YKI-011–015 elements
+# health sign (white cross on a mid-blue plate) = health care (health centre / pharmacy);  💊 = medicine / pharmacy
+# prescription = white sheet with the health sign and ink lines;  phone (navy, light bars) + waves = phone call / voicemail
+@lru_cache(maxsize=8)
+def health_sign(px):
+    S = SS
+    im = layer(px * S, px * S)
+    d = ImageDraw.Draw(im)
+    d.rounded_rectangle([0, 0, px * S - 1, px * S - 1], radius=0.2 * px * S, fill=MID)
+    a, b = 0.38, 0.62
+    d.rounded_rectangle([a * px * S, 0.18 * px * S, b * px * S, 0.82 * px * S], radius=0.03 * px * S, fill=WHITE)
+    d.rounded_rectangle([0.18 * px * S, a * px * S, 0.82 * px * S, b * px * S], radius=0.03 * px * S, fill=WHITE)
+    return im
+
+
+@lru_cache(maxsize=4)
+def rx_sheet(w, h):
+    im, d = _shadowed_sheet(w, h, radius=12)
+    S = SS
+    sg = health_sign(int(w * 0.3))
+    im.alpha_composite(sg, (int(w * 0.1 * S), int(h * 0.1 * S)))
+    for k, f in enumerate((0.78, 0.6, 0.7)):
+        y = h * (0.5 + 0.15 * k)
+        d.rounded_rectangle([w * 0.1 * S, y * S, w * (0.1 + f) * S, (y + h * 0.05) * S], radius=6, fill=SLATE)
+    return im
+
+
+@lru_cache(maxsize=4)
+def phone(h):
+    S = SS
+    w = h * 0.54
+    im = layer(w * S, h * S)
+    d = ImageDraw.Draw(im)
+    d.rounded_rectangle([0, 0, w * S - 1, h * S - 1], radius=0.12 * h * S, fill=PRIMARY)
+    d.rounded_rectangle([0.09 * w * S, 0.09 * h * S, 0.91 * w * S, 0.88 * h * S], radius=0.05 * h * S, fill=TINT)
+    for k, f in enumerate((0.6, 0.45)):
+        y = h * (0.34 + 0.16 * k)
+        d.rounded_rectangle([0.2 * w * S, y * S, (0.2 + f) * w * S, (y + 0.06 * h) * S], radius=6, fill=MID)
+    return im
+
+
+def cal_dot(sc, w, h, cx, cy, r, c, alpha=1.0, scale=1.0, col=MID):
+    dx, dy = calendar_cell(w, h, r, c)
+    n = 46
+    dot = layer(n * SS, n * SS)
+    ImageDraw.Draw(dot).ellipse([0, 0, n * SS - 1, n * SS - 1], fill=col)
+    sc.put(dot, cx - w / 2 + dx, cy - h / 2 + dy, scale=scale, alpha=alpha)
+
+
+def s_fever(sc, lt, cues):
+    """'kuume' (fever): the ill learner 🤒 and a thermometer whose level rises once."""
+    sc.put(learner("🤒", 140), 200, 140 + 2 * math.sin(BOB * lt))
+    sc.put(thermometer(206, 0.25 + 0.6 * eio(prog(lt, 0.4, 0.6)), (0xF9, 0x73, 0x16)), 470, 122)
+
+
+def s_health_centre(sc, lt, cues):
+    """'terveyskeskus' (health centre): a building with the health sign beside it."""
+    sc.put(building(230, 206, floors=3, cols=4), 190, 116)
+    x = prog(lt, 0.35, 0.25)
+    sc.put(health_sign(130), 460, 116, scale=popc(x), alpha=min(1.0, 3 * x))
+
+
+def s_booking(sc, lt, cues):
+    """An appointment: a calendar page; one mid-blue dot pops on a weekday (column 2 = tiistai)."""
+    w, h, cx, cy = 390, 204, 220, 115
+    sc.put(calendar_page(w, h), cx + 5, cy + 5)
+    x = prog(lt, cues.get("dot", 0.6), 0.25)
+    if x > 0: cal_dot(sc, w, h, cx, cy, 1, 1, min(1.0, 3 * x), popc(x))
+
+
+def s_prescription(sc, lt, cues):
+    """'resepti' (prescription): a sheet with the health sign and written lines."""
+    sc.put(rx_sheet(170, 210), 200, 118)
+
+
+def s_pharmacy(sc, lt, cues):
+    """'apteekki' (pharmacy): the health sign and medicine 💊."""
+    sc.put(health_sign(170), 180, 110)
+    x = prog(lt, 0.35, 0.25)
+    sc.put(emoji_img("💊", 160), 440, 110, scale=popc(x), alpha=min(1.0, 3 * x))
+
+
+def s_like_coffee(sc, lt, cues):
+    """'Pidän kahvista' (I like coffee): the coffee cup and a warm heart (= like), popping on the verb."""
+    sc.put(coffee_cup(160), 190, 172)
+    steam(sc, 181, 30, 58, lt)
+    x = prog(lt, 0.3, 0.25)
+    sc.put(warm_heart(140), 460, 142 + 2 * math.sin(BOB * lt), scale=popc(x), alpha=min(1.0, 3 * x))
+
+
+def s_music_finland(sc, lt, cues):
+    """'Pidän musiikista' … 'Pidän Suomesta': a music note 🎵; the Finnish flag pops on 'Suomesta'."""
+    sc.put(emoji_img("🎵", 150), 190, 110)
+    x = prog(lt, cues.get("fi", 2.0), 0.25)
+    sc.put(fi_flag(200, 200), 480, 112, scale=popc(x), alpha=min(1.0, 3 * x))
+
+
+def s_class_message(sc, lt, cues):
+    """The task: the learner 😕 and a phone with a private message (to the teacher)."""
+    sc.put(learner("😕", 140), 160, 140 + 2 * math.sin(BOB * lt))
+    sc.put(phone(206), 460, 116)
+
+
+def s_doctor_reason(sc, lt, cues):
+    """'koska minulla on lääkäriaika' (a doctor's appointment): the calendar with one dot, and the health sign."""
+    w, h, cx, cy = 390, 204, 220, 115
+    sc.put(calendar_page(w, h), cx + 5, cy + 5)
+    x = prog(lt, cues.get("dot", 0.8), 0.25)
+    if x > 0:
+        cal_dot(sc, w, h, cx, cy, 1, 1, min(1.0, 3 * x), popc(x))
+        sc.put(health_sign(140), 560, 116, scale=popc(x), alpha=min(1.0, 3 * x))
+
+
+def s_phone_listen(sc, lt, cues):
+    """Listening to a voicemail: sound waves go from the phone to the learner."""
+    sc.put(phone(206), 140, 120)
+    sound_arcs(sc, 215, 118, lt, direction=1, span=200, h=150)
+    sc.put(learner("🙂", 140), 640, 136 + 2 * math.sin(BOB * lt))
+
+
+def s_moved(sc, lt, cues):
+    """'siirretty' (moved): on the calendar the dot slides from one weekday to a later one."""
+    w, h, cx, cy = 390, 204, 220, 115
+    sc.put(calendar_page(w, h), cx + 5, cy + 5)
+    e = eio(prog(lt, 0.5, 0.6))
+    cal_dot(sc, w, h, cx, cy, 1, 1, col=PAINT)
+    cal_dot(sc, w, h, cx, cy, 1, 1 + 2 * e)
+
+
+def s_thursday(sc, lt, cues):
+    """'torstaina' (on Thursday): the dot is in column 4 (weeks start on Monday)."""
+    w, h, cx, cy = 390, 204, 220, 115
+    sc.put(calendar_page(w, h), cx + 5, cy + 5)
+    x = prog(lt, 0.3, 0.25)
+    if x > 0: cal_dot(sc, w, h, cx, cy, 1, 3, min(1.0, 3 * x), popc(x))
+
+
+def s_nine_clock(sc, lt, cues):
+    """'kello yhdeksän' (nine o'clock): the clock without digits shows nine."""
+    S, r = SS, 102
+    im = clock(r, 0)
+    d = ImageDraw.Draw(im)
+    c = r * S
+    q = r * 0.70 * S
+    d.ellipse([c - q, c - q, c + q, c + q], fill=WHITE)
+    d.line([(c, c), (c - r * 0.42 * S, c)], fill=TEXT, width=int(r * 0.10 * S))
+    d.line([(c, c), (c, c - r * 0.64 * S)], fill=TEXT, width=int(r * 0.07 * S))
+    d.ellipse([c - r * 0.08 * S, c - r * 0.08 * S, c + r * 0.08 * S, c + r * 0.08 * S], fill=TEXT)
+    sc.put(im, 150, 110)
+
+
+def s_call_doctor(sc, lt, cues):
+    """A phone call: the learner speaks (sound waves going out) into the phone; the health sign shows who is called."""
+    sc.put(learner("🙂", 130), 120, 130 + 2 * math.sin(BOB * lt))
+    sound_arcs(sc, 222, 96, lt, direction=1, span=150, h=120)
+    sc.put(phone(200), 470, 114)
+    sc.put(health_sign(140), 660, 114)
+
+
 SCENES = {
     "hook_shiver": s_hook_shiver, "frozen_person": s_frozen_person, "heart_touch": s_heart_touch,
     "feel_cold": s_feel_cold, "at_me": s_at_me, "hot": s_hot, "hungry": s_hungry,
@@ -1293,6 +1704,10 @@ SCENES = {
     "paint_roller": s_paint_roller, "block_roller": s_block_roller,
     # YKI-005 v1
     "coffee_task": s_coffee_task, "ill_learner": s_ill_learner, "new_day": s_new_day, "coffee_friends": s_coffee_friends,
+    # YKI-006 – YKI-010
+    "broken_jacket": s_broken_jacket, "shop_talk": s_shop_talk, "swap_jacket": s_swap_jacket, "station_listen": s_station_listen, "late_clock": s_late_clock, "train_leaves": s_train_leaves, "train_track": s_train_track, "coffee_some": s_coffee_some, "water_bread": s_water_bread, "whole_coffee": s_whole_coffee, "cold_radiator": s_cold_radiator, "email_task": s_email_task, "fix_radiator": s_fix_radiator, "city_opinion": s_city_opinion, "city_like": s_city_like, "city_noise": s_city_noise,
+    # YKI-011 – YKI-015
+    "fever": s_fever, "health_centre": s_health_centre, "booking": s_booking, "prescription": s_prescription, "pharmacy": s_pharmacy, "like_coffee": s_like_coffee, "music_finland": s_music_finland, "class_message": s_class_message, "doctor_reason": s_doctor_reason, "phone_listen": s_phone_listen, "moved": s_moved, "thursday": s_thursday, "nine_clock": s_nine_clock, "call_doctor": s_call_doctor,
 }
 
 

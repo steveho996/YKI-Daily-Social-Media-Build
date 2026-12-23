@@ -1,0 +1,44 @@
+{
+ "meta": {
+  "text": "Could you send the homework by email?",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "Could",
+   "s": 0.0875,
+   "d": 0.1375
+  },
+  {
+   "text": "you",
+   "s": 0.225,
+   "d": 0.1
+  },
+  {
+   "text": "send",
+   "s": 0.3375,
+   "d": 0.275
+  },
+  {
+   "text": "the",
+   "s": 0.625,
+   "d": 0.05
+  },
+  {
+   "text": "homework",
+   "s": 0.6875,
+   "d": 0.4875
+  },
+  {
+   "text": "by",
+   "s": 1.1875,
+   "d": 0.25
+  },
+  {
+   "text": "email",
+   "s": 1.5,
+   "d": 0.525
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "meta": {
+  "text": "Heating broken? Email your building manager in Finnish.",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "Heating",
+   "s": 0.05,
+   "d": 0.2625
+  },
+  {
+   "text": "broken",
+   "s": 0.325,
+   "d": 0.4375
+  },
+  {
+   "text": "Email",
+   "s": 1.1125,
+   "d": 0.3875
+  },
+  {
+   "text": "your",
+   "s": 1.5125,
+   "d": 0.1375
+  },
+  {
+   "text": "building",
+   "s": 1.6625,
+   "d": 0.325
+  },
+  {
+   "text": "manager",
+   "s": 2.0,
+   "d": 0.475
+  },
+  {
+   "text": "in",
+   "s": 2.4875,
+   "d": 0.15
+  },
+  {
+   "text": "Finnish",
+   "s": 2.65,
+   "d": 0.55
+  }
+ ]
+}

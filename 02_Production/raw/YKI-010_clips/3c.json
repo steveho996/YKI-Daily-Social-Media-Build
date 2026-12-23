@@ -1,0 +1,59 @@
+{
+ "meta": {
+  "text": "In my opinion, it's good to live in a city.",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "In",
+   "s": 0.0875,
+   "d": 0.1125
+  },
+  {
+   "text": "my",
+   "s": 0.2125,
+   "d": 0.175
+  },
+  {
+   "text": "opinion",
+   "s": 0.4,
+   "d": 0.5375
+  },
+  {
+   "text": "it's",
+   "s": 1.1,
+   "d": 0.175
+  },
+  {
+   "text": "good",
+   "s": 1.2875,
+   "d": 0.15
+  },
+  {
+   "text": "to",
+   "s": 1.4375,
+   "d": 0.0875
+  },
+  {
+   "text": "live",
+   "s": 1.5375,
+   "d": 0.2125
+  },
+  {
+   "text": "in",
+   "s": 1.7625,
+   "d": 0.0625
+  },
+  {
+   "text": "a",
+   "s": 1.8375,
+   "d": 0.05
+  },
+  {
+   "text": "city",
+   "s": 1.9,
+   "d": 0.4125
+  }
+ ]
+}

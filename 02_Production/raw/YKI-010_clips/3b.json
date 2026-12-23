@@ -1,0 +1,34 @@
+{
+ "meta": {
+  "text": "Mielestäni kaupungissa on hyvä asua,",
+  "voice": "fi-FI-NooraNeural",
+  "rate": "-15%"
+ },
+ "words": [
+  {
+   "text": "Mielestäni",
+   "s": 0.106625,
+   "d": 0.66175
+  },
+  {
+   "text": "kaupungissa",
+   "s": 0.768375,
+   "d": 0.867666
+  },
+  {
+   "text": "on",
+   "s": 1.65075,
+   "d": 0.205875
+  },
+  {
+   "text": "hyvä",
+   "s": 1.856625,
+   "d": 0.382333
+  },
+  {
+   "text": "asua",
+   "s": 2.283083,
+   "d": 0.544125
+  }
+ ]
+}

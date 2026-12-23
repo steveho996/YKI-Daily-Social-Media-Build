@@ -1,0 +1,64 @@
+{
+ "meta": {
+  "text": "I drink coffee, or, I'm drinking coffee. This is the partitive.",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "I",
+   "s": 0.1,
+   "d": 0.1125
+  },
+  {
+   "text": "drink",
+   "s": 0.225,
+   "d": 0.225
+  },
+  {
+   "text": "coffee",
+   "s": 0.45,
+   "d": 0.5375
+  },
+  {
+   "text": "or",
+   "s": 1.4375,
+   "d": 0.4125
+  },
+  {
+   "text": "I'm",
+   "s": 2.0625,
+   "d": 0.1
+  },
+  {
+   "text": "drinking",
+   "s": 2.175,
+   "d": 0.2875
+  },
+  {
+   "text": "coffee",
+   "s": 2.475,
+   "d": 0.5125
+  },
+  {
+   "text": "This",
+   "s": 3.3875,
+   "d": 0.25
+  },
+  {
+   "text": "is",
+   "s": 3.65,
+   "d": 0.125
+  },
+  {
+   "text": "the",
+   "s": 3.7875,
+   "d": 0.0875
+  },
+  {
+   "text": "partitive",
+   "s": 3.8875,
+   "d": 0.6625
+  }
+ ]
+}

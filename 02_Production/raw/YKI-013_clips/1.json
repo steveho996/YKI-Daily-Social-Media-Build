@@ -1,0 +1,49 @@
+{
+ "meta": {
+  "text": "Missing class? Send your teacher this Finnish message.",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "Missing",
+   "s": 0.05,
+   "d": 0.3125
+  },
+  {
+   "text": "class",
+   "s": 0.375,
+   "d": 0.5625
+  },
+  {
+   "text": "Send",
+   "s": 1.275,
+   "d": 0.3875
+  },
+  {
+   "text": "your",
+   "s": 1.6625,
+   "d": 0.0875
+  },
+  {
+   "text": "teacher",
+   "s": 1.7625,
+   "d": 0.3625
+  },
+  {
+   "text": "this",
+   "s": 2.1375,
+   "d": 0.2375
+  },
+  {
+   "text": "Finnish",
+   "s": 2.3875,
+   "d": 0.3125
+  },
+  {
+   "text": "message",
+   "s": 2.7125,
+   "d": 0.6
+  }
+ ]
+}

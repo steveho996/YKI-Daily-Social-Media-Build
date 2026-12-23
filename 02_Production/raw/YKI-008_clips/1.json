@@ -1,0 +1,49 @@
+{
+ "meta": {
+  "text": "Drinking coffee in Finnish? Fix this tiny mistake.",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "Drinking",
+   "s": 0.0875,
+   "d": 0.325
+  },
+  {
+   "text": "coffee",
+   "s": 0.4125,
+   "d": 0.4375
+  },
+  {
+   "text": "in",
+   "s": 0.8625,
+   "d": 0.1
+  },
+  {
+   "text": "Finnish",
+   "s": 0.975,
+   "d": 0.55
+  },
+  {
+   "text": "Fix",
+   "s": 1.8625,
+   "d": 0.3625
+  },
+  {
+   "text": "this",
+   "s": 2.225,
+   "d": 0.275
+  },
+  {
+   "text": "tiny",
+   "s": 2.5125,
+   "d": 0.475
+  },
+  {
+   "text": "mistake",
+   "s": 3.0,
+   "d": 0.6
+  }
+ ]
+}

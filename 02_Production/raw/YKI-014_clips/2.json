@@ -1,0 +1,49 @@
+{
+ "meta": {
+  "text": "Yki-style listening practice. When is your new appointment?",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "Yki-style",
+   "s": 0.0875,
+   "d": 0.675
+  },
+  {
+   "text": "listening",
+   "s": 0.7625,
+   "d": 0.4
+  },
+  {
+   "text": "practice",
+   "s": 1.175,
+   "d": 0.7
+  },
+  {
+   "text": "When",
+   "s": 2.2625,
+   "d": 0.1125
+  },
+  {
+   "text": "is",
+   "s": 2.375,
+   "d": 0.125
+  },
+  {
+   "text": "your",
+   "s": 2.5125,
+   "d": 0.0875
+  },
+  {
+   "text": "new",
+   "s": 2.6125,
+   "d": 0.1375
+  },
+  {
+   "text": "appointment",
+   "s": 2.7625,
+   "d": 0.575
+  }
+ ]
+}

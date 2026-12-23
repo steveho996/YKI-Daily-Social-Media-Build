@@ -1,0 +1,19 @@
+{
+ "meta": {
+  "text": "Minun mielestäni.",
+  "voice": "fi-FI-NooraNeural",
+  "rate": "-15%"
+ },
+ "words": [
+  {
+   "text": "Minun",
+   "s": 0.106625,
+   "d": 0.323541
+  },
+  {
+   "text": "mielestäni",
+   "s": 0.444833,
+   "d": 0.867666
+  }
+ ]
+}

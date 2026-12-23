@@ -1,0 +1,49 @@
+{
+ "meta": {
+  "text": "Sick in Finland? Learn these six Finnish words.",
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%"
+ },
+ "words": [
+  {
+   "text": "Sick",
+   "s": 0.0625,
+   "d": 0.2125
+  },
+  {
+   "text": "in",
+   "s": 0.2875,
+   "d": 0.1125
+  },
+  {
+   "text": "Finland",
+   "s": 0.4,
+   "d": 0.45
+  },
+  {
+   "text": "Learn",
+   "s": 1.2125,
+   "d": 0.3125
+  },
+  {
+   "text": "these",
+   "s": 1.525,
+   "d": 0.2125
+  },
+  {
+   "text": "six",
+   "s": 1.7375,
+   "d": 0.375
+  },
+  {
+   "text": "Finnish",
+   "s": 2.1125,
+   "d": 0.3
+  },
+  {
+   "text": "words",
+   "s": 2.4125,
+   "d": 0.5375
+  }
+ ]
+}
