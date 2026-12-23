@@ -19,21 +19,21 @@ This repository holds the scripts, brand rules, quality reviews and Python rende
 | YKI-003 | Speaking Simulator | *Kerro kodistasi* (tell about your home) | Approved |
 | YKI-004 | YKI Words | 6 housing words | Approved |
 | YKI-005 | Writing Templates | Cancelling a meeting with a friend | Approved |
-| YKI-006 | Speaking Simulator | Speaking task: Complain politely in a shop | Made, waiting for the listening check |
-| YKI-007 | Listening Challenge | Listening challenge: train station announcement | Made, waiting for the listening check |
-| YKI-008 | Common Mistakes | Partitive mistake: Juon kahvi vs Juon kahvia | Made, waiting for the listening check |
-| YKI-009 | Writing Templates | Formal email template: complaint to the building manager | Made, waiting for the listening check |
-| YKI-010 | Speaking Simulator | Giving your opinion: Mielestäni... / Minun mielestäni... | Made, waiting for the listening check |
-| YKI-011 | YKI Words | 6 health words for YKI (terveys) | Made, waiting for the listening check |
-| YKI-012 | Common Mistakes | Pidän kahvi vs Pidän kahvista (I like coffee) | Made, waiting for the listening check |
-| YKI-013 | Writing Templates | Message template: tell your teacher you can't come to class | Made, waiting for the listening check |
-| YKI-014 | Listening Challenge | Listening challenge: a voicemail from the dentist | Made, waiting for the listening check |
-| YKI-015 | Speaking Simulator | Speaking task: call and book a doctor's appointment | Made, waiting for the listening check |
-| YKI-016 | YKI Explained | YKI goes digital in 2027: what changes and what stays | Made, waiting for the listening check |
-| YKI-017 | YKI Words | 6 work words for YKI (työ) | Made, waiting for the listening check |
-| YKI-018 | Speaking Simulator | Speaking task: talk about your free time | Made, waiting for the listening check |
-| YKI-019 | Common Mistakes | Menen kaupassa vs Menen kauppaan (going to / being at) | Made, waiting for the listening check |
-| YKI-020 | Writing Templates | Informal message template: invite a friend to your birthday party | Made, waiting for the listening check |
+| YKI-006 | Speaking Simulator | Speaking task: Complain politely in a shop | Approved |
+| YKI-007 | Listening Challenge | Listening challenge: train station announcement | Approved |
+| YKI-008 | Common Mistakes | Partitive mistake: Juon kahvi vs Juon kahvia | Approved |
+| YKI-009 | Writing Templates | Formal email template: complaint to the building manager | Approved |
+| YKI-010 | Speaking Simulator | Giving your opinion: Mielestäni... / Minun mielestäni... | Approved |
+| YKI-011 | YKI Words | 6 health words for YKI (terveys) | Approved |
+| YKI-012 | Common Mistakes | Pidän kahvi vs Pidän kahvista (I like coffee) | Approved |
+| YKI-013 | Writing Templates | Message template: tell your teacher you can't come to class | Approved |
+| YKI-014 | Listening Challenge | Listening challenge: a voicemail from the dentist | Approved |
+| YKI-015 | Speaking Simulator | Speaking task: call and book a doctor's appointment | Approved |
+| YKI-016 | YKI Explained | YKI goes digital in 2027: what changes and what stays | Approved |
+| YKI-017 | YKI Words | 6 work words for YKI (työ) | Approved |
+| YKI-018 | Speaking Simulator | Speaking task: talk about your free time | Approved |
+| YKI-019 | Common Mistakes | Menen kaupassa vs Menen kauppaan (going to / being at) | Approved |
+| YKI-020 | Writing Templates | Informal message template: invite a friend to your birthday party | Approved |
 | YKI-021 | Listening Challenge | Listening challenge: a shop closing announcement | Made, on hold |
 | YKI-022 | YKI Words | 6 bus and train words for YKI (matkustaminen) | Made, on hold |
 | YKI-023 | Common Mistakes | Kaksi auto vs kaksi autoa (numbers + partitive) | Made, on hold |
@@ -67,7 +67,7 @@ Three Claude Code agents do the work. Their instructions are in [`.claude/agents
 | `motion-video-editor` | Edit spec, subtitles, motion graphics and the render |
 | `qa-reviewer` | Reviews the script, then the video. A video needs at least 85 points and no critical errors |
 
-A person must also listen to each video before it is scheduled.
+Since 23 December 2026, Claude makes, checks and approves the videos. It measures the sound but cannot listen to it, and no native speaker has checked the Finnish.
 
 ## What is in the repository
 
@@ -112,7 +112,7 @@ python3 yki_engine.py YKI-001 --version 8 --out-root /tmp/yki-trial
 
 ## Posting
 
-An n8n workflow posts to Facebook at 18:00 Finnish time, Monday to Friday, starting on 4 January 2027. Each time, it takes the video with the lowest episode number from a Google Drive folder and uses the matching `.txt` file as the caption. It follows episode order, not the dates in the calendar.
+An n8n workflow posts to Facebook at 18:00 Finnish time, Monday to Friday, starting on 25 December 2026. Each time, it takes the video with the lowest episode number from a Google Drive folder and uses the matching `.txt` file as the caption. It follows episode order, not the dates in the calendar.
 
 A second n8n workflow uploads each posted video to [YouTube](https://www.youtube.com/@YKIExamPrep) as a Short, Monday to Friday at 18:30 Finnish time. TikTok is not automated.
 

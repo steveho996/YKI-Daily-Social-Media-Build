@@ -47,6 +47,6 @@ Severity: **C** = Critical (automatic FAIL) · **M** = Major · **m** = Minor. P
 - [ ] C — Length 25–60s; has a final CTA
 - [ ] M — 1080×1920, 30fps, H.264/AAC
 - [ ] M — Loudness ≈ -14 LUFS, peak ≤ -1 dBTP; music does not drown the voice
-- [ ] M — A real person's listening check result (phone speaker + headphones) is recorded before SCHEDULED
+- [ ] M — The review says that the sound was measured but not listened to (no human listening check is required since 2026-12-23, owner's instruction)
 - [ ] M — Subtitles 58–64px, inside x 60–920; pop/pulse ≤ 1.02 and never outside the safe zone at rest
 - [ ] m — File name follows the convention, version number increases
