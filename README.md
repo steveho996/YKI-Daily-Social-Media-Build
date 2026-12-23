@@ -15,7 +15,7 @@ This repository holds the scripts, brand rules, quality reviews and Python rende
 | Episode | Series | Topic | Status |
 |---|---|---|---|
 | YKI-001 | YKI Explained | What is YKI? The four parts | Posted on [Facebook](https://www.facebook.com/reel/2233859904674100/) and [YouTube](https://www.youtube.com/shorts/HKCk3HWx99A) |
-| YKI-002 | Common Mistakes | *Minä olen kylmä* vs *Minulla on kylmä* | [Posted on Facebook](https://www.facebook.com/reel/3065599883792118/) |
+| YKI-002 | Common Mistakes | *Minä olen kylmä* vs *Minulla on kylmä* | Posted on [Facebook](https://www.facebook.com/reel/3065599883792118/) and [YouTube](https://www.youtube.com/shorts/mwXmry07jSs) |
 | YKI-003 | Speaking Simulator | *Kerro kodistasi* (tell about your home) | Approved |
 | YKI-004 | YKI Words | 6 housing words | Approved |
 | YKI-005 | Writing Templates | Cancelling a meeting with a friend | Approved |
