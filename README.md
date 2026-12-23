@@ -114,7 +114,7 @@ python3 yki_engine.py YKI-001 --version 8 --out-root /tmp/yki-trial
 
 An n8n workflow posts to Facebook at 18:00 Finnish time, Monday to Friday, starting on 4 January 2027. Each time, it takes the video with the lowest episode number from a Google Drive folder and uses the matching `.txt` file as the caption. It follows episode order, not the dates in the calendar.
 
-TikTok and YouTube are not automated.
+A second n8n workflow uploads each posted video to [YouTube](https://www.youtube.com/@YKIExamPrep) as a Short, Monday to Friday at 18:30 Finnish time. TikTok is not automated.
 
 ## Working rules
 
